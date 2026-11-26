@@ -1,0 +1,177 @@
+[
+ {
+  "name": "Peony",
+  "also": "",
+  "kind": "Burst",
+  "what": "A spherical burst of colored stars with no trails. The most common shell type.",
+  "source_url": "https://pyro.memberclicks.net/display-fireworks"
+ },
+ {
+  "name": "Chrysanthemum",
+  "also": "",
+  "kind": "Burst",
+  "what": "The same sphere as a peony, but each star leaves a visible trail of sparks.",
+  "source_url": "https://pyro.memberclicks.net/display-fireworks"
+ },
+ {
+  "name": "Dahlia",
+  "also": "",
+  "kind": "Burst",
+  "what": "Like a peony but with fewer, larger stars that travel farther than usual before burning out. Some are cylindrical shells.",
+  "source_url": "https://pyro.memberclicks.net/display-fireworks"
+ },
+ {
+  "name": "Willow",
+  "also": "",
+  "kind": "Trail",
+  "what": "A round cluster of glowing stars that sags as it falls, spreading into an umbrella like willow branches.",
+  "source_url": "https://m.startribune.com/a-field-guide-to-fireworks-to-make-you-a-pyrotechnic-know-it-all/600285982/"
+ },
+ {
+  "name": "Kamuro",
+  "also": "",
+  "kind": "Trail",
+  "what": "A cascading, golden weeping willow of sparks that hangs in the air. The name is Japanese for bobbed hair, which the shape resembles.",
+  "source_url": "https://epicfireworks.com/blogs/news/the-art-and-science-of-the-kamuro-firework-effect"
+ },
+ {
+  "name": "Brocade",
+  "also": "",
+  "kind": "Trail",
+  "what": "A large number of spark-trailing stars falling slowly in an umbrella pattern.",
+  "source_url": "https://pyro.memberclicks.net/display-fireworks"
+ },
+ {
+  "name": "Horsetail",
+  "also": "",
+  "kind": "Trail",
+  "what": "A compact burst whose sparks fall away downward like a horse's tail.",
+  "source_url": "https://www.mentalfloss.com/article/31097/names-10-fireworks-effects"
+ },
+ {
+  "name": "Palm",
+  "also": "",
+  "kind": "Trail",
+  "what": "A rising comet draws a trunk, then large trailing stars burst out as fronds, classically six.",
+  "source_url": "https://pyro.memberclicks.net/display-fireworks"
+ },
+ {
+  "name": "Spider",
+  "also": "",
+  "kind": "Burst",
+  "what": "Bigger than a willow but with fewer stars, thrown out in widely spaced straight lines.",
+  "source_url": "https://m.startribune.com/a-field-guide-to-fireworks-to-make-you-a-pyrotechnic-know-it-all/600285982/"
+ },
+ {
+  "name": "Crossette",
+  "also": "",
+  "kind": "Burst",
+  "what": "Several large stars fly a short way, then each splits into smaller stars with a crackle, making a crisscross grid.",
+  "source_url": "https://pyro.memberclicks.net/display-fireworks"
+ },
+ {
+  "name": "Fish",
+  "also": "",
+  "kind": "Burst",
+  "what": "Stars that dart apart with a wriggling motion.",
+  "source_url": "https://m.startribune.com/a-field-guide-to-fireworks-to-make-you-a-pyrotechnic-know-it-all/600285982/"
+ },
+ {
+  "name": "Comet",
+  "also": "",
+  "kind": "Trail",
+  "what": "A single solid glowing star that leaves a long trail, often launched several at a time.",
+  "source_url": "https://m.startribune.com/a-field-guide-to-fireworks-to-make-you-a-pyrotechnic-know-it-all/600285982/"
+ },
+ {
+  "name": "Ring and pattern shells",
+  "also": "Katamono (Japan)",
+  "kind": "Burst",
+  "what": "Stars placed so the burst draws a shape: a ring, heart, butterfly, maple leaf or smiley face.",
+  "source_url": "https://pyro.memberclicks.net/display-fireworks"
+ },
+ {
+  "name": "Strobe",
+  "also": "",
+  "kind": "Burst",
+  "what": "Colored stars that flash on and off, burning in pulses instead of steadily.",
+  "source_url": "https://pyro.memberclicks.net/display-fireworks"
+ },
+ {
+  "name": "Glitter",
+  "also": "",
+  "kind": "Trail",
+  "what": "Stars that leave trailing tails of sparks as they fall.",
+  "source_url": "https://www.galacticfireworks.co.uk/blogs/learn-about-fireworks/the-science-behind-fireworks-how-different-chemicals-create-explosive-colours"
+ },
+ {
+  "name": "Crackle",
+  "also": "Dragon eggs, crackling micro-stars",
+  "kind": "Sound",
+  "what": "Small pellets that burn brightly, then pop with a sharp crackle.",
+  "source_url": "https://www.aip.org/inside-science/chemistry-lights-up-fireworks"
+ },
+ {
+  "name": "Crackling rain",
+  "also": "",
+  "kind": "Trail",
+  "what": "Large, slow-burning stars that leave a trail of glittering sparks as they fall.",
+  "source_url": "https://pyro.memberclicks.net/display-fireworks"
+ },
+ {
+  "name": "Salute",
+  "also": "",
+  "kind": "Sound",
+  "what": "A bright flash and a loud bang, made for the report rather than the picture. Often cylindrical.",
+  "source_url": "https://m.startribune.com/a-field-guide-to-fireworks-to-make-you-a-pyrotechnic-know-it-all/600285982/"
+ },
+ {
+  "name": "Mine",
+  "also": "",
+  "kind": "Ground and low",
+  "what": "A ground firework, fired from a mortar, that throws stars or other effects up into the sky. Usually 3 to 5 inches across.",
+  "source_url": "https://pyro.memberclicks.net/display-fireworks"
+ },
+ {
+  "name": "Cake",
+  "also": "",
+  "kind": "Multi-shot",
+  "what": "A cluster of small tubes linked by fuse that fire in rapid sequence, often used for finales.",
+  "source_url": "https://pyro.memberclicks.net/display-fireworks"
+ },
+ {
+  "name": "Multibreak",
+  "also": "Thousands (many identical small shells)",
+  "kind": "Multi-shot",
+  "what": "One shell that bursts in several stages, one break after another.",
+  "source_url": "https://pyro.memberclicks.net/display-fireworks"
+ },
+ {
+  "name": "Warimono",
+  "also": "Japanese round shell",
+  "kind": "Burst",
+  "what": "An even sphere, usually a chrysanthemum or peony, that can fade slowly and droop like a wilting flower, with up to six overlapping rings.",
+  "source_url": "https://www.japan.travel/en/japan-magazine/2008_an-artistic-display-of-lights-in-the-night-sky-a-history-of-japans-spherical-fireworks/"
+ },
+ {
+  "name": "Jikansa-hakko",
+  "also": "",
+  "kind": "Burst",
+  "what": "A Japanese burst that changes color in stages and fades from the bottom up.",
+  "source_url": "https://www.japan.travel/en/japan-magazine/2008_an-artistic-display-of-lights-in-the-night-sky-a-history-of-japans-spherical-fireworks/"
+ },
+ {
+  "name": "Kowarimono",
+  "also": "",
+  "kind": "Burst",
+  "what": "A Japanese shell with a delayed burst into countless tiny flower-like bursts.",
+  "source_url": "https://www.japan.travel/en/japan-magazine/2008_an-artistic-display-of-lights-in-the-night-sky-a-history-of-japans-spherical-fireworks/"
+ },
+ {
+  "name": "Katamono",
+  "also": "",
+  "kind": "Burst",
+  "what": "Japanese shaped shells: playful figures such as stars, hearts and animals instead of a sphere.",
+  "source_url": "https://www.japan.travel/en/japan-magazine/2008_an-artistic-display-of-lights-in-the-night-sky-a-history-of-japans-spherical-fireworks/"
+ }
+]

@@ -1,0 +1,938 @@
+[
+ {
+  "term": "1.3G",
+  "definition": "The UN hazard division for display fireworks, shipped as UN0335.",
+  "section": "rules",
+  "source_url": "https://www.phmsa.dot.gov/hazmat/energetic-materials-approvals/fireworks"
+ },
+ {
+  "term": "1.4G",
+  "definition": "The UN hazard division for consumer fireworks, shipped as UN0336.",
+  "section": "rules",
+  "source_url": "https://www.phmsa.dot.gov/hazmat/energetic-materials-approvals/fireworks"
+ },
+ {
+  "term": "16 CFR 1507",
+  "definition": "The CPSC's performance rules for consumer fireworks devices.",
+  "section": "consumer",
+  "source_url": "https://www.cpsc.gov/business--manufacturing/business-education/business-guidance/fireworks"
+ },
+ {
+  "term": "3D show simulation",
+  "definition": "Design software that previews a show and sets launch angles so shells from different positions do not collide.",
+  "section": "shows",
+  "source_url": "https://www.popsci.com/technology/fireworks-fourth-of-july-new-york-macys/"
+ },
+ {
+  "term": "Aerial shell",
+  "definition": "A container of stars and charges fired from a mortar that bursts high in the air.",
+  "section": "basics",
+  "source_url": "https://www.pbs.org/wgbh/nova/fireworks/anat_nf.html"
+ },
+ {
+  "term": "Air launch",
+  "definition": "Disneyland's method of launching shells with compressed air instead of black powder.",
+  "section": "shows",
+  "source_url": "https://www.nbcnews.com/id/wbna5431104"
+ },
+ {
+  "term": "Airburst",
+  "definition": "An overhead indoor spark burst meant to burn out before it reaches the floor.",
+  "section": "stage",
+  "source_url": "https://pyro.memberclicks.net/assets/docs/Checklists/apacloseproxdescriptionsfinal.pdf"
+ },
+ {
+  "term": "American Pyrotechnics Association (APA)",
+  "definition": "The US fireworks industry trade body, which publishes annual consumption and revenue figures going back to 2000.",
+  "section": "industry",
+  "source_url": "https://pyro.memberclicks.net/industry-facts-figures"
+ },
+ {
+  "term": "APA 87-1",
+  "definition": "The American Pyrotechnics Association's standard for fireworks, parts A, B and C, in US federal rules since 2021.",
+  "section": "rules",
+  "source_url": "https://www.phmsa.dot.gov/hazmat/energetic-materials-approvals/fireworks"
+ },
+ {
+  "term": "Articles pyrotechnic",
+  "definition": "An ATF category of devices built like consumer fireworks but not meant for consumers.",
+  "section": "stage",
+  "source_url": "https://www.atf.gov/explosives/fireworks"
+ },
+ {
+  "term": "ATSB",
+  "definition": "The Australian Transport Safety Bureau, which investigated the 2023 Melbourne drone show failure.",
+  "section": "replacements",
+  "source_url": "https://www.thenewdaily.com.au/life/tech/2026/05/26/when-drone-shows-go-wrong"
+ },
+ {
+  "term": "Authority having jurisdiction (AHJ)",
+  "definition": "The official, usually the fire marshal, who approves a pyro or flame effect use.",
+  "section": "stage",
+  "source_url": "https://pyro.memberclicks.net/assets/2025/Proximate%20Pyrotechnics%20Training%20Program.pdf"
+ },
+ {
+  "term": "Avalauncher",
+  "definition": "A launcher that uses bottled pressurized nitrogen to throw explosive charges into avalanche starting zones.",
+  "section": "elsewhere",
+  "source_url": "https://Dot.alaska.gov/stwdmno/documents/History_Military_Weapons_Avalanche.pdf"
+ },
+ {
+  "term": "Barge",
+  "definition": "A floating launch platform on a river or harbor.",
+  "section": "shows",
+  "source_url": "https://abc7ny.com/post/nyc-july-4th-fireworks-2025-post-show/16960908/"
+ },
+ {
+  "term": "Black powder",
+  "definition": "The original gunpowder, still used as the lift and burst charge in display shells.",
+  "section": "history",
+  "source_url": "https://www.nationalgeographic.com/culture/article/how-fireworks-came-to-america"
+ },
+ {
+  "term": "Brocade",
+  "definition": "Many spark-trailing stars falling slowly in an umbrella pattern.",
+  "section": "shells",
+  "source_url": "https://pyro.memberclicks.net/display-fireworks"
+ },
+ {
+  "term": "Burst charge",
+  "definition": "Black powder inside a shell that breaks it open and throws the stars outward.",
+  "section": "basics",
+  "source_url": "https://www.pbs.org/wgbh/nova/fireworks/anat_nf.html"
+ },
+ {
+  "term": "CAD / PAD",
+  "definition": "Cartridge actuated device / propellant actuated device: military terms for the pyrotechnic parts of ejection and escape systems.",
+  "section": "elsewhere",
+  "source_url": "https://www.navair.navy.mil/product/CADPAD"
+ },
+ {
+  "term": "Cake",
+  "definition": "A cluster of small tubes linked by fuse that fire in rapid sequence.",
+  "section": "shells",
+  "source_url": "https://pyro.memberclicks.net/display-fireworks"
+ },
+ {
+  "term": "Category 4 (UK)",
+  "definition": "UK fireworks for professionals only.",
+  "section": "rules",
+  "source_url": "https://www.gov.uk/fireworks-the-law"
+ },
+ {
+  "term": "Cause-and-origin investigation",
+  "definition": "The fire investigation that establishes where a fire started and what started it; in California the State Fire Marshal led it at Esparto.",
+  "section": "disasters",
+  "source_url": "https://www.cbsnews.com/sacramento/news/california-fire-marshal-suspends-pyrotechnic-licenses-esparto-explosion"
+ },
+ {
+  "term": "CE marking",
+  "definition": "The conformity mark every pyrotechnic article sold in the EU must carry.",
+  "section": "rules",
+  "source_url": "https://eur-lex.europa.eu/EN/legal-content/summary/free-movement-of-pyrotechnic-articles-within-the-single-market.html"
+ },
+ {
+  "term": "Chlorine donor",
+  "definition": "An ingredient that releases chlorine in the flame so the short-lived red, green and blue molecules can form.",
+  "section": "color",
+  "source_url": "https://www.chm.bris.ac.uk/webprojects1997/RebeccaH/"
+ },
+ {
+  "term": "Chrysanthemum",
+  "definition": "A spherical burst whose stars leave trails of sparks.",
+  "section": "shells",
+  "source_url": "https://pyro.memberclicks.net/display-fireworks"
+ },
+ {
+  "term": "CO2 jet",
+  "definition": "A stage effect that fires a white plume of carbon dioxide that looks like smoke and settles low.",
+  "section": "stage",
+  "source_url": "https://info.cryofx.com/safety-tips-and-proper-usage-co2-special-effects-safety"
+ },
+ {
+  "term": "Cold pyro",
+  "definition": "Low-temperature flares developed by Brondby and its fans in Denmark for fan displays.",
+  "section": "elsewhere",
+  "source_url": "https://stadiumdb.com/news/2019/12/denmark_first_tifo_using_cold_pyrotechnics"
+ },
+ {
+  "term": "Cold spark machine",
+  "definition": "A machine that heats or grinds metal powders such as titanium or zirconium to throw sparks.",
+  "section": "stage",
+  "source_url": "https://dps.mn.gov/divisions/sfm/fire-code/fire-code-information-topic/cold-spark-fountains"
+ },
+ {
+  "term": "Comet",
+  "definition": "A single pellet launched into the air that burns itself up.",
+  "section": "stage",
+  "source_url": "https://pyro.memberclicks.net/assets/docs/Checklists/apacloseproxdescriptionsfinal.pdf"
+ },
+ {
+  "term": "Confidence interval",
+  "definition": "The range within which the CPSC's true injury figure is expected to fall; the 2023 estimate of 9,700 had a 95% interval of 7,400 to 12,000 in the report's summary and 7,400 to 12,100 in its detailed section.",
+  "section": "injuries",
+  "source_url": "https://cpsc.gov/s3fs-public/2023-Fireworks-Annual-Report.pdf"
+ },
+ {
+  "term": "Consumer fireworks",
+  "definition": "The US trade category for retail backyard fireworks, reported separately from display fireworks by the APA.",
+  "section": "industry",
+  "source_url": "https://www.altoonamirror.com/news/local-business/2026/06/fireworks-regional-revenue-new-heights-exepected/"
+ },
+ {
+  "term": "Cost per minute",
+  "definition": "The usual way show prices are quoted; most US shows ran about $1,000 to $1,500 per minute in 2026 (reported).",
+  "section": "industry",
+  "source_url": "https://axios.com/2026/06/29/usa-250-fireworks-small-town-costs"
+ },
+ {
+  "term": "Crackle (dragon eggs)",
+  "definition": "Small pellets that burn brightly, then pop with a sharp crackle.",
+  "section": "color",
+  "source_url": "https://www.aip.org/inside-science/chemistry-lights-up-fireworks"
+ },
+ {
+  "term": "Crackling rain",
+  "definition": "Large, slow-burning stars that throw glittering sparks with a sizzling sound.",
+  "section": "color",
+  "source_url": "https://pyro.memberclicks.net/display-fireworks"
+ },
+ {
+  "term": "Creative Hanabi",
+  "definition": "Omagari's competition category for fireworks set to music, 2.5 minutes per entry.",
+  "section": "shows",
+  "source_url": "https://www.nippon.com/en/articles/-/12440"
+ },
+ {
+  "term": "Crossette",
+  "definition": "Large stars that each split in flight into smaller stars, making a crisscross grid.",
+  "section": "shells",
+  "source_url": "https://pyro.memberclicks.net/display-fireworks"
+ },
+ {
+  "term": "Crowd manager",
+  "definition": "A trained person required at assembly venues under the 2006 NFPA 101 amendments made after The Station fire.",
+  "section": "nightclubs",
+  "source_url": "https://www.nist.gov/el/summary-actions-needed-andor-taken-recommendations-resulting-station-nightclub-fire-investigation"
+ },
+ {
+  "term": "Cue",
+  "definition": "One scripted firing moment in a show, tied to a point in the soundtrack; Macy's sets timing to the hundredth of a second.",
+  "section": "shows",
+  "source_url": "https://www.popsci.com/technology/fireworks-fourth-of-july-new-york-macys/"
+ },
+ {
+  "term": "Dahlia",
+  "definition": "A peony-like burst with fewer, larger stars that travel farther before burning out.",
+  "section": "shells",
+  "source_url": "https://pyro.memberclicks.net/display-fireworks"
+ },
+ {
+  "term": "dBP (decibel peak)",
+  "definition": "The peak pressure of an impulse sound such as a firework bang, measured differently from steady noise.",
+  "section": "replacements",
+  "source_url": "https://www.asha.org/news/2023/july-4th-fireworks-safety-experts-share-simple-tips-for-hearing-protection/"
+ },
+ {
+  "term": "dBP (decibels peak)",
+  "definition": "The peak pressure of an impulse sound such as a bang, measured differently from steady noise.",
+  "section": "costs",
+  "source_url": "https://www.asha.org/news/2023/july-4th-fireworks-safety-experts-share-simple-tips-for-hearing-protection/"
+ },
+ {
+  "term": "Delay cartridge",
+  "definition": "A CAD that fires after a set delay, from about 0.25 to over 2 seconds, to sequence an ejection.",
+  "section": "elsewhere",
+  "source_url": "https://www.navair.navy.mil/product/CADPAD"
+ },
+ {
+  "term": "Desiccant",
+  "definition": "A drying agent added inside an airbag inflator to keep moisture out of the propellant.",
+  "section": "elsewhere",
+  "source_url": "https://teachchemistry.org/pdf/2021/11/23/14/57/21/53524b03-0cd7-468a-91d5-9688ef155ba7/the-story-behind-defective-airbags.pdf"
+ },
+ {
+  "term": "Display fireworks",
+  "definition": "The large fireworks used in shows, such as aerial shells, cakes and candles, generally under the supervision of a trained pyrotechnician; ATF licenses the businesses that handle them.",
+  "section": "stage",
+  "source_url": "https://www.atf.gov/explosives/fireworks"
+ },
+ {
+  "term": "DMX 512",
+  "definition": "The lighting control protocol some flame machines use for cueing.",
+  "section": "stage",
+  "source_url": "https://lemaitreltd.com/news/le-maitre-flame-machines-are-heating-up-venues-this-summer"
+ },
+ {
+  "term": "Drone light show",
+  "definition": "A fleet of LED-lit drones flying pre-programmed formations as one show under a single pilot.",
+  "section": "replacements",
+  "source_url": "https://www.intc.com/news-events/press-releases/detail/172/intel-drone-light-show-breaks-guinness-world-records-title"
+ },
+ {
+  "term": "Electronic firing",
+  "definition": "Firing a show's cues by computer instead of by hand; Pyro Spectaculars says it was first to bring electronic firing gear to the Macy's show, about 40 years before 2025.",
+  "section": "history",
+  "source_url": "https://www.popsci.com/technology/fireworks-fourth-of-july-new-york-macys/"
+ },
+ {
+  "term": "Electronic firing system",
+  "definition": "Computers and field modules that fire each cue by an electrical signal on a timed script, instead of by hand.",
+  "section": "shows",
+  "source_url": "https://www.popsci.com/technology/fireworks-fourth-of-july-new-york-macys/"
+ },
+ {
+  "term": "Electronic visual distress signal",
+  "definition": "A Coast Guard-approved light that can replace night distress flares.",
+  "section": "elsewhere",
+  "source_url": "https://demo2.parks.ca.gov/pages/28702/files/expiredflares_factsheet-for-boatersmarch2022FF-ADA.pdf"
+ },
+ {
+  "term": "EX number",
+  "definition": "The approval number on a PHMSA Classification of Explosives letter, needed before an explosive ships.",
+  "section": "rules",
+  "source_url": "https://www.phmsa.dot.gov/hazmat/energetic-materials-approvals/fireworks"
+ },
+ {
+  "term": "F1-F4",
+  "definition": "The EU fireworks categories under Directive 2013/29/EU, from lowest hazard (F1, age 12+) to professional-only (F4).",
+  "section": "rules",
+  "source_url": "https://eur-lex.europa.eu/EN/legal-content/summary/free-movement-of-pyrotechnic-articles-within-the-single-market.html"
+ },
+ {
+  "term": "FC number",
+  "definition": "The number a DOT-approved Firework Certification Agency gives a certified 1.4G consumer firework.",
+  "section": "rules",
+  "source_url": "https://www.phmsa.dot.gov/hazmat/energetic-materials-approvals/fireworks"
+ },
+ {
+  "term": "Federal Hazardous Substances Act (FHSA)",
+  "definition": "The US law under which the CPSC requires cautionary labels on fireworks.",
+  "section": "consumer",
+  "source_url": "https://www.cpsc.gov/business--manufacturing/business-education/business-guidance/fireworks"
+ },
+ {
+  "term": "Festival seating",
+  "definition": "Standing-room or unassigned-seat arrangements at concerts, limited under the 2006 NFPA 101 amendments.",
+  "section": "nightclubs",
+  "source_url": "https://www.nist.gov/el/summary-actions-needed-andor-taken-recommendations-resulting-station-nightclub-fire-investigation"
+ },
+ {
+  "term": "Fire-retarded foam",
+  "definition": "Foam treated to resist ignition; in NIST tests a fire-retarded sample did not light from a pyrotechnic device, while untreated foam lit within 10 seconds.",
+  "section": "nightclubs",
+  "source_url": "https://www.nist.gov/disaster-failure-studies/station-nightclub-fire-2003"
+ },
+ {
+  "term": "Firework Certification Agency (FCA)",
+  "definition": "A DOT-approved body that can certify 1.4G consumer fireworks for shipping in place of PHMSA.",
+  "section": "consumer",
+  "source_url": "https://www.phmsa.dot.gov/hazmat/energetic-materials-approvals/fireworks"
+ },
+ {
+  "term": "Fireworks-free buffer zone",
+  "definition": "An area kept clear of fireworks to protect wildlife, recommended by Dutch bird researchers in 2023.",
+  "section": "replacements",
+  "source_url": "https://www.uva.nl/en/content/news/news/2023/12/millions-of-birds-lose-precious-energy-due-to-fireworks-on-new-years-eve.html"
+ },
+ {
+  "term": "Firing location",
+  "definition": "A spot such as a bridge section, barge or rooftop where launch tubes are set and wired.",
+  "section": "shows",
+  "source_url": "https://www.popsci.com/technology/fireworks-fourth-of-july-new-york-macys/"
+ },
+ {
+  "term": "Flame effect",
+  "definition": "A fuel-fed flame used before an audience, covered in the US by NFPA 160.",
+  "section": "stage",
+  "source_url": "https://webstore.ansi.org/standards/nfpa/nfpa1602026"
+ },
+ {
+  "term": "Flash pot",
+  "definition": "A device giving a bright flash and a puff of smoke, sometimes with a bang.",
+  "section": "stage",
+  "source_url": "https://pyro.memberclicks.net/assets/docs/Checklists/apacloseproxdescriptionsfinal.pdf"
+ },
+ {
+  "term": "Fountain",
+  "definition": "A device that projects a spray of sparks.",
+  "section": "basics",
+  "source_url": "https://pyro.memberclicks.net/glossary-of-pyrotechnic-terms"
+ },
+ {
+  "term": "Fracture plane",
+  "definition": "The built-in weak notch where an explosive bolt is designed to break.",
+  "section": "elsewhere",
+  "source_url": "https://www.popsci.com/exploding-bolts-travel-through-space/"
+ },
+ {
+  "term": "Fusee",
+  "definition": "A hand-lit burning flare used on roads and railways; on the rails a red one means slow or stop.",
+  "section": "elsewhere",
+  "source_url": "https://www.law.cornell.edu/cfr/text/49/218.37"
+ },
+ {
+  "term": "Geofence",
+  "definition": "A programmed virtual boundary that drones in a show are not allowed to cross.",
+  "section": "replacements",
+  "source_url": "https://www.fox35orlando.com/news/orlando-drone-show-errors-led-lake-eola-crash-seriously-injured-7-year-old-ntsb"
+ },
+ {
+  "term": "Gerb",
+  "definition": "A pyrotechnic fountain that throws a controlled plume of sparks.",
+  "section": "stage",
+  "source_url": "https://pyro.memberclicks.net/assets/docs/Checklists/apacloseproxdescriptionsfinal.pdf"
+ },
+ {
+  "term": "Glitter",
+  "definition": "Stars that leave trailing tails of sparks as they fall.",
+  "section": "color",
+  "source_url": "https://www.galacticfireworks.co.uk/blogs/learn-about-fireworks/the-science-behind-fireworks-how-different-chemicals-create-explosive-colours"
+ },
+ {
+  "term": "Grandfathering",
+  "definition": "Letting an existing building keep operating under the rules in force when it was built; NIST recommended ending it for nightclubs, with case-by-case exemptions backed by a fire safety analysis.",
+  "section": "nightclubs",
+  "source_url": "https://www.nist.gov/disaster-failure-studies/station-nightclub-fire-2003"
+ },
+ {
+  "term": "Green crackers",
+  "definition": "Indian fireworks from CSIR-NEERI-approved makers, designed to emit less particulate matter.",
+  "section": "rules",
+  "source_url": "https://gulfnews.com/world/asia/india/diwali-in-delhi-what-are-green-crackers-and-why-indias-supreme-court-allowed-them-1.500308527"
+ },
+ {
+  "term": "Green men",
+  "definition": "Early European fireworkers, named for the fresh leaves they wore against stray sparks.",
+  "section": "history",
+  "source_url": "https://www.moas.org/European-Fireworks-in-the-18th-and-19th-Century-1-10538.html"
+ },
+ {
+  "term": "Ground effect",
+  "definition": "A firework that performs at or near ground level rather than bursting high in the sky.",
+  "section": "shows",
+  "source_url": "https://www.miragenews.com/sydneys-bright-start-to-2025-1385704/"
+ },
+ {
+  "term": "Ground spinner",
+  "definition": "A consumer device whose colored sparks vent out of an opening and make it spin rapidly on the ground.",
+  "section": "basics",
+  "source_url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2021-09/2018%20APA%2087-1%20A.pdf"
+ },
+ {
+  "term": "Guanidine nitrate",
+  "definition": "The more stable propellant most airbag makers now use.",
+  "section": "elsewhere",
+  "source_url": "https://teachchemistry.org/pdf/2021/11/23/14/57/21/53524b03-0cd7-468a-91d5-9688ef155ba7/the-story-behind-defective-airbags.pdf"
+ },
+ {
+  "term": "Gunpowder",
+  "definition": "The original black powder: the explosive mixture Chinese alchemists produced, first packed into bamboo and paper tubes for noise.",
+  "section": "history",
+  "source_url": "https://www.npr.org/2024/07/04/nx-s1-5027826/fireworks-history-ancient-china-revolutionary-america"
+ },
+ {
+  "term": "Hanabi",
+  "definition": "The Japanese word for fireworks, literally \"flowers of fire\".",
+  "section": "shells",
+  "source_url": "https://www.japan.travel/en/japan-magazine/1806_hanabi/"
+ },
+ {
+  "term": "Haze",
+  "definition": "A fine, widely spread suspension of solid or liquid particles in the air, made by a haze machine for stage effects.",
+  "section": "stage",
+  "source_url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects"
+ },
+ {
+  "term": "Homemade or altered device",
+  "definition": "CPSC device category for fireworks made at home or changed from their sold form; about 3% of injuries in the 2023 study month.",
+  "section": "injuries",
+  "source_url": "https://cpsc.gov/s3fs-public/2023-Fireworks-Annual-Report.pdf"
+ },
+ {
+  "term": "Horsetail",
+  "definition": "A compact burst whose sparks fall downward like a horse's tail.",
+  "section": "shells",
+  "source_url": "https://www.mentalfloss.com/article/31097/names-10-fireworks-effects"
+ },
+ {
+  "term": "IEEPA refunds",
+  "definition": "Refunds of tariffs collected under IEEPA, which importers, fireworks companies among them, sought after the Supreme Court's February 20, 2026 ruling; the APA lists refund materials.",
+  "section": "industry",
+  "source_url": "https://pyro.memberclicks.net/industry-facts-figures"
+ },
+ {
+  "term": "Impulse cartridge",
+  "definition": "A CAD that responds in under 50 milliseconds.",
+  "section": "elsewhere",
+  "source_url": "https://www.navair.navy.mil/product/CADPAD"
+ },
+ {
+  "term": "Impulse noise",
+  "definition": "A short, sharp burst of sound; above 140 dBP it can harm hearing immediately.",
+  "section": "replacements",
+  "source_url": "https://www.asha.org/news/2023/july-4th-fireworks-safety-experts-share-simple-tips-for-hearing-protection/"
+ },
+ {
+  "term": "Inflator",
+  "definition": "The canister in an airbag that burns a solid propellant to make the gas that fills the bag.",
+  "section": "elsewhere",
+  "source_url": "https://teachchemistry.org/pdf/2021/11/23/14/57/21/53524b03-0cd7-468a-91d5-9688ef155ba7/the-story-behind-defective-airbags.pdf"
+ },
+ {
+  "term": "Jupiter award",
+  "definition": "The gold, silver and bronze prizes at Montreal's L'International des Feux Loto-Québec.",
+  "section": "shows",
+  "source_url": "https://thecanadianencyclopedia.ca/en/article/l-international-des-feux-loto-quebec"
+ },
+ {
+  "term": "Kamuro",
+  "definition": "A golden, slow-falling willow, named for the Japanese word for bobbed hair.",
+  "section": "shells",
+  "source_url": "https://epicfireworks.com/blogs/news/the-art-and-science-of-the-kamuro-firework-effect"
+ },
+ {
+  "term": "Lei Kiss",
+  "definition": "Brazil's Law 13.425/2017, which set national fire-prevention rules and tightened inspection of venues for 100 or more people.",
+  "section": "nightclubs",
+  "source_url": "https://sbtnews.sbt.com.br/noticia/brasil/237648-10-anos-da-boate-kiss-o-que-mudou-na-legislacao-de-prevencao-contra-incendio"
+ },
+ {
+  "term": "Lift charge",
+  "definition": "Black powder in a pouch under the shell whose gas throws the shell out of the mortar.",
+  "section": "basics",
+  "source_url": "https://www.pbs.org/wgbh/nova/fireworks/anat_nf.html"
+ },
+ {
+  "term": "Liuyang",
+  "definition": "A city in Hunan province, China, with 431 fireworks makers and more than 50 billion yuan of annual output, according to the provincial government.",
+  "section": "industry",
+  "source_url": "https://www.enghunan.gov.cn/hneng/News/Localnews/202502/t20250208_33581500.html"
+ },
+ {
+  "term": "Machines",
+  "definition": "Theatrical set pieces built by Italian artists from about the 14th century, with fireworks fired inside them.",
+  "section": "history",
+  "source_url": "https://www.npr.org/2024/07/04/nx-s1-5027826/fireworks-history-ancient-china-revolutionary-america"
+ },
+ {
+  "term": "Metal salt",
+  "definition": "A compound of a metal such as strontium, barium or copper; the metal in the star decides the color.",
+  "section": "color",
+  "source_url": "https://www.pbs.org/wgbh/nova/article/fireworks-chemistry-colors"
+ },
+ {
+  "term": "Metal salts",
+  "definition": "Compounds of elements such as strontium and barium, added to fireworks in the 19th century to give color.",
+  "section": "history",
+  "source_url": "https://torch.si.edu/2019/07/the-evolution-of-fireworks"
+ },
+ {
+  "term": "Mine",
+  "definition": "Many star pellets launched at once in an inverted cone.",
+  "section": "stage",
+  "source_url": "https://pyro.memberclicks.net/assets/docs/Checklists/apacloseproxdescriptionsfinal.pdf"
+ },
+ {
+  "term": "Misfire or malfunction",
+  "definition": "CPSC category for incidents where a device did not perform as designed; 2 of 8 counted deaths in 2023.",
+  "section": "injuries",
+  "source_url": "https://cpsc.gov/s3fs-public/2023-Fireworks-Annual-Report.pdf"
+ },
+ {
+  "term": "Misuse",
+  "definition": "One of the CPSC's categories for the cause of a fireworks death or injury, alongside misfire or malfunction; 5 of the 8 deaths counted in 2023.",
+  "section": "injuries",
+  "source_url": "https://cpsc.gov/s3fs-public/2023-Fireworks-Annual-Report.pdf"
+ },
+ {
+  "term": "Mortar",
+  "definition": "The launch tube that the lift charge's gas pushes against to throw the shell out.",
+  "section": "basics",
+  "source_url": "https://www.pbs.org/wgbh/nova/fireworks/anat_nf.html"
+ },
+ {
+  "term": "Multibreak",
+  "definition": "A shell that bursts in several stages in sequence.",
+  "section": "shells",
+  "source_url": "https://pyro.memberclicks.net/display-fireworks"
+ },
+ {
+  "term": "Necropsy",
+  "definition": "An autopsy on an animal.",
+  "section": "costs",
+  "source_url": "https://audubon.org/news/illegal-fireworks-likely-cause-massive-arkansas-blackbird-deaths"
+ },
+ {
+  "term": "NEISS",
+  "definition": "National Electronic Injury Surveillance System: the CPSC's network of hospital emergency departments whose records are scaled up to national injury estimates.",
+  "section": "injuries",
+  "source_url": "https://cpsc.gov/s3fs-public/2023-Fireworks-Annual-Report.pdf"
+ },
+ {
+  "term": "NFPA",
+  "definition": "The National Fire Protection Association, a US nonprofit that publishes fire statistics, including estimates of fires started by fireworks.",
+  "section": "costs",
+  "source_url": "https://nfpa92.nfpa.org/News-and-Research/Data-research-and-tools/US-Fire-Problem/Fireworks-fires-and-injures"
+ },
+ {
+  "term": "NFPA 101",
+  "definition": "The Life Safety Code; its 2006 edition took in the post-Station rules on nightclub sprinklers, crowd managers and festival seating.",
+  "section": "nightclubs",
+  "source_url": "https://www.nist.gov/el/summary-actions-needed-andor-taken-recommendations-resulting-station-nightclub-fire-investigation"
+ },
+ {
+  "term": "NFPA 1123",
+  "definition": "The NFPA Code for Fireworks Display, the model code for outdoor fireworks displays.",
+  "section": "consumer",
+  "source_url": "https://www.nfpa.org/product/nfpa-1123-code/p1123code"
+ },
+ {
+  "term": "NFPA 1124",
+  "definition": "The NFPA code covering the manufacture, transport and storage of fireworks and pyrotechnic articles.",
+  "section": "consumer",
+  "source_url": "https://www.nfpa.org/product/nfpa-1124-code/p1124code"
+ },
+ {
+  "term": "NFPA 1126",
+  "definition": "The NFPA standard for the use of pyrotechnics before a proximate audience; editions include 1996, 2001, 2006, 2011, 2017 and 2021.",
+  "section": "nightclubs",
+  "source_url": "https://standards.globalspec.com/std/442679/nfpa-1126"
+ },
+ {
+  "term": "NFPA 160",
+  "definition": "The NFPA standard for flame effects before an audience; 2026 is the current edition.",
+  "section": "rules",
+  "source_url": "https://webstore.ansi.org/standards/nfpa/nfpa1602026"
+ },
+ {
+  "term": "No. 10 shell",
+  "definition": "A Japanese shell 30 cm (12 inches) across that bursts into a circle about 300 m wide.",
+  "section": "shows",
+  "source_url": "https://www.omagari-hanabi.com/en/about"
+ },
+ {
+  "term": "Non-occupational death",
+  "definition": "A death outside the workplace; the CPSC's annual fireworks death count covers these, and its 2023 report treats the count as a minimum.",
+  "section": "injuries",
+  "source_url": "https://cpsc.gov/s3fs-public/2023-Fireworks-Annual-Report.pdf"
+ },
+ {
+  "term": "Noncompliant firework",
+  "definition": "A device that fails federal rules when tested, for example through fuse faults, banned chemicals, burnout or blowout, or overloads; about 18% of CPSC-tested fireworks in fiscal 2023.",
+  "section": "injuries",
+  "source_url": "https://cpsc.gov/s3fs-public/2023-Fireworks-Annual-Report.pdf"
+ },
+ {
+  "term": "NTSB",
+  "definition": "The US National Transportation Safety Board, which investigated the 2024 Lake Eola drone show failure.",
+  "section": "replacements",
+  "source_url": "https://www.fox35orlando.com/news/orlando-drone-show-errors-led-lake-eola-crash-seriously-injured-7-year-old-ntsb"
+ },
+ {
+  "term": "Oxidizer",
+  "definition": "The ingredient that supplies oxygen to the burn; potassium chlorate, found in 1787, made fireworks brighter and more colorful.",
+  "section": "history",
+  "source_url": "https://www.moas.org/European-Fireworks-in-the-18th-and-19th-Century-1-10538.html"
+ },
+ {
+  "term": "P1 / P2",
+  "definition": "The same low-hazard and specialist split for pyrotechnic articles that are neither fireworks nor theatrical.",
+  "section": "stage",
+  "source_url": "https://www.legislation.gov.uk/eudr/2013/29/article/6"
+ },
+ {
+  "term": "Palm",
+  "definition": "A rising comet trunk topped by large trailing stars as fronds.",
+  "section": "shells",
+  "source_url": "https://pyro.memberclicks.net/display-fireworks"
+ },
+ {
+  "term": "Parachute rocket flare",
+  "definition": "A marine distress flare that climbs about 300 m and hangs a red light under a parachute.",
+  "section": "elsewhere",
+  "source_url": "https://www.rya.org.uk/water-safety/safety-equipment/distress-flares/"
+ },
+ {
+  "term": "Pattern shell",
+  "definition": "A shell whose burst draws a shape such as a ring, heart or smiley face.",
+  "section": "shells",
+  "source_url": "https://pyro.memberclicks.net/display-fireworks"
+ },
+ {
+  "term": "Peony",
+  "definition": "A spherical burst of colored stars with no trails; the most common shell.",
+  "section": "shells",
+  "source_url": "https://pyro.memberclicks.net/display-fireworks"
+ },
+ {
+  "term": "Perchlorate",
+  "definition": "An oxidizer salt used in fireworks and rocket fuel that can leach into water.",
+  "section": "costs",
+  "source_url": "https://www.usgs.gov/news/fireworks-likely-caused-water-contamination-mount-rushmore"
+ },
+ {
+  "term": "Phossy jaw",
+  "definition": "Death of the jawbone in match workers exposed to white phosphorus.",
+  "section": "elsewhere",
+  "source_url": "https://www.smithsonianmag.com/smart-news/friction-matches-were-boon-those-lighting-firesnot-so-much-matchmakers-180967318/"
+ },
+ {
+  "term": "PM10",
+  "definition": "Particles 10 micrometers or smaller, the measure Germany uses for its fireworks particulate estimate.",
+  "section": "costs",
+  "source_url": "https://www.umweltbundesamt.de/en/press/pressinformation/fireworks-produce-2050-tonnes-of-particulate-matter"
+ },
+ {
+  "term": "PM2.5",
+  "definition": "Airborne particles 2.5 micrometers or smaller; in a 1999-2013 study of US monitors, average levels in the 24 hours from 8 p.m. on July 4 ran 42% above the days around it.",
+  "section": "replacements",
+  "source_url": "https://www.sciencedaily.com/releases/2015/06/150630121705.htm"
+ },
+ {
+  "term": "Potassium chlorate",
+  "definition": "An oxidizer discovered by Claude Louis Berthollet in 1787 that brightened fireworks and their colors.",
+  "section": "history",
+  "source_url": "https://www.moas.org/European-Fireworks-in-the-18th-and-19th-Century-1-10538.html"
+ },
+ {
+  "term": "Prerecorded flight",
+  "definition": "A drone show filmed in advance and shown in a broadcast rather than flown live, as with the PyeongChang 2018 record.",
+  "section": "replacements",
+  "source_url": "https://www.intc.com/news-events/press-releases/detail/172/intel-drone-light-show-breaks-guinness-world-records-title"
+ },
+ {
+  "term": "Pretensioner",
+  "definition": "A device that pulls seatbelt slack out in a crash, often driven by a small gas generator.",
+  "section": "elsewhere",
+  "source_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5468019"
+ },
+ {
+  "term": "Proximate pyrotechnics",
+  "definition": "Pyrotechnic effects used indoors or outdoors with an audience close by, covered in the US by NFPA 1126.",
+  "section": "stage",
+  "source_url": "https://standards.globalspec.com/std/442679/nfpa-1126"
+ },
+ {
+  "term": "PSAN",
+  "definition": "Phase-stabilized ammonium nitrate, the Takata inflator propellant that degrades with time, heat cycling and humidity.",
+  "section": "elsewhere",
+  "source_url": "https://www.nhtsa.gov/takata-recall-expansion-what-consumers-need-know"
+ },
+ {
+  "term": "Pyro-musical",
+  "definition": "A fireworks show choreographed to music, judged in competitions in Montreal and Malta.",
+  "section": "shows",
+  "source_url": "https://thecanadianencyclopedia.ca/en/article/l-international-des-feux-loto-quebec"
+ },
+ {
+  "term": "Pyroshock",
+  "definition": "The sharp mechanical shock a pyrotechnic device sends through a structure when it fires.",
+  "section": "elsewhere",
+  "source_url": "https://ntrs.nasa.gov/api/citations/19950024937/downloads/19950024937.pdf"
+ },
+ {
+  "term": "Pyrotechnic effect simulation equipment",
+  "definition": "The NFPA 1126 term that Mesa, Arizona, applies to cold spark devices.",
+  "section": "stage",
+  "source_url": "https://mesaaz.gov/home/showpublisheddocument/48452/638566485869200000"
+ },
+ {
+  "term": "Reciprocal tariffs",
+  "definition": "The 2025 US tariffs imposed under the International Emergency Economic Powers Act (IEEPA); with other duties, tariffs on Chinese fireworks reached 145% in April 2025. On February 20, 2026, the Supreme Court ruled that IEEPA does not authorize the president to impose tariffs.",
+  "section": "industry",
+  "source_url": "https://www.dlapiper.com/en/insights/publications/2026/02/us-supreme-court-holds-ieepa-does-not-authorize-tariffs"
+ },
+ {
+  "term": "Reloadable",
+  "definition": "A tube from which separate shells are fired one at a time; US federal rules ban consumer reloadable shells larger than 1.75 inches in outer diameter.",
+  "section": "injuries",
+  "source_url": "https://www.cpsc.gov/business--manufacturing/business-education/business-guidance/fireworks"
+ },
+ {
+  "term": "Reloadable tube aerial shell",
+  "definition": "A tube that fires separate shells one at a time; US consumer shells are capped at 1.75 inches outer diameter.",
+  "section": "consumer",
+  "source_url": "https://www.cpsc.gov/business--manufacturing/business-education/business-guidance/fireworks"
+ },
+ {
+  "term": "Remote pilot",
+  "definition": "The operator responsible for a drone fleet during a show, including checking conditions such as wind.",
+  "section": "replacements",
+  "source_url": "https://www.thenewdaily.com.au/life/tech/2026/05/26/when-drone-shows-go-wrong"
+ },
+ {
+  "term": "Safe and sane",
+  "definition": "A US movement among city officials for calmer July 4 celebrations; NPR reports more than 460 fireworks deaths on Independence Day 1903.",
+  "section": "history",
+  "source_url": "https://www.npr.org/2024/07/04/nx-s1-5027826/fireworks-history-ancient-china-revolutionary-america"
+ },
+ {
+  "term": "Salute",
+  "definition": "A shell made for a flash and a loud bang.",
+  "section": "shells",
+  "source_url": "https://m.startribune.com/a-field-guide-to-fireworks-to-make-you-a-pyrotechnic-know-it-all/600285982/"
+ },
+ {
+  "term": "Secondary explosion",
+  "definition": "A later blast at a fireworks fire after responders have arrived, as at Tultepec in 2018.",
+  "section": "disasters",
+  "source_url": "https://www.npr.org/2018/07/05/626226922/at-least-19-dead-40-injured-in-fireworks-workshop-explosion-in-mexico"
+ },
+ {
+  "term": "Sho-sanjakudama",
+  "definition": "Nagaoka's giant shell, which blooms to about 650 m across.",
+  "section": "famous",
+  "source_url": "https://www.mlit.go.jp/tagengo-db/common/001564796.pdf"
+ },
+ {
+  "term": "Silent (low-noise) fireworks",
+  "definition": "Displays built from existing, relatively quiet effects such as fountains and roman candles, leaving out loud exploding shells; none is fully silent.",
+  "section": "replacements",
+  "source_url": "https://www.snopes.com/fact-check/silent-fireworks/"
+ },
+ {
+  "term": "SMPTE timecode",
+  "definition": "A timing signal carried as an audio track that a firing controller reads to keep its script in step with the music.",
+  "section": "shows",
+  "source_url": "https://www.cobrafiringsystems.com/smpte"
+ },
+ {
+  "term": "Sodium azide",
+  "definition": "An early, highly toxic airbag propellant that gives off nitrogen when heated; phased out.",
+  "section": "elsewhere",
+  "source_url": "https://teachchemistry.org/pdf/2021/11/23/14/57/21/53524b03-0cd7-468a-91d5-9688ef155ba7/the-story-behind-defective-airbags.pdf"
+ },
+ {
+  "term": "Special study period",
+  "definition": "The month around July 4 when the CPSC collects extra detail on fireworks injuries; in 2023 it ran June 16 to July 16 and held 66% of the year's estimated injuries.",
+  "section": "injuries",
+  "source_url": "https://cpsc.gov/s3fs-public/2023-Fireworks-Annual-Report.pdf"
+ },
+ {
+  "term": "Spotter",
+  "definition": "A crew member who watches the effects area during a show.",
+  "section": "stage",
+  "source_url": "https://pyro.memberclicks.net/assets/2025/Proximate%20Pyrotechnics%20Training%20Program.pdf"
+ },
+ {
+  "term": "Star",
+  "definition": "A small pellet that burns with colored light or sparks; the visible part of a burst.",
+  "section": "shells",
+  "source_url": "https://www.pbs.org/wgbh/nova/fireworks/anat_nf.html"
+ },
+ {
+  "term": "Stars",
+  "definition": "Small pellets made of metal salts that burn with colored light or sparks; the part of the burst you see.",
+  "section": "basics",
+  "source_url": "https://www.pbs.org/wgbh/nova/article/fireworks-chemistry-colors"
+ },
+ {
+  "term": "Strobe",
+  "definition": "Stars that flash on and off, burning in pulses instead of steadily.",
+  "section": "color",
+  "source_url": "https://pyro.memberclicks.net/display-fireworks"
+ },
+ {
+  "term": "Subcontractor",
+  "definition": "A fireworks firm hired by an event's main production company rather than by the city, as Titanium Fireworks is for London's New Year's Eve.",
+  "section": "industry",
+  "source_url": "https://www.london.gov.uk/who-we-are/governance-and-spending/sharing-our-information/foi-disclosure-log/foi-titanium-fireworks-jan-2026"
+ },
+ {
+  "term": "T1 / T2",
+  "definition": "EU categories for theatrical pyrotechnic articles: T1 is low hazard, T2 is for persons with specialist knowledge only.",
+  "section": "stage",
+  "source_url": "https://www.legislation.gov.uk/eudr/2013/29/article/6"
+ },
+ {
+  "term": "Tentative Interim Amendment (TIA)",
+  "definition": "An NFPA change to a code between regular editions, used to add nightclub sprinkler rules after The Station fire.",
+  "section": "nightclubs",
+  "source_url": "https://www.nist.gov/el/summary-actions-needed-andor-taken-recommendations-resulting-station-nightclub-fire-investigation"
+ },
+ {
+  "term": "Time fuse",
+  "definition": "A time-delay fuse inside a shell that sets off its breaks in sequence.",
+  "section": "basics",
+  "source_url": "https://www.pbs.org/wgbh/nova/fireworks/anat_nf.html"
+ },
+ {
+  "term": "Torito",
+  "definition": "A bull-shaped frame of fireworks paraded in Tultepec, Mexico, on the feast of St. John of God.",
+  "section": "famous",
+  "source_url": "https://mexiconewsdaily.com/culture/international-fireworks-festival-opens-lighting-up-tultepecs-skies/"
+ },
+ {
+  "term": "Torpedo (railroad)",
+  "definition": "A small charge strapped to the rail that bangs under a locomotive's wheel to warn the crew to stop; now almost obsolete.",
+  "section": "elsewhere",
+  "source_url": "https://trains.com/?p=39356"
+ },
+ {
+  "term": "Tultepec",
+  "definition": "A town in the State of Mexico that makes about three-quarters of Mexico's fireworks (reported, 2024).",
+  "section": "industry",
+  "source_url": "https://mexiconewsdaily.com/culture/international-fireworks-festival-opens-lighting-up-tultepecs-skies/"
+ },
+ {
+  "term": "Visual distress signal",
+  "definition": "US Coast Guard term for the flares, smoke and lights a boat carries to show it is in distress.",
+  "section": "elsewhere",
+  "source_url": "https://demo2.parks.ca.gov/pages/28702/files/expiredflares_factsheet-for-boatersmarch2022FF-ADA.pdf"
+ },
+ {
+  "term": "Warimono",
+  "definition": "The traditional Japanese spherical shell, which bursts as an even sphere.",
+  "section": "shells",
+  "source_url": "https://www.japan.travel/en/japan-magazine/2008_an-artistic-display-of-lights-in-the-night-sky-a-history-of-japans-spherical-fireworks/"
+ },
+ {
+  "term": "Waterfall",
+  "definition": "A line of gerb-type devices hung upside down to make a curtain of sparks.",
+  "section": "stage",
+  "source_url": "https://pyro.memberclicks.net/assets/docs/Checklists/apacloseproxdescriptionsfinal.pdf"
+ },
+ {
+  "term": "Weather radar bird detection",
+  "definition": "Using the echoes that flocks return on meteorological radar to count birds in flight.",
+  "section": "costs",
+  "source_url": "https://www.uva.nl/en/content/news/news/2023/12/millions-of-birds-lose-precious-energy-due-to-fireworks-on-new-years-eve.html"
+ },
+ {
+  "term": "Wet veilige jaarwisseling",
+  "definition": "The Dutch Safe New Year's Eve Act, which banned consumer fireworks from 2026-08-01.",
+  "section": "rules",
+  "source_url": "https://rijksoverheid.nl/actueel/nieuws/2026/07/01/landelijk-vuurwerkverbod-voor-consumenten-dit-jaar-van-kracht"
+ },
+ {
+  "term": "Willow",
+  "definition": "Glowing stars that droop into an umbrella or willow-tree shape as they fall.",
+  "section": "shells",
+  "source_url": "https://m.startribune.com/a-field-guide-to-fireworks-to-make-you-a-pyrotechnic-know-it-all/600285982/"
+ },
+ {
+  "term": "Winter roost",
+  "definition": "A site where large flocks of blackbirds and starlings sleep together in winter.",
+  "section": "costs",
+  "source_url": "https://audubon.org/news/illegal-fireworks-likely-cause-massive-arkansas-blackbird-deaths"
+ },
+ {
+  "term": "Wire sparkler",
+  "definition": "A metal wire or wood dowel coated with a composition that gives a shower of sparks, a colored flame or a crackle.",
+  "section": "basics",
+  "source_url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2021-09/2018%20APA%2087-1%20A.pdf"
+ },
+ {
+  "term": "Yonshaku-dama",
+  "definition": "The 120 cm (47 in) Japanese shell, the largest of Japan's 14 sizes.",
+  "section": "shells",
+  "source_url": "https://www.japan.travel/en/japan-magazine/2008_an-artistic-display-of-lights-in-the-night-sky-a-history-of-japans-spherical-fireworks/"
+ },
+ {
+  "term": "µg/L",
+  "definition": "Micrograms per liter, a concentration in water.",
+  "section": "costs",
+  "source_url": "https://www.usgs.gov/news/fireworks-likely-caused-water-contamination-mount-rushmore"
+ }
+]

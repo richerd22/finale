@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How a firework works | The Finale</title><meta name="description" content="A display shell is a container packed with small pellets called stars, carried up by a lift charge, timed by a slow fuse and broken open by a burst charge. It is fired from a tube called a mortar; bigger shells go higher, and large ones reach about 1,000 feet. Everything inside burns with oxygen fro"><link rel="canonical" href="https://finale.cold.fyi/basics/"><meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#070815"><meta property="og:type" content="article"><meta property="og:site_name" content="cold.fyi">
+<meta property="og:title" content="How a firework works | The Finale"><meta property="og:description" content="A display shell is a container packed with small pellets called stars, carried up by a lift charge, timed by a slow fuse and broken open by a burst charge. It is fired from a tube called a mortar; bigger shells go higher, and large ones reach about 1,000 feet. Everything inside burns with oxygen fro"><meta property="og:url" content="https://finale.cold.fyi/basics/">
+<meta property="og:image" content="https://finale.cold.fyi/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="preload" href="/fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{var t=localStorage.getItem('finale-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How a firework works", "description": "A display shell is a container packed with small pellets called stars, carried up by a lift charge, timed by a slow fuse and broken open by a burst charge. It is fired from a tube called a mortar; bigger shells go higher, and large ones reach about 1,000 feet. Everything inside burns with oxygen fro", "url": "https://finale.cold.fyi/basics/", "inLanguage": "en", "datePublished": "2026-11-26", "dateModified": "2026-11-26", "image": "https://finale.cold.fyi/og.png", "author": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}, "publisher": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}, "isPartOf": {"@type": "CreativeWork", "name": "The Finale: how fireworks work", "url": "https://finale.cold.fyi/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "The Finale", "item": "https://finale.cold.fyi/"}, {"@type": "ListItem", "position": 2, "name": "How a firework works", "item": "https://finale.cold.fyi/basics/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do fireworks work?", "acceptedAnswer": {"@type": "Answer", "text": "A display shell is fired from a tube called a mortar by a lift charge. A time-delay fuse inside the shell sets off a burst charge, which breaks the shell and throws out burning pellets called stars."}}, {"@type": "Question", "name": "How high do fireworks go?", "acceptedAnswer": {"@type": "Answer", "text": "One display company's rule of thumb is roughly 100 feet of altitude per inch of shell diameter, though it holds better for common shells than giant ones. NOVA says large shells can reach about 1,000 feet."}}, {"@type": "Question", "name": "Why do fireworks not need air to burn?", "acceptedAnswer": {"@type": "Answer", "text": "Their composition holds both a fuel and an oxidizer, and the fuel burns with the oxygen the oxidizer gives up."}}, {"@type": "Question", "name": "What is the difference between a cake and a shell?", "acceptedAnswer": {"@type": "Answer", "text": "A shell is a single shot from one mortar. A cake is a cluster of small tubes linked by fuse that fire small aerial effects in rapid succession."}}, {"@type": "Question", "name": "Why are Japanese fireworks round?", "acceptedAnswer": {"@type": "Answer", "text": "Japanese makers build spherical shells, and the traditional warimono opens as a sphere. American and European shells tend to be cylindrical."}}, {"@type": "Question", "name": "Why do you hear fireworks after you see them?", "acceptedAnswer": {"@type": "Answer", "text": "Light reaches you almost at once, while sound in dry air at 20°C travels at about 343 m/s. The US National Weather Service puts thunder at about 5 seconds per mile, and the farther you are from the burst, the longer the delay."}}]}</script><style>@font-face{font-family:'Anton';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/anton-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:italic;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-latin-400-italic.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/source-serif-4-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-600-normal.woff2) format('woff2')}/* The Finale. Layout: a show site after dark. The hub is a fire-control panel: pick an element and a shell, fire, and the
+   burst blooms in that element's real color. Night navy by default; "Daylight" turns it into cream packaging stock.
+   Headings in a condensed poster face, the kind printed on firework boxes; anything the panel says is monospaced. */
+:root{
+  color-scheme:dark;
+  --bg:#070815; --paper:#0f1124; --paper2:#181b34; --ink:#f3ecdc; --muted:#9a96a8; --line:rgba(243,236,220,.14);
+  --beam:#ffc23a; --beam-ink:#1a0e00; --red:#ff3b3b; --blue:#5b86ff; --link:#ffd56b; --hl:#3a2a0a;
+  --case:#05060f; --case2:#11132a; --etch:#a8a3b4; --glow:rgba(255,120,40,.45);
+  --f-display:"Anton","Impact","Haettenschweiler","Arial Narrow Bold",sans-serif; --f-body:"Source Serif 4","Iowan Old Style",Georgia,serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --measure:66ch;
+}
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]){color-scheme:light;
+  --bg:#f5eedd; --paper:#fbf7ec; --paper2:#e9dfc8; --ink:#1a1420; --muted:#6a5f63; --line:rgba(26,20,32,.17);
+  --beam:#c8102e; --beam-ink:#fff6e8; --red:#c8102e; --blue:#2148b8; --link:#a10d25; --hl:#f6d98c; --glow:rgba(200,16,46,0)}}
+:root[data-theme="light"]{color-scheme:light;
+  --bg:#f5eedd; --paper:#fbf7ec; --paper2:#e9dfc8; --ink:#1a1420; --muted:#6a5f63; --line:rgba(26,20,32,.17);
+  --beam:#c8102e; --beam-ink:#fff6e8; --red:#c8102e; --blue:#2148b8; --link:#a10d25; --hl:#f6d98c; --glow:rgba(200,16,46,0)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.14rem/1.62 var(--f-body)}
+a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--beam);outline-offset:2px;border-radius:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--paper);padding:.5rem 1rem;z-index:9}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.progress{position:fixed;top:0;left:0;height:2px;width:0;background:var(--beam);box-shadow:0 0 10px var(--glow);z-index:20}
+.mast{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.8rem max(16px,env(safe-area-inset-right,0px)) .8rem max(16px,env(safe-area-inset-left,0px));
+  font:600 .74rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;background:var(--case);color:#f3ecdc;border-bottom:1px solid rgba(255,194,58,.5)}
+.mast a{color:#f3ecdc;text-decoration:none}.mast .sep{margin:0 .5rem;color:#5d6873}.mast .nm{color:#ffc23a}
+.theme-btn{font:600 .68rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;background:transparent;color:#f3ecdc;border:1px solid rgba(230,235,238,.35);border-radius:3px;padding:.5rem .7rem;cursor:pointer}
+
+/* hero: the dome and the console */
+.hero{padding:clamp(1.5rem,5vw,3.6rem) max(16px,env(safe-area-inset-right,0px)) 2.4rem max(16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--line);overflow:hidden}
+.hero-in{max-width:78rem;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.2rem,4vw,3.2rem);align-items:center}
+.kicker,.k{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:0 0 .9rem}
+.title{font:400 clamp(2.9rem,9.4vw,7rem)/.98 var(--f-display);letter-spacing:-.02em;text-transform:uppercase;margin:0 0 1.2rem}
+.title span{display:block;color:var(--beam);text-shadow:0 0 28px var(--glow);position:relative;width:max-content;max-width:100%}
+.title span::after{content:none}
+@keyframes fire{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.dek{font:italic 400 clamp(1.2rem,2.4vw,1.5rem)/1.38 var(--f-body);max-width:33rem;margin:0 0 1rem}
+.stats{font:400 .78rem/1.7 var(--f-mono);color:var(--muted)}.stats b{color:var(--ink);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.cta a{font:600 .74rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--ink);border:1px solid var(--ink);border-radius:3px;padding:.85rem 1rem}
+.cta a.primary{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.launch{background:#05060f;border:1px solid rgba(243,236,220,.16);border-radius:10px;padding:clamp(.7rem,2vw,1.1rem);max-width:34rem;margin:0 auto;width:100%;box-shadow:0 30px 60px rgba(0,0,0,.45);color:#f3ecdc}
+.lt-top{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;font:600 .62rem/1.2 var(--f-mono);letter-spacing:.16em;text-transform:uppercase;color:#a8a3b4;padding:0 .1rem .6rem}
+.lt-top b{font:400 1rem/1 var(--f-display);letter-spacing:.06em;color:#ffc23a}
+.sky{display:block;width:100%;aspect-ratio:16/10;border-radius:6px;background:radial-gradient(120% 90% at 50% 100%,#1a1633 0,#070815 62%)}
+.els{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:.35rem;margin-top:.7rem}
+.el{display:grid;gap:.2rem;justify-items:center;padding:.5rem .1rem;border-radius:4px;border:1px solid rgba(243,236,220,.2);background:transparent;color:#f3ecdc;cursor:pointer;min-width:0}
+.el b{font:400 1.05rem/1 var(--f-display);letter-spacing:.02em;color:var(--c,#f3ecdc)}
+.el span{font:600 .52rem/1.1 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:#a8a3b4;text-align:center;overflow-wrap:anywhere}
+.el[aria-pressed="true"]{border-color:#ffc23a;background:rgba(255,194,58,.12)}
+.shs{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.5rem;align-items:center}
+.sh{font:600 .62rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;padding:.6rem .7rem;border-radius:3px;border:1px solid rgba(243,236,220,.22);background:transparent;color:#ddd5c4;cursor:pointer}
+.sh[aria-pressed="true"]{background:#f3ecdc;color:#070815;border-color:#f3ecdc}
+.fire{margin-left:auto;font:400 1.05rem/1 var(--f-display);letter-spacing:.1em;text-transform:uppercase;padding:.6rem 1.3rem;border-radius:3px;border:0;background:#c8102e;color:#fff6e8;cursor:pointer;box-shadow:0 0 18px rgba(255,60,40,.45)}
+.fire:active{transform:translateY(1px)}
+@media (max-width:520px){.els{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+/* contents: the cue list */
+.back{max-width:78rem;margin:2.5rem auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.tracks{background:var(--case);color:var(--etch);border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:clamp(1rem,2.6vw,1.6rem)}
+.tracks .sl{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:#ffc23a;margin:0 0 .7rem}
+.tracks ol{list-style:none;margin:0;padding:0}
+.back .tracks ol{columns:22rem;column-gap:2.4rem}
+.tracks li{break-inside:avoid}
+.tracks li.part{padding:1rem 0 .5rem;font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:#ffc23a;border-top:1px solid rgba(255,194,58,.35);margin-top:.4rem}
+.tracks li a{display:grid;grid-template-columns:2.3rem 1fr auto;gap:.6rem;align-items:baseline;padding:.45rem 0;border-bottom:1px solid rgba(230,235,238,.09);text-decoration:none;color:var(--etch)}
+.tracks .tn{font:600 .66rem/1 var(--f-mono);color:#ffc23a}
+.tracks .tt{font:400 1rem/1.25 var(--f-body);color:#f3ecdc}
+.tracks .td{font:400 .68rem/1 var(--f-mono);color:#6f7a86}
+.tracks li a:hover .tt{color:#fff}.tracks li a.on{background:#ffc23a;border-radius:3px;padding-left:.5rem;padding-right:.5rem;border-color:transparent}
+.tracks li a.on .tt,.tracks li a.on .tn,.tracks li a.on .td{color:#1a0e00}
+
+/* lede, paths */
+.col{max-width:var(--measure);margin:0 auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));min-width:0;overflow-wrap:anywhere}
+.lede{font-size:1.22rem;padding-top:2rem}.lede p:first-of-type::first-letter{font:400 3.1em/.82 var(--f-display);float:left;margin:.1em .14em 0 0;color:var(--beam)}
+.paths{max-width:78rem;margin:0 auto 3rem;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.paths h2{font:400 1.35rem/1.1 var(--f-display);text-transform:uppercase}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem}
+.path{background:var(--paper);border:1px solid var(--line);border-top:2px solid var(--beam);border-radius:6px;padding:1.1rem 1.2rem 1.2rem}
+.path b{font:400 1rem/1.25 var(--f-display);text-transform:uppercase;display:block;margin-bottom:.4rem}.path p{font-size:1rem;margin:.2rem 0 .6rem}
+.path a{font:600 .74rem/1.9 var(--f-mono);margin-right:.5rem}
+
+/* sections */
+.layout{display:grid;grid-template-columns:19rem minmax(0,1fr);gap:2rem;max-width:84rem;margin:0 auto;padding-top:1.4rem}
+.layout>.col{width:100%}.layout>.col.wide{max-width:66rem}.col.wide h1{max-width:22ch}
+.layout>.tracks{position:sticky;top:1rem;align-self:start;max-height:calc(100vh - 2rem);overflow:auto;margin-left:max(16px,env(safe-area-inset-left,0px));font-size:.95rem}
+.layout>.tracks .tt{font-size:.93rem}
+h1{font:400 clamp(1.7rem,4.2vw,2.8rem)/1.08 var(--f-display);text-transform:uppercase;letter-spacing:-.01em;margin:.5rem 0 1.1rem;text-wrap:balance}
+article h3,.col h2{font:600 clamp(1.4rem,3vw,1.8rem)/1.2 var(--f-body);margin:2.4rem 0 .6rem;text-wrap:balance}
+article h3 .anchor,article h4 .anchor{margin-left:.35rem;color:var(--muted);text-decoration:none;opacity:0;font-size:.7em}
+article h3:hover .anchor{opacity:1}
+article h4{font:600 1.15rem/1.3 var(--f-body);margin:1.6rem 0 .3rem}
+.readmeta{font:400 .76rem/1.4 var(--f-mono);color:var(--muted);margin:0}.readmeta .tn{color:var(--beam);font-weight:600}
+p.short{background:var(--paper);border-left:2px solid var(--beam);padding:1rem 1.2rem;border-radius:0 6px 6px 0;font-size:1.12rem}
+.intoc{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:.9rem 1.1rem;margin:1rem 0}
+.intoc ol{margin:.2rem 0 0;padding-left:1.2rem;font-size:.98rem;columns:2;column-gap:2rem}.intoc li{break-inside:avoid}
+sup.fn{font:600 .6em/0 var(--f-mono);margin-left:.08em}sup.fn a{text-decoration:none;color:var(--beam)}
+sup.fn+sup.fn::before{content:",";margin-right:.1em}
+article table{width:100%;border-collapse:collapse;font-size:.98rem;margin:1rem 0;display:block;overflow-x:auto}
+article th,article td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+article th{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+blockquote{margin:1.4rem 0;padding:.2rem 0 .2rem 1.2rem;border-left:2px solid var(--blue);font-style:italic}
+.qa{margin:2.6rem 0;background:var(--paper);border-radius:6px;padding:1rem 1.3rem}.qa dt{font-weight:600;margin-top:.8rem}.qa dd{margin:.2rem 0 0}
+.fix{font:400 .8rem/1.4 var(--f-mono)}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:2.4rem 0}
+nav.pn a{display:block;padding:1rem;border:1px solid var(--line);border-radius:6px;text-decoration:none;color:var(--ink);font:600 1.05rem/1.25 var(--f-body);background:var(--paper)}
+nav.pn a span{display:block;font:600 .68rem/1.4 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}nav.pn .nx{text-align:right}
+.refs{font-size:.93rem;border-top:1px solid var(--line);margin-top:2rem}.refs li{margin:.25rem 0;overflow-wrap:anywhere}
+.allsec{border-top:1px solid var(--beam);margin-top:3rem;padding-top:1rem}
+
+/* modules: always dark, like the room */
+.mod{background:var(--case);color:#f3ecdc;border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:1.2rem clamp(1rem,3vw,1.6rem);margin:2rem 0;min-width:0;max-width:100%;border-top:1px solid #ffc23a;
+  --ink:#f3ecdc;--muted:#9a96a8;--line:rgba(243,236,220,.14);--link:#ffd56b;--paper:#0f1124;--beam:#ffc23a}
+.mod .kick{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:#ffc23a;margin:0}
+.mod h3{font:400 1.15rem/1.25 var(--f-display);text-transform:uppercase;margin:.6rem 0 .5rem;color:#fff}
+.mod-head p{font-size:.98rem;color:#aab4be;margin:.2rem 0 1rem}
+.tools{display:flex;flex-wrap:wrap;gap:.5rem .8rem;align-items:center;margin:.4rem 0 .8rem}
+.tools input{font:400 1rem/1.2 var(--f-mono);padding:.6rem .7rem;border:1px solid var(--line);border-radius:4px;background:#020305;color:#f3ecdc;min-width:min(100%,20rem);flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:.3rem}
+.chips button{font:600 .66rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;padding:.5rem .65rem;border-radius:3px;border:1px solid var(--line);background:transparent;color:#f3ecdc;cursor:pointer}
+.chips button[aria-pressed="true"]{background:#ffc23a;border-color:#ffc23a;color:#1a0e00}
+.cnt{font:600 .66rem/1 var(--f-mono);color:#ffc23a}
+.tbl{overflow-x:auto;max-width:100%}
+.dc{width:100%;border-collapse:collapse;font-size:.96rem;min-width:38rem}
+.dc th,.dc td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+.dc th{white-space:nowrap;font:600 .66rem/1.3 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:#8d98a4}
+.dc td.nm{font:600 1.02rem/1.25 var(--f-body);color:#fff;min-width:11rem}
+.dc .ex{font:400 .72rem/1.4 var(--f-mono);color:#8d98a4}
+.dc td.k{text-transform:none;letter-spacing:0;font:400 .78rem/1.45 var(--f-mono);color:#c6ced6;overflow-wrap:normal}
+.dc .st{display:inline-block;white-space:nowrap;overflow-wrap:normal;font:600 .6rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;padding:.3rem .4rem;border:1px solid currentColor;border-radius:2px;color:#8d98a4}
+.dc .st.law{color:#ff4257}.dc .st.condition{color:#ffb347}.dc .st.guidance{color:#6f97ff}.dc .st.standard{color:#ffc23a}
+.dc tr.hide,.gl li.hide,.tl li.hide{display:none}
+a.s{font:400 .7rem/1 var(--f-mono);margin-left:.25rem}
+.tl{list-style:none;margin:0;padding:0;border-left:1px solid #ffc23a;max-height:34rem;overflow:auto}
+.tl li{padding:.4rem 0 .6rem 1rem;position:relative;font-size:.98rem}.tl li::before{content:"";position:absolute;left:-.3rem;top:.8rem;width:.55rem;height:.55rem;border-radius:50%;background:#ffc23a;box-shadow:0 0 8px rgba(255,194,58,.7)}
+.tl .d{display:block;font:600 .66rem/1.5 var(--f-mono);color:#ffc23a}
+.gl{list-style:none;margin:0;padding:0;columns:20rem;column-gap:2rem}.gl li{break-inside:avoid;margin:0 0 .7rem;font-size:.98rem}.gl dfn{font:600 1.05rem/1.2 var(--f-body);font-style:normal;color:#fff;display:block}
+.res li{margin:.4rem 0;font-size:.98rem}
+#quiz .q{margin:0 0 1.2rem}#quiz .q p{margin:.2rem 0 .5rem;font-size:1.06rem}
+#quiz button{display:block;width:100%;text-align:left;font:400 1rem/1.3 var(--f-body);background:#0c1118;color:#f3ecdc;border:1px solid var(--line);border-radius:4px;padding:.6rem .8rem;margin:.3rem 0;cursor:pointer}
+#quiz button.right{border-color:#ffc23a;background:#0a2415}#quiz button.wrong{border-color:#ff4257;background:#2a0a10}
+#quiz .why{font-size:.96rem;color:#aab4be}
+
+/* footer */
+.foot{background:var(--case);color:var(--etch);margin-top:3rem;padding:2rem max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));font-size:.93rem;border-top:1px solid rgba(255,194,58,.5)}
+.foot-in{max-width:78rem;margin:0 auto}.foot a{color:#f3ecdc}.foot .k{color:#ffc23a}
+.sis{list-style:none;padding:0;columns:18rem;column-gap:2rem;margin:0 0 1.4rem}.sis li{margin:.2rem 0}.sis span{color:var(--etch)}
+
+@media (max-width:980px){.layout{grid-template-columns:minmax(0,1fr)}.layout>.tracks{position:static;max-height:none;margin:0 max(16px,env(safe-area-inset-right,0px)) 1rem max(16px,env(safe-area-inset-left,0px));order:2}}
+@media (max-width:760px){.hero-in{grid-template-columns:minmax(0,1fr)}.intoc ol{columns:1}.pn{grid-template-columns:1fr}nav.pn .nx{text-align:left}}
+@media print{.mast,.tracks,.foot,.progress,.cta,.console{display:none}}
+</style>
+<!-- tpa-meta-pixel: Meta base code. Measurement only - see the footer note. -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2368576097306858');fbq('track','PageView');</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2368576097306858&amp;ev=PageView&amp;noscript=1"/></noscript>
+<style>.px-note{display:block;margin-top:.6em;font-size:.82em;opacity:.72}.px-note a{color:inherit}</style>
+</head><body><a class="skip" href="#main">Skip to the text</a><div class="progress" id="progress" aria-hidden="true"></div>
+<header class="mast"><span><a href="https://cold.fyi">cold.fyi</a><span class="sep">/</span><a href="/" class="nm">The Finale</a></span><button class="theme-btn" id="theme-btn" type="button">Daylight</button></header>
+<div class="layout"><nav class="tracks" aria-label="Sections"><p class="sl">Running order</p><ol><li><a href="/basics/" aria-current=page class=on><span class="tn">01</span><span class="tt">How a firework works</span><span class="td">7 min</span></a></li><li><a href="/history/"><span class="tn">02</span><span class="tt">A short history of fireworks</span><span class="td">10 min</span></a></li><li><a href="/color/"><span class="tn">03</span><span class="tt">The chemistry of color</span><span class="td">8 min</span></a></li><li><a href="/shells/"><span class="tn">04</span><span class="tt">Shells and shapes: peony, willow and the rest</span><span class="td">10 min</span></a></li><li><a href="/shows/"><span class="tn">05</span><span class="tt">How a big fireworks show is made</span><span class="td">7 min</span></a></li><li><a href="/famous/"><span class="tn">06</span><span class="tt">The famous shows: Sydney, Macy&#x27;s, Vegas and beyond</span><span class="td">13 min</span></a></li><li><a href="/industry/"><span class="tn">07</span><span class="tt">The fireworks business: Liuyang, tariffs and family firms</span><span class="td">10 min</span></a></li><li><a href="/consumer/"><span class="tn">08</span><span class="tt">Consumer fireworks: what you can buy and why</span><span class="td">11 min</span></a></li><li><a href="/injuries/"><span class="tn">09</span><span class="tt">Fireworks injuries: what the ER numbers say</span><span class="td">9 min</span></a></li><li><a href="/disasters/"><span class="tn">10</span><span class="tt">When it goes wrong: explosions and disasters</span><span class="td">13 min</span></a></li><li><a href="/stage/"><span class="tn">11</span><span class="tt">Stage pyro: gerbs, flame, CO2 and cold sparks</span><span class="td">15 min</span></a></li><li><a href="/nightclubs/"><span class="tn">12</span><span class="tt">The nightclub fires that changed the rules</span><span class="td">10 min</span></a></li><li><a href="/elsewhere/"><span class="tn">13</span><span class="tt">Pyrotechnics everywhere else</span><span class="td">14 min</span></a></li><li><a href="/costs/"><span class="tn">14</span><span class="tt">The costs: pets, wildlife, air, wildfire and noise</span><span class="td">10 min</span></a></li><li><a href="/replacements/"><span class="tn">15</span><span class="tt">What comes after fireworks: drones, lasers and quiet shows</span><span class="td">9 min</span></a></li><li><a href="/rules/"><span class="tn">16</span><span class="tt">The rules: who regulates fireworks and pyro</span><span class="td">21 min</span></a></li><li><a href="/colors/"><span class="tn">DB</span><span class="tt">Every color</span><span class="td"></span></a></li><li><a href="/shell-types/"><span class="tn">DB</span><span class="tt">Every shell</span><span class="td"></span></a></li><li><a href="/effects/"><span class="tn">DB</span><span class="tt">Every stage effect</span><span class="td"></span></a></li><li><a href="/laws/"><span class="tn">DB</span><span class="tt">Laws by place</span><span class="td"></span></a></li><li><a href="/incidents/"><span class="tn">DB</span><span class="tt">The incident record</span><span class="td"></span></a></li><li><a href="/glossary/"><span class="tn">DB</span><span class="tt">Glossary</span><span class="td"></span></a></li><li><a href="/all/"><span class="tn">DB</span><span class="tt">Everything on one page</span><span class="td"></span></a></li></ol></nav><main class="col" id="main">
+<p class="readmeta"><span class="tn">No. 01</span> · about 7 min · updated November 2026</p>
+<h1>How a firework works</h1>
+<nav class="intoc" aria-label="On this page"><p class="k">In this chapter</p><ol><li><a href="#what-is-inside-an-aerial-shell">What is inside an aerial shell?</a></li><li><a href="#what-does-the-mortar-do">What does the mortar do?</a></li><li><a href="#how-high-do-fireworks-go">How high do fireworks go?</a></li><li><a href="#what-does-the-oxidizer-do">What does the oxidizer do?</a></li><li><a href="#what-is-black-powder">What is black powder?</a></li><li><a href="#how-does-a-shell-make-a-shape">How does a shell make a shape?</a></li><li><a href="#why-do-some-stars-sparkle-flash-or-crackle">Why do some stars sparkle, flash or crackle?</a></li><li><a href="#what-is-the-difference-between-a-cake-a-shell-and-a-ground-item">What is the difference between a cake, a shell and a ground item?</a></li><li><a href="#why-do-you-see-the-burst-before-you-hear-it">Why do you see the burst before you hear it?</a></li></ol></nav>
+<article><p class="short"><strong>The short version:</strong> A display shell is a container packed with small pellets called stars, carried up by a lift charge, timed by a slow fuse and broken open by a burst charge.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> It is fired from a tube called a mortar; bigger shells go higher, and large ones reach about 1,000 feet.<sup class="fn"><a href="#src-2" data-n="2">2</a></sup><sup class="fn"><a href="#src-1" data-n="1">1</a></sup> Everything inside burns with oxygen from an ingredient it carries, the oxidizer, and the flash reaches you before the boom because light outruns sound.<sup class="fn"><a href="#src-3" data-n="3">3</a></sup><sup class="fn"><a href="#src-4" data-n="4">4</a></sup></p>
+<h3 id="what-is-inside-an-aerial-shell">What is inside an aerial shell?<a class="anchor" href="#what-is-inside-an-aerial-shell" aria-label="Link to this">#</a></h3>
+<p>Before it is lit, a star is a dull little pellet, "small spheres or cubes made of metal salts," and nothing about it suggests color.<sup class="fn"><a href="#src-5" data-n="5">5</a></sup> The color, the sparkle and the shape of the burst all come from those pellets. The rest of the shell is there to get them to the right height and let them go.</p>
+<p>NOVA's anatomy of a display shell names five working parts.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup><sup class="fn"><a href="#src-5" data-n="5">5</a></sup></p>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Shell</strong> (casing)</td>
+<td>The outer container that flies up and bursts</td>
+</tr>
+<tr>
+<td><strong>Stars</strong></td>
+<td>Pellets that burn with colored light or sparks; the part you see</td>
+</tr>
+<tr>
+<td><strong>Burst charge</strong></td>
+<td>Black powder inside that breaks the shell open and throws the stars outward</td>
+</tr>
+<tr>
+<td><strong>Lift charge</strong></td>
+<td>Black powder in a pouch at the bottom that throws the shell out of the mortar</td>
+</tr>
+<tr>
+<td><strong>Time fuse</strong></td>
+<td>A time-delay fuse inside the shell that sets off the breaks in sequence</td>
+</tr>
+</tbody>
+</table>
+<p>The <strong>lift charge</strong> traps heat and gas that push against the launch tube and hurl the shell into the sky.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> A <strong>time fuse</strong> buried inside the shell leads to its core and sets off each break in turn.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> Each break has its own <strong>burst charge</strong>, which throws out the stars. Heavy wrapping lets a break resist the blast and bottle up its force, and the more it holds, the bigger the display.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> Some breaks also carry sound charges for the bangs, usually with a bright white flash.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup></p>
+<p>A <strong>multibreak</strong> shell holds several breaks, sometimes shells within shells, that go off in two or three stages.<sup class="fn"><a href="#src-5" data-n="5">5</a></sup> In NOVA's description of a three-break shell, the middle break is timed for the highest point of the flight, the first a little before and the third a little after.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> When the small shells inside are all the same size and type, the trade calls them "Thousands".<sup class="fn"><a href="#src-6" data-n="6">6</a></sup></p>
+<h3 id="what-does-the-mortar-do">What does the mortar do?<a class="anchor" href="#what-does-the-mortar-do" aria-label="Link to this">#</a></h3>
+<p>The <strong>mortar</strong> is the launch tube, and it is less a cannon than a sleeve: the lift charge's gas pushes against it to throw the shell out.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> The shell has to fit snugly, or the pressure escapes around it and the firework can misfire.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup></p>
+<p>A tube on the ground can also fire something that never flies as a shell. A <strong>mine</strong> is a ground firework that fires stars or other effects into the sky from a canister. The American Pyrotechnics Association says mines are usually 3 to 5 inches in diameter.<sup class="fn"><a href="#src-6" data-n="6">6</a></sup></p>
+<h3 id="how-high-do-fireworks-go">How high do fireworks go?<a class="anchor" href="#how-high-do-fireworks-go" aria-label="Link to this">#</a></h3>
+<p>Bigger shells go higher. One display company gives a rule of thumb of "roughly 100 feet of altitude per inch of shell diameter," and adds that it works better for common display shells than for giant ones, since lift, shell design and maker all change real results.<sup class="fn"><a href="#src-2" data-n="2">2</a></sup> By that rule a 3-inch shell would break around 300 feet and a 6-inch shell around 600. It is one company's estimate, not an official table. NOVA puts the ceiling for large shells at about 1,000 feet.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup></p>
+<p>Japan measures in centimeters. Japanese shells come in 14 sizes, from 6 cm (2.4 inches) up to the 120 cm (47 inches) yonshaku-dama, which is said to be the largest in the world.<sup class="fn"><a href="#src-7" data-n="7">7</a></sup> A shell bursts to nearly a thousand times its own size.<sup class="fn"><a href="#src-7" data-n="7">7</a></sup></p>
+<p>At the far end of the record books, National Geographic reported that the Grucci family fired a 2,397-pound shell off the Burj Khalifa in Dubai on January 1, 2018, and that it reached almost 4,000 feet.<sup class="fn"><a href="#src-8" data-n="8">8</a></sup></p>
+<table>
+<thead>
+<tr>
+<th>Measure</th>
+<th>Figure</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Height per inch of shell diameter</td>
+<td>about 100 ft</td>
+<td>Estimate, one show company (2026 page)<sup class="fn"><a href="#src-2" data-n="2">2</a></sup></td>
+</tr>
+<tr>
+<td>Large display shells</td>
+<td>up to about 1,000 ft</td>
+<td>Reported, NOVA (2002)<sup class="fn"><a href="#src-1" data-n="1">1</a></sup></td>
+</tr>
+<tr>
+<td>Japanese shell sizes</td>
+<td>14 sizes, 6-120 cm</td>
+<td>Reported, JNTO (2020)<sup class="fn"><a href="#src-7" data-n="7">7</a></sup></td>
+</tr>
+<tr>
+<td>Burst size vs shell size</td>
+<td>nearly 1,000 times</td>
+<td>Reported, JNTO (2020)<sup class="fn"><a href="#src-7" data-n="7">7</a></sup></td>
+</tr>
+<tr>
+<td>Burj Khalifa shell, 2018</td>
+<td>2,397 lb, almost 4,000 ft</td>
+<td>Reported<sup class="fn"><a href="#src-8" data-n="8">8</a></sup></td>
+</tr>
+</tbody>
+</table>
+<h3 id="what-does-the-oxidizer-do">What does the oxidizer do?<a class="anchor" href="#what-does-the-oxidizer-do" aria-label="Link to this">#</a></h3>
+<p>A firework does not wait for air. Its composition holds both a fuel and an <strong>oxidizer</strong>, and the fuel burns with the oxygen the oxidizer gives up.<sup class="fn"><a href="#src-3" data-n="3">3</a></sup></p>
+<p>The oxidizer shapes the look as well as the burn. Berthollet's discovery of potassium chlorate, "a powerful oxidizer," in 1787 let fireworks burn brighter and made added colors look more vivid.<sup class="fn"><a href="#src-9" data-n="9">9</a></sup> Perchlorate oxidizers, according to a University of Bristol chemistry project, "enrich" reds and blues.<sup class="fn"><a href="#src-3" data-n="3">3</a></sup> Which metal gives which color, and why blue is the one nobody has perfected, is the business of <a href="/color/">the color chapter</a>.</p>
+<h3 id="what-is-black-powder">What is black powder?<a class="anchor" href="#what-is-black-powder" aria-label="Link to this">#</a></h3>
+<p><strong>Black powder</strong> is the original gunpowder, and in a display shell it does both of the heavy jobs: the lift and the burst.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> Its three ingredients are potassium nitrate, sulfur and charcoal.<sup class="fn"><a href="#src-9" data-n="9">9</a></sup> Chinese alchemists made it, though popular histories give different dates. The Smithsonian Science Education Center says around 800 AD, NPR says around the ninth century, and National Geographic and the Museum of Arts &amp; Sciences say about 600 AD.<sup class="fn"><a href="#src-10" data-n="10">10</a></sup><sup class="fn"><a href="#src-11" data-n="11">11</a></sup><sup class="fn"><a href="#src-8" data-n="8">8</a></sup><sup class="fn"><a href="#src-9" data-n="9">9</a></sup></p>
+<h3 id="how-does-a-shell-make-a-shape">How does a shell make a shape?<a class="anchor" href="#how-does-a-shell-make-a-shape" aria-label="Link to this">#</a></h3>
+<p>A <strong>peony</strong> is a sphere of colored stars and the most commonly seen shell type; give the stars spark trails and the same sphere becomes a <strong>chrysanthemum</strong>.<sup class="fn"><a href="#src-6" data-n="6">6</a></sup><sup class="fn"><a href="#src-12" data-n="12">12</a></sup> A <strong>willow</strong> is a ring of glowing stars that falls toward the ground in an umbrella shape, a <strong>palm</strong> sends up a rising comet "trunk" before throwing out large trailing stars as fronds, and a <strong>crossette</strong> throws large stars that break into smaller ones in a crisscross grid.<sup class="fn"><a href="#src-12" data-n="12">12</a></sup><sup class="fn"><a href="#src-6" data-n="6">6</a></sup></p>
+<p>Shape starts with the casing too. Japanese shells are spherical, while American and European shells "tend to be cylindrical," and the fifth-generation maker Tadanobu Komatsu says a Japanese shell has "got to form a perfect sphere."<sup class="fn"><a href="#src-7" data-n="7">7</a></sup> Cylinders have their uses: the APA notes that some dahlia shells are cylindrical so they can hold larger stars, and that salutes, the flash-and-bang shells, are often cylindrical to hold more flash powder.<sup class="fn"><a href="#src-6" data-n="6">6</a></sup> For consumer shells, one US retailer says ball shells generally break in a "perfect circular pattern," while canister shells break less predictably and can look oval or even bowtie-shaped.<sup class="fn"><a href="#src-13" data-n="13">13</a></sup></p>
+<p>Japan's traditional round shell, the <strong>warimono</strong>, opens as a sphere often designed to look like a chrysanthemum or peony, and some fizzle out slowly and droop like a wilting flower.<sup class="fn"><a href="#src-7" data-n="7">7</a></sup> Japanese techniques can give one burst up to six overlapping rings, and layered stars can make a single burst change color up to 10 times.<sup class="fn"><a href="#src-7" data-n="7">7</a></sup></p>
+<h3 id="why-do-some-stars-sparkle-flash-or-crackle">Why do some stars sparkle, flash or crackle?<a class="anchor" href="#why-do-some-stars-sparkle-flash-or-crackle" aria-label="Link to this">#</a></h3>
+<p>A star can do more than glow. The size of the metal grains in it matters: larger particles hold their heat longer and keep burning as they fly, throwing white sparks instead of one big flash.<sup class="fn"><a href="#src-3" data-n="3">3</a></sup></p>
+<p>The APA's glossary lists effects that change how a star burns over time. <strong>Strobe</strong> stars "flash on and off," pulsing in the dark rather than burning steadily.<sup class="fn"><a href="#src-6" data-n="6">6</a></sup> <strong>Crackling rain</strong> is large, slow-burning stars that leave glittering sparks and make a loud sizzling noise.<sup class="fn"><a href="#src-6" data-n="6">6</a></sup> A <strong>comet</strong> is a single solid star with a long trail, often launched several at a time.<sup class="fn"><a href="#src-12" data-n="12">12</a></sup></p>
+<p>Every named effect, from kamuro to spider, is laid out on the <a href="/shells/">shell types page</a>.</p>
+<h3 id="what-is-the-difference-between-a-cake-a-shell-and-a-ground-item">What is the difference between a cake, a shell and a ground item?<a class="anchor" href="#what-is-the-difference-between-a-cake-a-shell-and-a-ground-item" aria-label="Link to this">#</a></h3>
+<p>A single shell is one shot from one mortar, whether it breaks once or several times. A <strong>cake</strong> is a cluster of small tubes linked by fuse that fire small aerial effects in rapid succession.<sup class="fn"><a href="#src-6" data-n="6">6</a></sup> The APA gives cake tubes as 1/4 inch to 4 inches across, and some cakes are 2.5- to 4-inch shells fused together in single-shot tubes.<sup class="fn"><a href="#src-6" data-n="6">6</a></sup></p>
+<p>Ground items keep their effects low. The mine is the display version, a burst of stars thrown up from a canister on the ground.<sup class="fn"><a href="#src-6" data-n="6">6</a></sup> Among the <a href="/consumer/">fireworks people buy</a>, the APA glossary defines a <strong>fountain</strong> as a "device that projects a spray of sparks."<sup class="fn"><a href="#src-14" data-n="14">14</a></sup> The APA's consumer fireworks standard describes a <strong>ground spinner</strong> as a device whose colored sparks vent out of an opening and make it "spin rapidly on the ground," and a <strong>wire sparkler</strong> or dipped stick as a metal wire or wood dowel coated with a composition that gives a shower of sparks, a colored flame or a crackle.<sup class="fn"><a href="#src-15" data-n="15">15</a></sup></p>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Fired from</th>
+<th>What it does</th>
+<th>Size</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Single shell</td>
+<td>One mortar</td>
+<td>One shell, one or several breaks overhead</td>
+<td>Varies</td>
+</tr>
+<tr>
+<td>Cake</td>
+<td>Its own block of linked tubes</td>
+<td>Many small shots in fast sequence</td>
+<td>Tubes 1/4-4 in; some hold 2.5-4 in shells (APA)</td>
+</tr>
+<tr>
+<td>Mine</td>
+<td>A canister on the ground</td>
+<td>Stars or other effects thrown into the sky</td>
+<td>Usually 3-5 in (APA)</td>
+</tr>
+<tr>
+<td>Fountain</td>
+<td>The ground</td>
+<td>A spray of sparks</td>
+<td>Not given</td>
+</tr>
+<tr>
+<td>Ground spinner</td>
+<td>The ground</td>
+<td>Spins, throwing colored sparks</td>
+<td>Not given</td>
+</tr>
+</tbody>
+</table>
+<h3 id="why-do-you-see-the-burst-before-you-hear-it">Why do you see the burst before you hear it?<a class="anchor" href="#why-do-you-see-the-burst-before-you-hear-it" aria-label="Link to this">#</a></h3>
+<p>You see a flash immediately; the sound comes after. Sound in dry air at 20°C travels at about 343 m/s,<sup class="fn"><a href="#src-16" data-n="16">16</a></sup> and the US National Weather Service's figure for thunder is about 5 seconds to travel a mile.<sup class="fn"><a href="#src-4" data-n="4">4</a></sup> The farther back you stand, the longer the gap between the stars opening and the bang. For how that boom compares with every other noise a city makes, see <a href="https://noise.cold.fyi/">the city noise guide</a>.</p></article>
+<section class="qa"><h2>Quick answers</h2><dl><dt>How do fireworks work?</dt><dd>A display shell is fired from a tube called a mortar by a lift charge. A time-delay fuse inside the shell sets off a burst charge, which breaks the shell and throws out burning pellets called stars.</dd><dt>How high do fireworks go?</dt><dd>One display company&#x27;s rule of thumb is roughly 100 feet of altitude per inch of shell diameter, though it holds better for common shells than giant ones. NOVA says large shells can reach about 1,000 feet.</dd><dt>Why do fireworks not need air to burn?</dt><dd>Their composition holds both a fuel and an oxidizer, and the fuel burns with the oxygen the oxidizer gives up.</dd><dt>What is the difference between a cake and a shell?</dt><dd>A shell is a single shot from one mortar. A cake is a cluster of small tubes linked by fuse that fire small aerial effects in rapid succession.</dd><dt>Why are Japanese fireworks round?</dt><dd>Japanese makers build spherical shells, and the traditional warimono opens as a sphere. American and European shells tend to be cylindrical.</dd><dt>Why do you hear fireworks after you see them?</dt><dd>Light reaches you almost at once, while sound in dry air at 20°C travels at about 343 m/s. The US National Weather Service puts thunder at about 5 seconds per mile, and the farther you are from the burst, the longer the delay.</dd></dl></section>
+<p class="fix"><a href="mailto:hello@thirdpolararch.com?subject=finale.cold.fyi%20-%20basics">Spot a mistake? Tell us.</a></p>
+<nav class="pn"><span></span><a class="nx" href="/history/"><span>Next</span>A short history of fireworks</a></nav>
+<section class="refs"><h2>Sources for this chapter</h2><ol><li id="src-1" value="1"><a href="https://www.pbs.org/wgbh/nova/fireworks/anat_nf.html" rel="noopener" target="_blank">NOVA Online (PBS/WGBH): Fireworks! Anatomy of a Firework</a></li><li id="src-2" value="2"><a href="https://pyroinnovations.com/display-fireworks-facts" rel="noopener" target="_blank">Pyro Innovations: Display Fireworks Facts</a></li><li id="src-3" value="3"><a href="https://www.chm.bris.ac.uk/webprojects1997/RebeccaH/" rel="noopener" target="_blank">University of Bristol School of Chemistry: The Chemistry of Fireworks</a></li><li id="src-4" value="4"><a href="https://www.weather.gov/safety/lightning-science-thunder" rel="noopener" target="_blank">US National Weather Service (NOAA): Understanding Lightning: Thunder</a></li><li id="src-5" value="5"><a href="https://www.pbs.org/wgbh/nova/article/fireworks-chemistry-colors" rel="noopener" target="_blank">PBS NOVA: The science of fireworks</a></li><li id="src-6" value="6"><a href="https://pyro.memberclicks.net/display-fireworks" rel="noopener" target="_blank">American Pyrotechnics Association: Display Fireworks (glossary)</a></li><li id="src-7" value="7"><a href="https://www.japan.travel/en/japan-magazine/2008_an-artistic-display-of-lights-in-the-night-sky-a-history-of-japans-spherical-fireworks/" rel="noopener" target="_blank">JNTO JAPAN Monthly Web Magazine: An Artistic Display of Lights in the Night Sky - A History of Japan&#x27;s Spherical Fireworks</a></li><li id="src-8" value="8"><a href="https://www.nationalgeographic.com/culture/article/how-fireworks-came-to-america" rel="noopener" target="_blank">National Geographic: Red, white, and boom? How fireworks came to America</a></li><li id="src-9" value="9"><a href="https://www.moas.org/European-Fireworks-in-the-18th-and-19th-Century-1-10538.html" rel="noopener" target="_blank">Museum of Arts &amp; Sciences: European Fireworks in the 18th and 19th Century</a></li><li id="src-10" value="10"><a href="https://torch.si.edu/2019/07/the-evolution-of-fireworks" rel="noopener" target="_blank">Smithsonian Science Education Center: The evolution of fireworks</a></li><li id="src-11" value="11"><a href="https://www.npr.org/2024/07/04/nx-s1-5027826/fireworks-history-ancient-china-revolutionary-america" rel="noopener" target="_blank">NPR: The explosive history of fireworks, from ancient China to Revolutionary America</a></li><li id="src-12" value="12"><a href="https://m.startribune.com/a-field-guide-to-fireworks-to-make-you-a-pyrotechnic-know-it-all/600285982/" rel="noopener" target="_blank">Star Tribune: A field guide to fireworks to make you a pyrotechnic know-it-all</a></li><li id="src-13" value="13"><a href="https://keystonefireworks.com/?p=3538" rel="noopener" target="_blank">Keystone Fireworks: What&#x27;s the Difference Between Ball Shells and Canister Shells?</a></li><li id="src-14" value="14"><a href="https://pyro.memberclicks.net/glossary-of-pyrotechnic-terms" rel="noopener" target="_blank">American Pyrotechnics Association: Glossary of Fireworks Terms</a></li><li id="src-15" value="15"><a href="https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2021-09/2018%20APA%2087-1%20A.pdf" rel="noopener" target="_blank">American Pyrotechnics Association: APA Standard 87-1A (2018), consumer fireworks (PHMSA copy)</a></li><li id="src-16" value="16"><a href="https://hyperphysics.gsu.edu/hbase/Sound/souspe3.html" rel="noopener" target="_blank">HyperPhysics, Georgia State University: Speed of Sound</a></li></ol></section>
+</main></div><footer class="foot"><div class="foot-in"><p class="k">More deep dives from cold.fyi</p><ul class="sis"><li><a href="https://beam.cold.fyi/">The Beam</a> <span>- how lasers work</span></li><li><a href="https://noise.cold.fyi/">The Noise</a> <span>- every sound in a city</span></li><li><a href="https://wristband.cold.fyi/">The Wristband</a> <span>- how music festivals work</span></li><li><a href="https://showfile.cold.fyi/">The Show File</a> <span>- how a dance music show is made</span></li><li><a href="https://flip.cold.fyi/">The Flip</a> <span>- how sampling works</span></li><li><a href="https://groove.cold.fyi/">The Groove</a> <span>- how a vinyl record is made</span></li><li><a href="https://radiowheel.cold.fyi/">The Radio Wheel</a> <span>- every GTA radio station, song and talk show</span></li><li><a href="https://polo.cold.fyi/">Polo</a> <span>- how Coachella works</span></li><li><a href="https://lastcall.cold.fyi/">Last Call</a> <span>- how nightlife works</span></li><li><a href="https://tickets.cold.fyi/">The Ticket</a> <span>- how a concert ticket gets from artist to fan</span></li><li><a href="https://airwaves.cold.fyi/">The Airwaves</a> <span>- every radio signal over a city</span></li><li><a href="https://streetcode.cold.fyi/">Street Code</a> <span>- every mark on the street</span></li><li><a href="https://works.cold.fyi/">How a City Works</a> <span>- the systems under every street</span></li><li><a href="https://penamnesty.cold.fyi/">The Pens Went Away</a> <span>- pharma swag</span></li></ul>
+<p>made with &lt;3 in boston · <a href="https://thirdpolararch.com">Third Polar Arch</a> · Independent. Not affiliated with any manufacturer, retailer, show company, city, venue or agency named here. General information, not safety or legal advice, and never a how-to.
+<a href="/corrections/">Corrections</a> · <a href="/sources/">All 245 sources</a> · <a href="/llms.txt">llms.txt</a> · <a href="mailto:hello@thirdpolararch.com?subject=finale.cold.fyi">hello@thirdpolararch.com</a></p><span class="px-note">A Meta pixel counts visits from our ads - <a href="https://thirdpolararch.com/privacy">what we collect</a>.</span></div></footer>
+<script>(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var all = function (sel, root) { return [].slice.call((root || document).querySelectorAll(sel)); };
+  var norm = function (s) { return (s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase(); };
+  function readJSON(id) { try { return JSON.parse($(id).textContent); } catch (e) { return null; } }
+  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+
+  /* theme: system by default, remembered per viewer */
+  var tb = $("theme-btn"), root = document.documentElement;
+  function isDark() { var t = root.dataset.theme; return t ? t === "dark" : !window.matchMedia("(prefers-color-scheme: light)").matches; }
+  function label() { if (tb) tb.textContent = isDark() ? "Daylight" : "Night"; }
+  if (tb) { label(); tb.addEventListener("click", function () { var n = isDark() ? "light" : "dark"; root.dataset.theme = n; store("finale-theme", n); label(); }); }
+
+  /* reading progress */
+  var pr = $("progress");
+  if (pr) window.addEventListener("scroll", function () {
+    var h = document.documentElement, max = h.scrollHeight - h.clientHeight;
+    pr.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + "%";
+  }, { passive: true });
+
+  /* footnotes: hover or focus shows the source title */
+  all("sup.fn a").forEach(function (a) {
+    var li = $("src-" + a.dataset.n); if (li) a.title = li.textContent.trim();
+  });
+
+  /* chip groups + search filter helper */
+  function filter(input, chipsSel, items, attrS, attrK) {
+    var q = $(input), k = "", chips = all(chipsSel);
+    function go() {
+      var t = norm(q ? q.value.trim() : ""), n = 0;
+      items.forEach(function (el) {
+        var m = (!t || norm(el.dataset[attrS] || el.textContent).indexOf(t) > -1) && (!k || el.dataset[attrK] === k);
+        el.classList.toggle("hide", !m); if (m) n++;
+      });
+      return n;
+    }
+    chips.forEach(function (b) { b.addEventListener("click", function () { k = b.dataset[attrK]; chips.forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); after(go()); }); });
+    var cnt = null, after = function (n) { if (cnt) cnt.textContent = n + " of " + items.length; };
+    if (q) q.addEventListener("input", function () { after(go()); });
+    return function (c) { cnt = c; after(go()); };
+  }
+  [["co", "#colors"], ["sh", "#shells"], ["ef", "#effects"], ["la", "#laws"], ["in", "#incidents"]].forEach(function (t) {
+    var rows = all("#" + t[0] + "-list tr");
+    if (rows.length) filter(t[0] + "-q", t[1] + " .chips button", rows, "s", "k")($(t[0] + "-cnt"));
+  });
+  var gl = all("#gl-list li");
+  if (gl.length) filter("gl-q", "#glossary .chips button", gl, "s", "x")(null);
+  var tl = all("#tl-list li");
+  if (tl.length) filter(null, "#timeline .chips button", tl, "s", "era")(null);
+
+  /* fire control: pick an element and a shell, fire, and the burst blooms in that element's color */
+  var cv = $("sky");
+  if (cv && cv.getContext) {
+    var ctx = cv.getContext("2d"), W = 0, H = 0, D = 1, parts = [], rockets = [], stars = [];
+    var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches, running = false;
+    var color = "#ff2d3a", elName = "Strontium", elLabel = "red", shell = "peony", read = $("lt-read");
+    function size() {
+      var r = cv.getBoundingClientRect(); D = Math.min(2, window.devicePixelRatio || 1);
+      W = cv.width = Math.max(2, Math.round(r.width * D)); H = cv.height = Math.max(2, Math.round(r.height * D));
+      stars = []; for (var i = 0; i < 60; i++) stars.push([Math.random() * W, Math.random() * H * .8, Math.random() * 1.2 * D + .3]);
+    }
+    function rgb(h) { var n = parseInt(h.slice(1), 16); return [(n >> 16) & 255, (n >> 8) & 255, n & 255]; }
+    function burst(x, y) {
+      var c = rgb(color), n = shell === "ring" ? 64 : shell === "crossette" ? 18 : 90, sp = Math.min(W, H) * (shell === "willow" ? .0065 : .0085);
+      for (var i = 0; i < n; i++) {
+        var a = shell === "ring" ? (i / n) * Math.PI * 2 : Math.random() * Math.PI * 2, v = shell === "ring" ? sp : sp * (.35 + Math.random() * .75);
+        var vx = Math.cos(a) * v, vy = Math.sin(a) * v * (shell === "ring" ? .45 : 1);
+        parts.push({ x: x, y: y, vx: vx, vy: vy, life: 1, decay: shell === "willow" ? .0055 : .008 + Math.random() * .005, c: shell === "willow" ? [255, 196, 90] : c, g: shell === "willow" ? .012 : .028, split: shell === "crossette" ? 1 : 0, drag: shell === "willow" ? .985 : .975 });
+      }
+    }
+    function fire() {
+      if (!W) size();
+      var x = W * (.3 + Math.random() * .4), ty = H * (.22 + Math.random() * .16);
+      if (still) { burst(x, ty); for (var k = 0; k < 40; k++) step(); paint(); return; }
+      rockets.push({ x: W / 2, y: H, tx: x, ty: ty, t: 0 });
+      if (!running) { running = true; requestAnimationFrame(loop); }
+    }
+    function step() {
+      for (var r = rockets.length - 1; r >= 0; r--) {
+        var R = rockets[r]; R.t += .035;
+        R.cx = W / 2 + (R.tx - W / 2) * R.t; R.cy = H - (H - R.ty) * (1 - Math.pow(1 - R.t, 2));
+        if (R.t >= 1) { burst(R.tx, R.ty); rockets.splice(r, 1); }
+      }
+      for (var i = parts.length - 1; i >= 0; i--) {
+        var p = parts[i]; p.vx *= p.drag; p.vy = p.vy * p.drag + p.g * D; p.x += p.vx; p.y += p.vy; p.life -= p.decay;
+        if (p.split && p.life < .62) {
+          p.split = 0;
+          for (var q = 0; q < 4; q++) { var a = Math.atan2(p.vy, p.vx) + q * Math.PI / 2 + Math.PI / 4; parts.push({ x: p.x, y: p.y, vx: Math.cos(a) * 1.6 * D, vy: Math.sin(a) * 1.6 * D, life: .6, decay: .016, c: p.c, g: .028, split: 0, drag: .97 }); }
+        }
+        if (p.life <= 0) parts.splice(i, 1);
+      }
+    }
+    function paint() {
+      ctx.globalCompositeOperation = "source-over";
+      ctx.fillStyle = "rgba(7,8,21,.24)"; ctx.fillRect(0, 0, W, H);
+      ctx.fillStyle = "rgba(255,246,224,.5)"; stars.forEach(function (s) { ctx.fillRect(s[0], s[1], s[2], s[2]); });
+      ctx.globalCompositeOperation = "lighter";
+      rockets.forEach(function (R) { ctx.fillStyle = "#fff6e0"; ctx.beginPath(); ctx.arc(R.cx, R.cy, 1.8 * D, 0, 7); ctx.fill(); });
+      parts.forEach(function (p) {
+        ctx.fillStyle = "rgba(" + p.c[0] + "," + p.c[1] + "," + p.c[2] + "," + Math.max(0, p.life) + ")";
+        ctx.beginPath(); ctx.arc(p.x, p.y, (1.3 + p.life * 1.9) * D, 0, 7); ctx.fill();
+      });
+      ctx.globalCompositeOperation = "source-over";
+      ctx.fillStyle = "#1a1c33"; ctx.fillRect(W / 2 - 6 * D, H - 18 * D, 12 * D, 18 * D);
+    }
+    function loop() { step(); paint(); if (parts.length || rockets.length) requestAnimationFrame(loop); else running = false; }
+    function setRead() { if (read) read.textContent = elName + " · " + elLabel + " · " + shell; }
+    all(".launch .el").forEach(function (b) {
+      b.addEventListener("click", function () {
+        color = b.dataset.c; elName = b.dataset.n; elLabel = b.dataset.l;
+        all(".launch .el").forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); setRead(); fire();
+      });
+    });
+    all(".launch .sh").forEach(function (b) {
+      b.addEventListener("click", function () { shell = b.dataset.s; all(".launch .sh").forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); setRead(); });
+    });
+    var fb = $("fire"); if (fb) fb.addEventListener("click", fire);
+    size(); setRead(); paint();
+    window.addEventListener("resize", function () { size(); paint(); });
+    setTimeout(fire, 500);
+  }
+  /* quiz */
+  var qd = readJSON("quiz-data"), qz = $("quiz");
+  if (qd && qz) {
+    var score = 0, done = 0;
+    qd.forEach(function (q, i) {
+      var d = document.createElement("div"); d.className = "q";
+      d.innerHTML = "<p><b>" + (i + 1) + ".</b> " + q.q.replace(/</g, "&lt;") + "</p>";
+      q.options.forEach(function (o, j) {
+        var b = document.createElement("button"); b.type = "button"; b.textContent = o;
+        b.addEventListener("click", function () {
+          if (d.dataset.done) return; d.dataset.done = 1; done++;
+          if (j === q.answer) { score++; b.classList.add("right"); } else { b.classList.add("wrong"); d.querySelectorAll("button")[q.answer].classList.add("right"); }
+          var w = document.createElement("p"); w.className = "why";
+          w.innerHTML = q.why.replace(/</g, "&lt;") + (q.section ? ' <a href="/' + q.section + '/">Read more</a>' : "") + (done === qd.length ? " <b>Score: " + score + " of " + qd.length + ".</b>" : "");
+          d.appendChild(w);
+        });
+        d.appendChild(b);
+      });
+      qz.appendChild(d);
+    });
+  }
+})();
+</script></body></html>

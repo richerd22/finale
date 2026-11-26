@@ -1,0 +1,162 @@
+[
+ {
+  "name": "Enschede fireworks disaster",
+  "year": 2000,
+  "place": "Enschede, Netherlands",
+  "kind": "Factory or warehouse",
+  "toll": "23 dead including 4 firefighters, 947 injured (official)",
+  "what": "A fireworks storage site in a residential area caught fire; major blasts followed about 50 minutes after the first fireworks went off. About 177 tonnes were stored against a permit for 158.5 tonnes.",
+  "finding": "Cause of ignition never established; failures in permitting, inspection and enforcement found",
+  "source_url": "https://minerva.jrc.ec.europa.eu/en/shorturl/minerva/11_nov_10_incident_enschede_13_may_2000pdf"
+ },
+ {
+  "name": "The Station nightclub fire",
+  "year": 2003,
+  "place": "West Warwick, Rhode Island, US",
+  "kind": "Nightclub or venue",
+  "toll": "100 dead",
+  "what": "A band's pyrotechnics lit polyurethane foam lining the walls and ceiling around the stage.",
+  "finding": "NIST: conditions passed survivable limits within about 90 seconds in its mockup; no sprinklers; recommended sprinklers in all nightclubs and a pyro ban in buildings under 10,000 sq ft. Criminal pleas in 2006; a $176 million civil settlement approved in 2010 with no admission of liability.",
+  "source_url": "https://www.nist.gov/disaster-failure-studies/station-nightclub-fire-2003"
+ },
+ {
+  "name": "República Cromañón fire",
+  "year": 2004,
+  "place": "Buenos Aires, Argentina",
+  "kind": "Nightclub or venue",
+  "toll": "194 dead, more than 1,400 injured",
+  "what": "A flare started a fire during a rock concert.",
+  "finding": "26 tried in four trials, among them the owner, band members and city officials; 21 found guilty and 18 jailed; the mayor was impeached and removed in 2006.",
+  "source_url": "https://buenosairesherald.com/society/twenty-years-since-cromanon-the-deadliest-tragedy-in-rock-history"
+ },
+ {
+  "name": "Santika Pub fire",
+  "year": 2009,
+  "place": "Bangkok, Thailand",
+  "kind": "Nightclub or venue",
+  "toll": "67 dead, 117 injured",
+  "what": "Fireworks meant for outdoor use were lit inside at midnight on New Year's Eve 2008 and set the ceiling on fire; about 1,000 people were in a pub for up to 500.",
+  "finding": "Supreme Court reversed the owner's acquittal and gave him three years for negligence; a lighting and sound firm's director also got three years and the firm was fined.",
+  "source_url": "https://www.bangkokpost.com/thailand/general/755644/supreme-court-puts-santika-pub-owner-in-jail"
+ },
+ {
+  "name": "Lame Horse club fire",
+  "year": 2009,
+  "place": "Perm, Russia",
+  "kind": "Nightclub or venue",
+  "toll": "156 dead",
+  "what": "A pyrotechnics display set fire to wicker decorations; victims died of smoke or in the crush.",
+  "finding": "2013: co-owner jailed 9 years 10 months, display organizers nearly five years each, inspectors four and five years; a second former co-owner had already been sentenced to 6.5 years.",
+  "source_url": "https://www.themoscowtimes.com/archive/perm-club-owner-jailed-for-fire-that-killed-156"
+ },
+ {
+  "name": "Big Bay Boom misfire",
+  "year": 2012,
+  "place": "San Diego, California, US",
+  "kind": "Display",
+  "toll": "No injuries (reported)",
+  "what": "A show planned for about 18 minutes fired in about 15 seconds when fireworks on at least three of four barges went off at once.",
+  "finding": "Port of San Diego called it a technical glitch; later reports blamed a computer glitch",
+  "source_url": "https://www.npr.org/sections/thetwo-way/2012/07/05/156280450/kaboom-san-diegos-entire-fireworks-show-ignites-at-once"
+ },
+ {
+  "name": "Kiss nightclub fire",
+  "year": 2013,
+  "place": "Santa Maria, Brazil",
+  "kind": "Nightclub or venue",
+  "toll": "242 dead",
+  "what": "Flares lit by band members set fire to ceiling insulating material, which gave off toxic fumes.",
+  "finding": "December 2021: two co-owners (22.5 and 19.5 years) and two band members (18 years each) convicted of murder and attempted murder. The verdict was annulled by state and federal appeals courts, then restored by Brazil's Supreme Federal Court, which rejected the last defense appeals on April 11, 2025.",
+  "source_url": "https://www.aljazeera.com/news/2021/12/11/brazil-court-convicts-four-for-nightclub-blaze-that-killed-242"
+ },
+ {
+  "name": "Colectiv club fire",
+  "year": 2015,
+  "place": "Bucharest, Romania",
+  "kind": "Nightclub or venue",
+  "toll": "At least 64 dead (65 in a later count), 150 injured",
+  "what": "Pyrotechnics set the club alight during a concert.",
+  "finding": "May 2022 final appeal: eight people jailed for 61 years in total, including owners, a pyrotechnician, two fire officials and the former district mayor.",
+  "source_url": "https://www.euronews.com/2022/05/12/colectiv-appeals-court-jails-eight-people-over-deadly-romania-nightclub-fire"
+ },
+ {
+  "name": "San Pablito market explosion",
+  "year": 2016,
+  "place": "Tultepec, State of Mexico, Mexico",
+  "kind": "Market or storage",
+  "toll": "36 dead by December 25, 2016 (reported, AP, citing Mexico's Social Security Institute); at least 72 injured in early reports",
+  "what": "The fireworks market in Tultepec exploded on the afternoon of December 20; the mayor said it held more product than usual for the holidays.",
+  "finding": "No cause given in the days after; the state governor vowed to identify who was responsible",
+  "source_url": "https://www.yahoo.com/news/death-toll-mexico-fireworks-explosion-rises-36-175520169.html"
+ },
+ {
+  "name": "Takata airbag inflator ruptures",
+  "year": 2016,
+  "place": "United States",
+  "kind": "Transport",
+  "toll": "28 dead, at least 400 allegedly injured in the US (official, NHTSA, undated page)",
+  "what": "Degraded ammonium nitrate propellant in airbag inflators can burn too fast and rupture the housing, throwing metal fragments; about 67 million air bags are under US recall. Year is the major 2016 recall expansion.",
+  "finding": "NHTSA: PSAN propellant degrades with time, temperature swings and humidity",
+  "source_url": "https://www.nhtsa.gov/equipment/takata-recall-spotlight"
+ },
+ {
+  "name": "Flare death at Indonesia v Fiji",
+  "year": 2017,
+  "place": "Bekasi, Indonesia",
+  "kind": "Stadium",
+  "toll": "1 spectator dead (reported)",
+  "what": "A flare smuggled into a stadium and fired toward the stands struck a spectator.",
+  "finding": "Indonesia's football association said it raised security but missed the flare",
+  "source_url": "https://coconuts.co/jakarta/news/soccer-fan-killed-flare-protecting-young-cousin-indonesia-vs-fiji-match"
+ },
+ {
+  "name": "Tultepec workshop explosions",
+  "year": 2018,
+  "place": "Tultepec, State of Mexico, Mexico",
+  "kind": "Factory or warehouse",
+  "toll": "At least 24 dead, about 49 injured (reported)",
+  "what": "A blast at fireworks workshops was followed by a second while firefighters, paramedics and police were on scene; responders were among the dead.",
+  "finding": "Official's account on the day: the state governor said a powder keg set off the first blast",
+  "source_url": "https://www.npr.org/2018/07/05/626226922/at-least-19-dead-40-injured-in-fireworks-workshop-explosion-in-mexico"
+ },
+ {
+  "name": "El Dorado Fire",
+  "year": 2020,
+  "place": "Near Yucaipa, California, US",
+  "kind": "Home or street",
+  "toll": "1 firefighter dead (reported); nearly 36 sq mi burned, 5 homes and 15 other buildings destroyed",
+  "what": "A smoke-generating pyrotechnic device at a gender reveal in a park lit dry grass.",
+  "finding": "Cal Fire attributed the start to the device; in a February 2024 plea deal the man pleaded guilty to involuntary manslaughter and two felony fire counts (one year in county jail, two years' felony probation) and the woman to three misdemeanor fire counts (one year's summary probation); $1,789,972 restitution",
+  "source_url": "https://www.nbcnews.com/news/us-news/father-gender-reveal-sparked-deadly-wildfire-pleads-guilty-manslaughte-rcna138357"
+ },
+ {
+  "name": "Aliamanu New Year's explosion",
+  "year": 2025,
+  "place": "Aliamanu, Honolulu, Hawaii, US",
+  "kind": "Home or street",
+  "toll": "6 dead, more than 25 injured (reported)",
+  "what": "At a New Year's party, an aerial cake lit near a carport tipped over and fired into crates of illegal fireworks; more than 500 lb were later seized from guests' vehicles.",
+  "finding": "Police chief: the tipped cake fired into crates of illegal fireworks; case sent to prosecutors, no charges as of 2026-07-12",
+  "source_url": "https://www.staradvertiser.com/2026/07/12/hawaii-news/hpd-sends-aliamanu-fireworks-case-to-prosecutors/"
+ },
+ {
+  "name": "Esparto fireworks facility explosion",
+  "year": 2025,
+  "place": "Esparto, Yolo County, California, US",
+  "kind": "Factory or warehouse",
+  "toll": "7 workers dead (reported)",
+  "what": "An explosion and fire at a fireworks facility on July 1.",
+  "finding": "Cause undetermined as of mid-July 2025; State Fire Marshal suspended two pyrotechnic licenses",
+  "source_url": "https://www.cbsnews.com/sacramento/news/california-fire-marshal-suspends-pyrotechnic-licenses-esparto-explosion"
+ },
+ {
+  "name": "Cambuur v Feyenoord flares",
+  "year": 2026,
+  "place": "Leeuwarden, Netherlands",
+  "kind": "Stadium",
+  "toll": "5 fans injured (reported, club)",
+  "what": "Flares and fireworks from the away section halted a league match for about 20 minutes.",
+  "finding": "Mayor promised an investigation; no finding reported",
+  "source_url": "https://aljazeera.com/sports/2026/8/24/cambuur-fans-suffer-burns-as-fireworks-set-off-during-dutch-league-match"
+ }
+]

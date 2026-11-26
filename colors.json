@@ -1,0 +1,79 @@
+[
+ {
+  "color": "Red",
+  "element": "Strontium",
+  "compound": "strontium chloride (strontium compounds)",
+  "why": "Strontium paired with chlorine forms a short-lived molecule in the flame that glows deep red.",
+  "source_url": "https://www.aip.org/inside-science/chemistry-lights-up-fireworks"
+ },
+ {
+  "color": "Red / pink",
+  "element": "Lithium",
+  "compound": "lithium compounds",
+  "why": "Lithium glows its own red, described as pink by some sources and deep red by others.",
+  "source_url": "https://nautil.us/why-fireworks-displays-cant-include-a-perfect-red-white-and-blue-235531"
+ },
+ {
+  "color": "Orange",
+  "element": "Calcium",
+  "compound": "calcium chloride",
+  "why": "Calcium is the textbook orange emitter, though one retailer says most display orange is red and yellow burning together.",
+  "source_url": "https://www.aip.org/inside-science/chemistry-lights-up-fireworks"
+ },
+ {
+  "color": "Yellow",
+  "element": "Sodium",
+  "compound": "sodium compounds",
+  "why": "Sodium is one of the most potent atomic light emitters; even small sodium impurities can ruin a flame meant to be another color.",
+  "source_url": "https://www.scientificamerican.com/article/pyrotechnics/"
+ },
+ {
+  "color": "Green",
+  "element": "Barium",
+  "compound": "barium chloride",
+  "why": "Barium paired with chlorine in the flame gives green, a neon green when chlorine is plentiful.",
+  "source_url": "https://nautil.us/why-fireworks-displays-cant-include-a-perfect-red-white-and-blue-235531"
+ },
+ {
+  "color": "Blue",
+  "element": "Copper",
+  "compound": "copper chloride",
+  "why": "A copper species glows blue, but too much heat destroys it and leaves washed-out white, so blue is the hardest color.",
+  "source_url": "https://nautil.us/why-fireworks-displays-cant-include-a-perfect-red-white-and-blue-235531"
+ },
+ {
+  "color": "Turquoise",
+  "element": "Copper",
+  "compound": "copper with chlorine",
+  "why": "Copper combined with chlorine in the flame gives turquoise.",
+  "source_url": "https://nautil.us/why-fireworks-displays-cant-include-a-perfect-red-white-and-blue-235531"
+ },
+ {
+  "color": "Purple",
+  "element": "Strontium and copper (or potassium)",
+  "compound": "strontium and copper compounds together, or potassium compounds",
+  "why": "Purple pairs strontium's red with copper's blue, so it inherits blue's difficulty; one university chemist also lists potassium.",
+  "source_url": "https://news.galveston.tamu.edu/2025/07/03/lighting-up-the-sky-the-chemistry-behind-americas-birthday/"
+ },
+ {
+  "color": "White (glow)",
+  "element": "Magnesium",
+  "compound": "magnesium oxide particles",
+  "why": "Magnesium burns so hot that its oxide particles glow white-hot.",
+  "source_url": "https://www.chm.bris.ac.uk/webprojects1997/RebeccaH/"
+ },
+ {
+  "color": "White (flash)",
+  "element": "Aluminum",
+  "compound": "aluminum",
+  "why": "Fine aluminum burns as a bright white flash.",
+  "source_url": "https://www.chm.bris.ac.uk/webprojects1997/RebeccaH/"
+ },
+ {
+  "color": "Silver / white sparks",
+  "element": "Titanium",
+  "compound": "titanium metal fuel",
+  "why": "Titanium burns bright silver-white, and larger grains keep burning as they fly to leave sparks.",
+  "source_url": "https://nautil.us/why-fireworks-displays-cant-include-a-perfect-red-white-and-blue-235531"
+ }
+]

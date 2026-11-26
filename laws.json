@@ -1,0 +1,458 @@
+[
+ {
+  "place": "United States",
+  "body": "CPSC",
+  "rule": "Firecracker composition limit",
+  "status": "Regulation",
+  "what": "Firecrackers with more than 50 mg (0.772 grain) of pyrotechnic composition are banned.",
+  "source_url": "https://www.cpsc.gov/business--manufacturing/business-education/business-guidance/fireworks"
+ },
+ {
+  "place": "United States",
+  "body": "CPSC",
+  "rule": "Report limit for other devices",
+  "status": "Regulation",
+  "what": "Devices meant to make a bang may hold no more than 130 mg (2 grains).",
+  "source_url": "https://www.cpsc.gov/business--manufacturing/business-education/business-guidance/fireworks"
+ },
+ {
+  "place": "United States",
+  "body": "CPSC",
+  "rule": "Reloadable aerial shell size",
+  "status": "Regulation",
+  "what": "Reloadable tube aerial shells over 1.75 in outer diameter are banned for consumers.",
+  "source_url": "https://www.cpsc.gov/business--manufacturing/business-education/business-guidance/fireworks"
+ },
+ {
+  "place": "United States",
+  "body": "CPSC",
+  "rule": "Fuse burn time",
+  "status": "Regulation",
+  "what": "Consumer firework fuses must burn 3 to 9 seconds.",
+  "source_url": "https://www.cpsc.gov/business--manufacturing/business-education/business-guidance/fireworks"
+ },
+ {
+  "place": "United States",
+  "body": "CPSC",
+  "rule": "Candy- or food-like firecrackers",
+  "status": "Regulation",
+  "what": "Firecrackers that look like candy or food are banned.",
+  "source_url": "https://www.cpsc.gov/business--manufacturing/business-education/business-guidance/fireworks"
+ },
+ {
+  "place": "United States",
+  "body": "CPSC",
+  "rule": "16 CFR 1507 performance rules",
+  "status": "Regulation",
+  "what": "Devices that fail the CPSC fireworks performance rules are banned.",
+  "source_url": "https://www.cpsc.gov/business--manufacturing/business-education/business-guidance/fireworks"
+ },
+ {
+  "place": "United States",
+  "body": "CPSC",
+  "rule": "Cautionary labeling (FHSA, 16 CFR 1500.14(b)(7))",
+  "status": "Law",
+  "what": "Fireworks must carry cautionary labels under the Federal Hazardous Substances Act.",
+  "source_url": "https://www.cpsc.gov/business--manufacturing/business-education/business-guidance/fireworks"
+ },
+ {
+  "place": "United States",
+  "body": "ATF",
+  "rule": "Display fireworks licensing (27 CFR Part 555)",
+  "status": "Regulation",
+  "what": "Anyone who imports, makes, deals in, receives or transports display fireworks (UN0333-0335) needs a federal explosives license or permit.",
+  "source_url": "https://www.atf.gov/explosives/fireworks"
+ },
+ {
+  "place": "United States",
+  "body": "ATF",
+  "rule": "Consumer fireworks exemption",
+  "status": "Regulation",
+  "what": "Import, distribution and storage of finished consumer fireworks are exempt from the federal explosives laws; making them still needs an ATF manufacturer's license.",
+  "source_url": "https://atf.gov/node/35056"
+ },
+ {
+  "place": "United States",
+  "body": "ATF",
+  "rule": "Articles pyrotechnic",
+  "status": "Regulation",
+  "what": "Professional devices built like consumer fireworks need a manufacturer's license to make; import, distribution and storage generally exempt if criteria are met.",
+  "source_url": "https://www.atf.gov/explosives/fireworks"
+ },
+ {
+  "place": "United States",
+  "body": "DOT / PHMSA",
+  "rule": "Classification before transport (EX number)",
+  "status": "Regulation",
+  "what": "Every new explosive, fireworks included, must be classed and approved before shipping; approval carries an EX number.",
+  "source_url": "https://www.phmsa.dot.gov/hazmat/energetic-materials-approvals/fireworks"
+ },
+ {
+  "place": "United States",
+  "body": "DOT / PHMSA",
+  "rule": "Firework Certification Agency route (FC number)",
+  "status": "Regulation",
+  "what": "1.4G consumer fireworks (UN0336) may instead be certified by a DOT-approved FCA, which issues an FC number.",
+  "source_url": "https://www.phmsa.dot.gov/hazmat/energetic-materials-approvals/fireworks"
+ },
+ {
+  "place": "United States",
+  "body": "DOT / PHMSA",
+  "rule": "APA 87-1 incorporated (49 CFR 173.64)",
+  "status": "Regulation",
+  "what": "The 2018 APA 87-1 A, B and C standard has been in federal rules since 2021-11-26; devices made to it can be approved without prior examination.",
+  "source_url": "https://www.phmsa.dot.gov/hazmat/energetic-materials-approvals/fireworks"
+ },
+ {
+  "place": "United States",
+  "body": "NFPA",
+  "rule": "NFPA 1123",
+  "status": "Standard",
+  "what": "Code for Fireworks Display: handling, setup and operation of outdoor displays; 2026 edition, amended by TIA 26-1 effective 2026-05-05.",
+  "source_url": "https://www.nfpa.org/product/nfpa-1123-code/p1123code"
+ },
+ {
+  "place": "United States",
+  "body": "NFPA",
+  "rule": "NFPA 1124",
+  "status": "Standard",
+  "what": "Code for the manufacture, transportation and storage of fireworks and pyrotechnic articles; retail sales of consumer fireworks and related storage at the same site are outside its scope.",
+  "source_url": "https://www.nfpa.org/product/nfpa-1124-code/p1124code"
+ },
+ {
+  "place": "United States",
+  "body": "NFPA",
+  "rule": "NFPA 1126",
+  "status": "Standard",
+  "what": "Proximate pyrotechnics before an audience; editions 1996-2021, 2025 edition cited by APA training.",
+  "source_url": "https://standards.globalspec.com/std/442679/nfpa-1126"
+ },
+ {
+  "place": "United States",
+  "body": "NFPA",
+  "rule": "NFPA 160 (2026)",
+  "status": "Standard",
+  "what": "Flame effects before an audience.",
+  "source_url": "https://webstore.ansi.org/standards/nfpa/nfpa1602026"
+ },
+ {
+  "place": "United States",
+  "body": "NFPA",
+  "rule": "NFPA 101 (2006) nightclub sprinklers",
+  "status": "Standard",
+  "what": "Sprinklers in new nightclubs and existing ones over 100 occupants, plus trained crowd managers, after The Station fire.",
+  "source_url": "https://www.nist.gov/el/summary-actions-needed-andor-taken-recommendations-resulting-station-nightclub-fire-investigation"
+ },
+ {
+  "place": "United States",
+  "body": "American Pyrotechnics Association",
+  "rule": "State consumer fireworks tiers",
+  "status": "Guidance",
+  "what": "Trade chart (c. 2025): 29 states allow all consumer fireworks; Massachusetts prohibits all consumer fireworks.",
+  "source_url": "https://pyro.memberclicks.net/assets/2025/State%20by%20State%20Consumer%20fireworks%20laws.pdf"
+ },
+ {
+  "place": "Massachusetts",
+  "body": "State",
+  "rule": "Consumer fireworks prohibition",
+  "status": "Law",
+  "what": "Prohibits all consumer fireworks (per the APA state chart, c. 2025).",
+  "source_url": "https://pyro.memberclicks.net/assets/2025/State%20by%20State%20Consumer%20fireworks%20laws.pdf"
+ },
+ {
+  "place": "Ohio",
+  "body": "Ohio General Assembly",
+  "rule": "HB 172",
+  "status": "Law",
+  "what": "Signed 2021-11-08, in force 2022-07-01: consumer fireworks allowed on set holidays; towns may restrict or ban.",
+  "source_url": "https://spectrumnews1.com/oh/cleveland/news/2021/11/08/dewine-signs-bill-permitting-fireworks-on-certain-holidays"
+ },
+ {
+  "place": "Hawaii",
+  "body": "Hawaii Legislature",
+  "rule": "Illegal fireworks felony penalties",
+  "status": "Law",
+  "what": "Possessing, buying, distributing or using illegal fireworks: up to $25,000 and 10 years; up to $50,000 and 20 years for repeat or serious-injury cases (reported 2026).",
+  "source_url": "https://www.staradvertiser.com/2026/07/12/hawaii-news/hpd-sends-aliamanu-fireworks-case-to-prosecutors/"
+ },
+ {
+  "place": "Minnesota",
+  "body": "State Fire Marshal",
+  "rule": "Cold spark fountains",
+  "status": "Law",
+  "what": "State law treats cold spark machines as fireworks, though NFPA, ICC and CPSC do not: displays need a pyrotechnic permit and a state-certified operator; misdemeanor otherwise.",
+  "source_url": "https://dps.mn.gov/divisions/sfm/fire-code/fire-code-information-topic/cold-spark-fountains"
+ },
+ {
+  "place": "Mesa, Arizona",
+  "body": "Mesa Fire and Medical Department",
+  "rule": "Entertainment special effects",
+  "status": "Guidance",
+  "what": "Treats cold sparks as pyrotechnic effect simulation equipment under NFPA 1126; pre-event test and fire inspector required at assembly events.",
+  "source_url": "https://mesaaz.gov/home/showpublisheddocument/48452/638566485869200000"
+ },
+ {
+  "place": "Lynchburg, Virginia",
+  "body": "City fire marshal",
+  "rule": "Cold spark machines",
+  "status": "Regulation",
+  "what": "Not permitted inside occupied buildings; permit needed outdoors; Class 1 misdemeanor, up to 12 months, a $2,500 fine or both (2026).",
+  "source_url": "https://www.wdbj7.com/2026/08/26/cold-spark-machines-require-permit-shouldnt-be-used-indoors-lynchburg-fire-marshal-says/"
+ },
+ {
+  "place": "Tennessee",
+  "body": "State Fire Marshal",
+  "rule": "Approved flame effect machines",
+  "status": "Regulation",
+  "what": "Public list of flame effect machines approved model by model, with the basis for each approval.",
+  "source_url": "https://www.tn.gov/commerce/fire/permit/licensing/fireworks/flame-machines.html"
+ },
+ {
+  "place": "California",
+  "body": "Office of the State Fire Marshal",
+  "rule": "Motion Picture and Entertainment Safety Program",
+  "status": "Guidance",
+  "what": "Trains, inspects, investigates and interprets state rules on pyrotechnic special effects for film and TV.",
+  "source_url": "https://osfm.fire.ca.gov/what-we-do/fire-engineering-and-investigations/motion-picture-and-entertainment-safety-program"
+ },
+ {
+  "place": "Rhode Island",
+  "body": "State",
+  "rule": "Pyrotechnics in places of assembly",
+  "status": "Law",
+  "what": "After 2003: banned pyrotechnics in places of assembly such as nightclubs; 150-occupant sprinkler threshold.",
+  "source_url": "https://www.nist.gov/el/summary-actions-needed-andor-taken-recommendations-resulting-station-nightclub-fire-investigation"
+ },
+ {
+  "place": "European Union",
+  "body": "European Parliament and Council",
+  "rule": "Directive 2013/29/EU categories F1-F4",
+  "status": "Law",
+  "what": "Fireworks sorted by hazard; minimum ages F1 12, F2 16, F3 18; F4 professional only; CE marking; applies mostly from 2015-07-01.",
+  "source_url": "https://eur-lex.europa.eu/EN/legal-content/summary/free-movement-of-pyrotechnic-articles-within-the-single-market.html"
+ },
+ {
+  "place": "European Union",
+  "body": "European Parliament and Council",
+  "rule": "Directive 2013/29/EU Article 6, T1/T2 and P1/P2",
+  "status": "Law",
+  "what": "Stage pyrotechnics T1 (low hazard) and T2 (specialists only); P1/P2 for other pyrotechnic articles.",
+  "source_url": "https://www.legislation.gov.uk/eudr/2013/29/article/6"
+ },
+ {
+  "place": "Berlin, Germany",
+  "body": "Berlin Senate / districts",
+  "rule": "New Year private fireworks",
+  "status": "Regulation",
+  "what": "Private fireworks banned in the days before New Year's Eve; allowed for 18+ on December 31 and January 1; four districts allow bang-only fireworks from 6pm December 31 to 7am January 1 only.",
+  "source_url": "https://www.berlin.de/en/news/10068598-5559700-private-fireworks-only-on-december-31-and-january-1.en.html"
+ },
+ {
+  "place": "United Kingdom",
+  "body": "UK Government",
+  "rule": "Fireworks curfew and sale periods",
+  "status": "Law",
+  "what": "No use 11pm-7am with set late nights; registered sellers in set periods only; unlimited fine, up to 6 months, 90-pound on-the-spot fine (2026).",
+  "source_url": "https://www.gov.uk/fireworks-the-law"
+ },
+ {
+  "place": "United Kingdom",
+  "body": "UK Government",
+  "rule": "Fireworks Regulations 2004 (SI 2004/1836)",
+  "status": "Regulation",
+  "what": "Bans category 3 fireworks louder than 120 dB; under-18s may not possess adult fireworks in public; curfew does not extend to Scotland.",
+  "source_url": "https://legislation.gov.uk/uksi/2004/1836/note/made/data.pdf"
+ },
+ {
+  "place": "England and Wales",
+  "body": "Parliament / SGSA",
+  "rule": "Sporting Events Act 1985, s2A",
+  "status": "Law",
+  "what": "Offense to try to bring a pyrotechnic device into a designated football ground or have one in a spectator area.",
+  "source_url": "https://sgsa.org.uk/training-events-advice/specific-safety-issues/pyrotechnics/"
+ },
+ {
+  "place": "Netherlands",
+  "body": "States General",
+  "rule": "Wet veilige jaarwisseling",
+  "status": "Law",
+  "what": "National consumer fireworks ban in force 2026-08-01; mayors may exempt local associations, which keep the 15, 40 or 60 m distances professionals follow.",
+  "source_url": "https://rijksoverheid.nl/actueel/nieuws/2026/07/01/landelijk-vuurwerkverbod-voor-consumenten-dit-jaar-van-kracht"
+ },
+ {
+  "place": "Netherlands",
+  "body": "National government",
+  "rule": "Post-Enschede storage rules",
+  "status": "Regulation",
+  "what": "After 2000: fireworks storage banned in residential areas, wider safety zones, tighter import controls.",
+  "source_url": "https://minerva.jrc.ec.europa.eu/en/shorturl/minerva/11_nov_10_incident_enschede_13_may_2000pdf"
+ },
+ {
+  "place": "Chile",
+  "body": "National Congress",
+  "rule": "Ley 19.680",
+  "status": "Law",
+  "what": "Published 2000-05-25: fireworks brought under the arms and explosives law; groups 1 and 2 banned; fines 10-50 UTM, 25-75 UTM where manufacturing is involved.",
+  "source_url": "https://chile.justia.com/nacionales/leyes/ley-n-19-680/gdoc"
+ },
+ {
+  "place": "Australia",
+  "body": "States and territories",
+  "rule": "Consumer fireworks limits",
+  "status": "Law",
+  "what": "Banned or tightly limited nearly everywhere; ACT ban 2009; Tasmania permit night; NT on Territory Day only.",
+  "source_url": "https://www.sbs.com.au/news/article/setting-off-fireworks-is-illegal-in-most-states-and-territories-here-are-the-rules/c16r167t7"
+ },
+ {
+  "place": "Canada",
+  "body": "Natural Resources Canada",
+  "rule": "Consumer fireworks",
+  "status": "Regulation",
+  "what": "Must be 18 to buy, store and use consumer fireworks; fireworks crossing the border must be authorized in Canada with bilingual labels; provinces and towns add limits.",
+  "source_url": "https://natural-resources.canada.ca/minerals-mining/explosives-fireworks-ammunition/fireworks-pyrotechnics/buying-consumer-fireworks-safely-legally"
+ },
+ {
+  "place": "India (Delhi-NCR)",
+  "body": "Supreme Court of India",
+  "rule": "Green crackers order, 2025-10-15",
+  "status": "Law",
+  "what": "Limited use of NEERI- and PESO-approved green crackers 18-21 October 2025, 6pm-10pm, QR codes, no online sales.",
+  "source_url": "https://gulfnews.com/world/asia/india/diwali-in-delhi-what-are-green-crackers-and-why-indias-supreme-court-allowed-them-1.500308527"
+ },
+ {
+  "place": "Russia",
+  "body": "Emergency Situations Ministry",
+  "rule": "Mass-event fireworks ban, 2009",
+  "status": "Regulation",
+  "what": "After the Perm club fire, a ban on fireworks at mass events over the New Year holidays was ordered.",
+  "source_url": "https://themoscowtimes.com/archive/fireworks-restricted-after-fire-kills-112"
+ },
+ {
+  "place": "Brazil",
+  "body": "Federal government",
+  "rule": "Lei 13.425/2017 (Lei Kiss)",
+  "status": "Law",
+  "what": "National fire-prevention rules; tighter inspection of venues for 100+ people; permits tied to fire-law compliance.",
+  "source_url": "https://sbtnews.sbt.com.br/noticia/brasil/237648-10-anos-da-boate-kiss-o-que-mudou-na-legislacao-de-prevencao-contra-incendio"
+ },
+ {
+  "place": "Buenos Aires, Argentina",
+  "body": "City legislature",
+  "rule": "Cromañón reparations law",
+  "status": "Law",
+  "what": "Lifelong reparations for survivors and families after the 2004 fire.",
+  "source_url": "https://buenosairesherald.com/society/twenty-years-since-cromanon-the-deadliest-tragedy-in-rock-history"
+ },
+ {
+  "place": "United States",
+  "body": "NHTSA",
+  "rule": "Takata airbag inflator recall",
+  "status": "Regulation",
+  "what": "About 67 million air bags under recall; 28 US deaths and at least 400 alleged injuries (shown 2026).",
+  "source_url": "https://www.nhtsa.gov/equipment/takata-recall-spotlight"
+ },
+ {
+  "place": "United States",
+  "body": "US Coast Guard",
+  "rule": "Visual distress signals",
+  "status": "Regulation",
+  "what": "Boats over 16 ft on coastal waters must carry approved day and night signals within their marked service life.",
+  "source_url": "https://demo2.parks.ca.gov/pages/28702/files/expiredflares_factsheet-for-boatersmarch2022FF-ADA.pdf"
+ },
+ {
+  "place": "United Kingdom",
+  "body": "RYA (citing UK rules)",
+  "rule": "Pyrotechnic flares on vessels",
+  "status": "Law",
+  "what": "Mandatory on commercial vessels and pleasure vessels of 13.7 m and over; illegal to set off outside an emergency.",
+  "source_url": "https://www.rya.org.uk/water-safety/safety-equipment/distress-flares/"
+ },
+ {
+  "place": "United States",
+  "body": "Federal Railroad Administration",
+  "rule": "49 CFR 218.37 flag protection",
+  "status": "Regulation",
+  "what": "Sets when crews drop or show lit fusees; alternatives required where fire rules ban fusees.",
+  "source_url": "https://www.law.cornell.edu/cfr/text/49/218.37"
+ },
+ {
+  "place": "Canada",
+  "body": "Transport Canada",
+  "rule": "Canadian Rail Operating Rules 11 and 35",
+  "status": "Regulation",
+  "what": "A burning red fusee means reduced speed; a lighted red fusee shown by a flagman at night means stop.",
+  "source_url": "https://tc.canada.ca/en/rail-transportation/rules/canadian-rail-operating-rules/signals-general"
+ },
+ {
+  "place": "Europe (UEFA competitions)",
+  "body": "UEFA",
+  "rule": "Disciplinary Regulations Art. 16(2)(c)",
+  "status": "Regulation",
+  "what": "Clubs fined for lighting of fireworks, e.g. Bayern Munich EUR 53,250 and Arsenal EUR 4,750 (April 2024).",
+  "source_url": "https://editorial.uefa.com/resources/028c-1abceedad9d3-a8bdbab72778-1000/cedb_decisions_-_panel_-_24.04.2024.pdf"
+ },
+ {
+  "place": "Norway",
+  "body": "Norwegian FA with police and fire services",
+  "rule": "Designated stadium pyro areas",
+  "status": "Guidance",
+  "what": "Designated stadium pyro areas allowed since 2011 under rules agreed with supporters; the FA says the government no longer allows this generally, and some clubs get local police and fire approval.",
+  "source_url": "https://inkl.com/news/norsk-pyro-norsk-party-how-norway-has-pioneered-safe-pyrotechnic-areas-in-stadiums"
+ },
+ {
+  "place": "United States",
+  "body": "CBS News compilation",
+  "rule": "State consumer fireworks rules, July 2024",
+  "status": "Law",
+  "what": "Massachusetts bans all private fireworks; 17 states plus D.C. restrict sale, possession and use; Illinois and Vermont allow only sparklers and novelties; Hawaii, Nevada and Wyoming leave it to counties (updated 2024-07-04).",
+  "source_url": "https://www.cbsnews.com/news/map-states-where-fireworks-legal"
+ },
+ {
+  "place": "United States",
+  "body": "OSHA",
+  "rule": "Fireworks display worker standards (29 CFR 1910, incl. 1910.109)",
+  "status": "Regulation",
+  "what": "General-industry standards cover display crews; barge shows fall under maritime and display structures under construction standards; State Plans may be stricter.",
+  "source_url": "https://www.osha.gov/pyrotechnics/display"
+ },
+ {
+  "place": "United States",
+  "body": "OSHA",
+  "rule": "Process safety management for explosives and pyrotechnics manufacturing (29 CFR 1910.119, via 1910.109(k))",
+  "status": "Regulation",
+  "what": "Making any quantity of explosives or pyrotechnics brings the process under PSM; explosives have no threshold quantity.",
+  "source_url": "https://www.osha.gov/sites/default/files/publications/OSHA3912.pdf"
+ },
+ {
+  "place": "Germany",
+  "body": "Federal government (1. SprengV)",
+  "rule": "Section 22: consumer sale window for category 2",
+  "status": "Regulation",
+  "what": "Category 2 fireworks may be sold to consumers only December 29-31, from December 28 if one of those days is a Sunday; no consumer sales in 2021.",
+  "source_url": "https://www.gesetze-im-internet.de/sprengv_1/__22.html"
+ },
+ {
+  "place": "Germany",
+  "body": "Federal government (1. SprengV)",
+  "rule": "Section 23: when and where fireworks may be set off",
+  "status": "Regulation",
+  "what": "Category 2 only by permit or certificate holders from January 2 to December 30, by anyone 18+ on December 31 and January 1; banned right next to churches, hospitals, children's and old people's homes and fire-sensitive buildings.",
+  "source_url": "https://www.gesetze-im-internet.de/sprengv_1/__23.html"
+ },
+ {
+  "place": "United Kingdom",
+  "body": "UK Government",
+  "rule": "Fireworks Regulations 2004, regulation 7 (curfew)",
+  "status": "Regulation",
+  "what": "No adult fireworks 11pm-7am, except until midnight on November 5 and 1am on Chinese New Year, Diwali and December 31; local-authority displays and national celebrations exempt.",
+  "source_url": "https://www.legislation.gov.uk/uksi/2004/1836/regulation/7/made?view=plain"
+ },
+ {
+  "place": "United Kingdom",
+  "body": "UK Government",
+  "rule": "Pyrotechnic Articles (Safety) Regulations 2015 (SI 2015/1553)",
+  "status": "Regulation",
+  "what": "In force 2015-08-17, implementing Directive 2013/29/EU; as made, minimum age 16 for F1 (12 for Christmas crackers) and 18 for F2, F3, T1 and P1; F4, T2 and P2 for people with specialist knowledge.",
+  "source_url": "https://www.legislation.gov.uk/uksi/2015/1553/made?view=plain"
+ }
+]
