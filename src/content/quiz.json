@@ -1,0 +1,170 @@
+[
+ {
+  "q": "Which element gives fireworks their red?",
+  "options": [
+   "Barium",
+   "Strontium",
+   "Copper",
+   "Sodium"
+  ],
+  "answer": 1,
+  "why": "Strontium compounds make red. Barium gives green, copper blue and sodium yellow.",
+  "section": "color"
+ },
+ {
+  "q": "Which firework color has long been the hardest to get right?",
+  "options": [
+   "Red",
+   "Green",
+   "Blue",
+   "Gold"
+  ],
+  "answer": 2,
+  "why": "Heat makes colors bright, but too much heat destroys the copper species that glows blue, and too little leaves it dim.",
+  "section": "color"
+ },
+ {
+  "q": "What does 'hanabi', the Japanese word for fireworks, mean?",
+  "options": [
+   "Night thunder",
+   "Flowers of fire",
+   "Sky river",
+   "Falling stars"
+  ],
+  "answer": 1,
+  "why": "Japan's tourism organization translates it as 'flowers of fire'.",
+  "section": "shells"
+ },
+ {
+  "q": "What did John Adams predict Americans would celebrate with fireworks?",
+  "options": [
+   "The Fourth of July",
+   "The second of July",
+   "The day of the treaty of Paris",
+   "Washington's birthday"
+  ],
+  "answer": 1,
+  "why": "His July 3, 1776 letter named the second of July, the day Congress voted for independence.",
+  "section": "history"
+ },
+ {
+  "q": "What color were the fireworks at the 1777 Fourth of July celebrations?",
+  "options": [
+   "Red, white and blue",
+   "Green",
+   "One color: orange",
+   "Gold and silver"
+  ],
+  "answer": 2,
+  "why": "The Smithsonian says one color: orange. Bright metal-salt colors arrived in the 1830s.",
+  "section": "history"
+ },
+ {
+  "q": "Under federal US rules, how much pyrotechnic composition can a consumer firecracker hold?",
+  "options": [
+   "50 mg",
+   "130 mg",
+   "500 mg",
+   "1 gram"
+  ],
+  "answer": 0,
+  "why": "CPSC bans consumer firecrackers over 50 mg (0.772 grains). 130 mg is the limit for aerial devices meant to make a bang.",
+  "section": "consumer"
+ },
+ {
+  "q": "Which US state bans all consumer fireworks, by the American Pyrotechnics Association's June 2025 chart?",
+  "options": [
+   "New York",
+   "Illinois",
+   "Massachusetts",
+   "Vermont"
+  ],
+  "answer": 2,
+  "why": "29 states allow all consumer fireworks; Massachusetts allows none.",
+  "section": "consumer"
+ },
+ {
+  "q": "In Germany, when can shops sell category 2 fireworks to consumers?",
+  "options": [
+   "All of December",
+   "December 29 to 31",
+   "Only on New Year's Eve",
+   "Year round"
+  ],
+  "answer": 1,
+  "why": "The explosives regulation limits sales to December 29 to 31, starting December 28 if one of those days is a Sunday.",
+  "section": "consumer"
+ },
+ {
+  "q": "What started the 2003 fire at The Station nightclub in Rhode Island?",
+  "options": [
+   "An electrical fault",
+   "A cigarette",
+   "Stage pyrotechnics lighting foam on the walls",
+   "A kitchen fire"
+  ],
+  "answer": 2,
+  "why": "NIST found a band's pyrotechnics lit polyurethane foam around the stage. 100 people died.",
+  "section": "nightclubs"
+ },
+ {
+  "q": "Are cold spark machines actually cold?",
+  "options": [
+   "Yes, they cannot light anything",
+   "No, they run cooler than a sparkler but can still ignite nearby materials",
+   "Only the gold ones are cold",
+   "Only outdoors"
+  ],
+  "answer": 1,
+  "why": "Mesa, Arizona's fire department calls 'cold' a common misunderstanding.",
+  "section": "stage"
+ },
+ {
+  "q": "How far apart does NFPA 1123 put the audience from a display, per inch of the largest shell?",
+  "options": [
+   "10 ft",
+   "35 ft",
+   "70 ft",
+   "200 ft"
+  ],
+  "answer": 2,
+  "why": "A minimum radius of 70 ft per inch of mortar diameter for the largest aerial shell, as a state fire marshal checklist quotes the standard.",
+  "section": "shows"
+ },
+ {
+  "q": "Which country makes most of the fireworks Americans buy?",
+  "options": [
+   "Mexico",
+   "China",
+   "Italy",
+   "The US"
+  ],
+  "answer": 1,
+  "why": "The American Pyrotechnics Association says China makes 99% of US consumer fireworks.",
+  "section": "industry"
+ },
+ {
+  "q": "Why does the flash arrive before the boom?",
+  "options": [
+   "The burst charge goes off twice",
+   "Light travels far faster than sound",
+   "Sound is muffled by smoke",
+   "Your ears react slower than your eyes"
+  ],
+  "answer": 1,
+  "why": "Sound moves at about 343 m/s in air; light is close to instant over the same distance.",
+  "section": "basics"
+ },
+ {
+  "q": "What do drone light shows lack that fireworks have?",
+  "options": [
+   "Color",
+   "Music sync",
+   "The bang",
+   "Height"
+  ],
+  "answer": 2,
+  "why": "Drone shows and laser shows burn nothing and make no bang. That is the selling point for pets and wildfire country, and the complaint for many fans.",
+  "section": "replacements"
+ }
+]

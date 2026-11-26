@@ -1,0 +1,32 @@
+[
+ {
+  "title": "NHTSA Takata Recall Spotlight",
+  "url": "https://www.nhtsa.gov/equipment/takata-recall-spotlight",
+  "why": "The official recall lookup, death and injury count, and do-not-drive list."
+ },
+ {
+  "title": "ACS ChemMatters: The Story Behind Defective Airbags",
+  "url": "https://teachchemistry.org/pdf/2021/11/23/14/57/21/53524b03-0cd7-468a-91d5-9688ef155ba7/the-story-behind-defective-airbags.pdf",
+  "why": "School-level chemistry of airbag inflators and why the Takata design failed."
+ },
+ {
+  "title": "NASA TM 110172: A Manual for Pyrotechnic Design, Development and Qualification",
+  "url": "https://ntrs.nasa.gov/api/citations/19950024937/downloads/19950024937.pdf",
+  "why": "The reference on how and why spacecraft use pyrotechnics, and how they fail."
+ },
+ {
+  "title": "Abromeit: US Military Artillery for Avalanche Control Program",
+  "url": "https://Dot.alaska.gov/stwdmno/documents/History_Military_Weapons_Avalanche.pdf",
+  "why": "A short agency history of avalanche guns and the Avalauncher."
+ },
+ {
+  "title": "RYA: Distress flares",
+  "url": "https://www.rya.org.uk/water-safety/safety-equipment/distress-flares/",
+  "why": "A plain guide to marine flare types and the law on setting them off."
+ },
+ {
+  "title": "SGSA: Pyrotechnics",
+  "url": "https://sgsa.org.uk/training-events-advice/specific-safety-issues/pyrotechnics/",
+  "why": "The UK stadium regulator's page on the law and the risks of flares at grounds."
+ }
+]

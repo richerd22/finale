@@ -1,0 +1,27 @@
+[
+ {
+  "title": "NOAA: Seidel and Birnbaum 2015, July 4 particulate",
+  "url": "https://www.arl.noaa.gov/documents/JournalPDFs/Seidel&BirnbaumAE2015.pdf",
+  "why": "The national baseline on what July 4 does to US air."
+ },
+ {
+  "title": "University of Amsterdam: fireworks and birds (Hoekstra et al. 2023)",
+  "url": "https://www.uva.nl/en/content/news/news/2023/12/millions-of-birds-lose-precious-energy-due-to-fireworks-on-new-years-eve.html",
+  "why": "The best quantitative study of birds and New Year's fireworks, with clear policy advice."
+ },
+ {
+  "title": "USGS SIR 2016-5030: perchlorate at Mount Rushmore",
+  "url": "https://pubs.usgs.gov/publication/sir20165030",
+  "why": "The full report on fireworks residue in a national memorial's water."
+ },
+ {
+  "title": "Umweltbundesamt: fireworks particulate",
+  "url": "https://www.umweltbundesamt.de/en/press/pressinformation/fireworks-produce-2050-tonnes-of-particulate-matter",
+  "why": "Germany's official estimate, with the method change explained."
+ },
+ {
+  "title": "ASHA: fireworks and hearing",
+  "url": "https://www.asha.org/news/2023/july-4th-fireworks-safety-experts-share-simple-tips-for-hearing-protection/",
+  "why": "Plain-language numbers on how loud a firework is."
+ }
+]

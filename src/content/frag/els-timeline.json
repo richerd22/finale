@@ -1,0 +1,100 @@
+[
+ {
+  "date": "1826",
+  "label": "John Walker invents the friction match",
+  "detail": "A British pharmacist makes the friction match by accident; he sells 'friction lights' from April 1827.",
+  "source_url": "https://www.smithsonianmag.com/smart-news/friction-matches-were-boon-those-lighting-firesnot-so-much-matchmakers-180967318/",
+  "era": "1800-1945"
+ },
+ {
+  "date": "1910",
+  "label": "US outlaws white phosphorus matches (Smithsonian's date)",
+  "detail": "Smithsonian Magazine dates the ban to 1910; a Labor Department history credits the Esch Act of 1912.",
+  "source_url": "https://www.smithsonianmag.com/smart-news/friction-matches-were-boon-those-lighting-firesnot-so-much-matchmakers-180967318/",
+  "era": "1800-1945"
+ },
+ {
+  "date": "1912-04-09",
+  "label": "Esch Act taxes white phosphorus matches",
+  "detail": "A prohibitive tax of 2 cents per 100 matches, with imports barred from 1913 and exports from 1914.",
+  "source_url": "https://www.govinfo.gov/link/statute/37/81",
+  "era": "1800-1945"
+ },
+ {
+  "date": "1949",
+  "label": "Artillery first used for avalanche control in the US",
+  "detail": "Forest Service ranger Monty Atwater has the Utah National Guard fire a 75 mm howitzer above Alta, Utah.",
+  "source_url": "https://Dot.alaska.gov/stwdmno/documents/History_Military_Weapons_Avalanche.pdf",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1977-08-01",
+  "label": "US railroad flag-protection rule takes effect",
+  "detail": "49 CFR 218.37 sets how crews use lit fusees to protect slow or stopped trains.",
+  "source_url": "https://www.law.cornell.edu/cfr/text/49/218.37",
+  "era": "1946-1999"
+ },
+ {
+  "date": "1995-06",
+  "label": "NASA publishes its pyrotechnic design manual",
+  "detail": "TM 110172 counts 314 pyro devices on Apollo's spacecraft and over 400 per Shuttle mission.",
+  "source_url": "https://ntrs.nasa.gov/api/citations/19950024937/downloads/19950024937.pdf",
+  "era": "1946-1999"
+ },
+ {
+  "date": "2003-05",
+  "label": "106 mm recoilless rifle suspended for avalanche work",
+  "detail": "Permanent suspension follows two in-bore explosions at Mammoth Mountain in December 2002.",
+  "source_url": "https://Dot.alaska.gov/stwdmno/documents/History_Military_Weapons_Avalanche.pdf",
+  "era": "2000-now"
+ },
+ {
+  "date": "2011",
+  "label": "Norway allows designated pyro areas in stadiums",
+  "detail": "Rules drawn up by the Norwegian FA with supporters, with local police and fire permission.",
+  "source_url": "https://inkl.com/news/norsk-pyro-norsk-party-how-norway-has-pioneered-safe-pyrotechnic-areas-in-stadiums",
+  "era": "2000-now"
+ },
+ {
+  "date": "2016-05",
+  "label": "NHTSA expands the Takata recall",
+  "detail": "Adds an estimated 35-40 million non-desiccated inflators to about 28.8 million already recalled.",
+  "source_url": "https://www.nhtsa.gov/takata-recall-expansion-what-consumers-need-know",
+  "era": "2000-now"
+ },
+ {
+  "date": "2017-09-02",
+  "label": "Spectator killed by a flare in Bekasi",
+  "detail": "A flare fired toward the stands at Indonesia v Fiji kills a 32-year-old spectator.",
+  "source_url": "https://coconuts.co/jakarta/news/soccer-fan-killed-flare-protecting-young-cousin-indonesia-vs-fiji-match",
+  "era": "2000-now"
+ },
+ {
+  "date": "2019-12",
+  "label": "Brondby's first 'cold pyro' tifo",
+  "detail": "Hundreds of low-temperature flares in the south stand, cleared with emergency services.",
+  "source_url": "https://stadiumdb.com/news/2019/12/denmark_first_tifo_using_cold_pyrotechnics",
+  "era": "2000-now"
+ },
+ {
+  "date": "2020-09-05",
+  "label": "El Dorado Fire starts at a gender reveal",
+  "detail": "Cal Fire says a smoke-generating pyrotechnic device lit dry grass near Yucaipa, California.",
+  "source_url": "https://www.pbs.org/newshour/amp/nation/firefighter-dies-battling-wildfire-sparked-by-gender-reveal",
+  "era": "2000-now"
+ },
+ {
+  "date": "2021-02",
+  "label": "Perseverance lands on Mars",
+  "detail": "Eight pyrotechnic valves open in the final minute of descent to feed the descent-stage engines.",
+  "source_url": "https://www.defenseadvancement.com/news/space-pyrotechnic-valves-enabled-precise-landing-of-nasa-perseverance-rover/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2024-02",
+  "label": "El Dorado Fire case ends in a plea deal",
+  "detail": "Guilty pleas, including involuntary manslaughter; jail, probation, community service and $1,789,972 in restitution.",
+  "source_url": "https://abc7.com/post/el-dorado-fire-gender-reveal-plea-deal-smoke-bomb/14407273/",
+  "era": "2000-now"
+ }
+]

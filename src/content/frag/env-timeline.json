@@ -1,0 +1,93 @@
+[
+ {
+  "date": "1998",
+  "label": "Mount Rushmore fireworks begin",
+  "detail": "Independence Day aerial fireworks are held at the memorial from 1998 to 2009, later linked by the USGS to perchlorate in its water.",
+  "source_url": "https://www.usgs.gov/news/fireworks-likely-caused-water-contamination-mount-rushmore",
+  "era": "1946-1999"
+ },
+ {
+  "date": "2010-12-31",
+  "label": "Blackbirds fall in Beebe, Arkansas",
+  "detail": "Thousands of red-winged blackbirds die after late-night blasts near a winter roost.",
+  "source_url": "https://audubon.org/news/illegal-fireworks-likely-cause-massive-arkansas-blackbird-deaths",
+  "era": "2000-now"
+ },
+ {
+  "date": "2011-01-27",
+  "label": "Arkansas verdict: blunt-force trauma",
+  "detail": "The Arkansas Game and Fish Commission concludes the birds died of blunt-force trauma after loud noises flushed them from their roost; fireworks may have kept them flying low.",
+  "source_url": "https://www.npr.org/sections/thetwo-way/2011/01/27/133274760/arkansas-bird-deaths-mostly-solved-fish-kill-still-a-mystery",
+  "era": "2000-now"
+ },
+ {
+  "date": "2014-04-01",
+  "label": "Lake Tahoe fireworks debris suit settled",
+  "detail": "The Lake Tahoe Visitors Authority settles a Clean Water Act suit over show debris, agreeing to more cleanup oversight and a debris hotline.",
+  "source_url": "https://www.ksl.com/article/29298583",
+  "era": "2000-now"
+ },
+ {
+  "date": "2015-06-30",
+  "label": "NOAA measures the July 4 smoke",
+  "detail": "A study of 315 US monitors finds 24-hour PM2.5 from the evening of July 4 averages 42% higher than surrounding days.",
+  "source_url": "https://www.sciencedaily.com/releases/2015/06/150630121705.htm",
+  "era": "2000-now"
+ },
+ {
+  "date": "2016-05-02",
+  "label": "USGS links Mount Rushmore perchlorate to fireworks",
+  "detail": "Perchlorate reaches 54 µg/L in a stream sample inside the memorial; samples outside stay below 0.2 µg/L.",
+  "source_url": "https://www.usgs.gov/news/fireworks-likely-caused-water-contamination-mount-rushmore",
+  "era": "2000-now"
+ },
+ {
+  "date": "2017",
+  "label": "Denver shelter takes in 87 stray dogs",
+  "detail": "The Denver Animal Shelter takes in 87 strays over July 5-6.",
+  "source_url": "https://cpr.org/2019/07/10/wheres-fido-if-its-july-5-probably-at-an-animal-shelter-with-dozens-of-other-lost-pets",
+  "era": "2000-now"
+ },
+ {
+  "date": "2018-08-13",
+  "label": "Delhi Diwali air study published",
+  "detail": "PLoS ONE paper estimates about 40 µg/m³ of PM2.5 added over two days of Diwali.",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6089419",
+  "era": "2000-now"
+ },
+ {
+  "date": "2019",
+  "label": "Dog firework-fear survey published",
+  "detail": "A PLoS ONE survey of 1,225 dogs finds 52% at least partly affected by firework fears.",
+  "source_url": "https://boris.unibe.ch/135854",
+  "era": "2000-now"
+ },
+ {
+  "date": "2020-12-03",
+  "label": "Germany revises fireworks particulate estimate",
+  "detail": "The Umweltbundesamt puts fireworks at about 2,050 tonnes of particulate a year, almost 1% of PM10.",
+  "source_url": "https://www.umweltbundesamt.de/en/press/pressinformation/fireworks-produce-2050-tonnes-of-particulate-matter",
+  "era": "2000-now"
+ },
+ {
+  "date": "2022",
+  "label": "Salt Lake City swaps fireworks for lasers",
+  "detail": "Independence Day and Pioneer Day fireworks are replaced, citing air quality and wildfire risk; drones follow in 2023.",
+  "source_url": "https://sltrib.com/news/2023/06/28/whats-replacing-fireworks-slc",
+  "era": "2000-now"
+ },
+ {
+  "date": "2022",
+  "label": "Incline Village flies 200 drones instead",
+  "detail": "The visitors bureau cites fire danger, pollution and distress to animals and sensitive communities.",
+  "source_url": "https://uk.news.yahoo.com/brand-bang-lake-tahoe-resort-050002874.html",
+  "era": "2000-now"
+ },
+ {
+  "date": "2023-12-11",
+  "label": "Dutch radar study on New Year's birds",
+  "detail": "Birds airborne near fireworks average about 1,000 times normal numbers.",
+  "source_url": "https://www.uva.nl/en/content/news/news/2023/12/millions-of-birds-lose-precious-energy-due-to-fireworks-on-new-years-eve.html",
+  "era": "2000-now"
+ }
+]

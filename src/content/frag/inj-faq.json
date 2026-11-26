@@ -1,0 +1,42 @@
+[
+ {
+  "q": "How many people are injured by fireworks every year?",
+  "a": "The US Consumer Product Safety Commission estimates 13,000 people were treated in emergency departments for fireworks injuries in 2025, after an estimated 14,700 in 2024 and 9,700 in 2023. The figures are national estimates from a sample of hospitals, not exact counts.",
+  "section": "injuries"
+ },
+ {
+  "q": "How many people die from fireworks each year in the US?",
+  "a": "The CPSC received reports of at least 15 fireworks deaths in 2025 and 11 in 2024, and counted 8 non-occupational deaths in 2023, which its report treats as a minimum count.",
+  "section": "injuries"
+ },
+ {
+  "q": "What body part is most often injured by fireworks?",
+  "a": "Hands and fingers: 36% of US fireworks ER injuries in 2024, according to the CPSC. The head, face and ears were next at 22%, and eyes accounted for 19% during the 2023 study month.",
+  "section": "injuries"
+ },
+ {
+  "q": "Do sparklers cause injuries?",
+  "a": "Yes. The CPSC counted about 1,700 ER injuries involving sparklers in 2024 and about 1,300 in 2025, and in its June 16 to July 16, 2023 study sparklers were second only to firecrackers among identified devices.",
+  "section": "injuries"
+ },
+ {
+  "q": "Are fireworks injuries increasing?",
+  "a": "Over the long run, yes. The CPSC found a statistically significant rise of about 561 injuries a year from 2008 to 2023, from 7,000 in 2008 to a peak of 15,600 in 2020.",
+  "section": "injuries"
+ },
+ {
+  "q": "What age group gets hurt by fireworks the most?",
+  "a": "In 2025, people aged 15 to 24 had the largest share of US fireworks ER injuries. In 2024, people aged 25 to 44 had 32% and those 15 to 24 had 24%. Per person, the 2023 study month's highest rates were among ages 15 to 19 and 5 to 9.",
+  "section": "injuries"
+ },
+ {
+  "q": "Can fireworks cause blindness?",
+  "a": "Yes. A 2010 systematic review in the British Journal of Ophthalmology found severe vision loss (worse than 10/200) in 16.4% of fireworks eye injuries and removal of the eye in 3.9%. Nearly half of those injured were bystanders.",
+  "section": "injuries"
+ },
+ {
+  "q": "How many fires do fireworks start?",
+  "a": "The NFPA estimates that 19,500 fires started by fireworks were reported to US fire departments in 2018, causing five civilian deaths, 46 civilian injuries and $105 million in direct property damage.",
+  "section": "injuries"
+ }
+]

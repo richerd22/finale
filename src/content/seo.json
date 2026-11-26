@@ -1,0 +1,99 @@
+{
+ "title": "The Finale: how fireworks work - color chemistry, shells, big shows, stage pyro, cold sparks, laws and disasters",
+ "description": "An independent, cited guide to fireworks and pyrotechnics: the chemistry behind every color, shell types, how big shows are built, the famous ones, the industry, consumer fireworks laws by state, injuries, disasters and nightclub fires, stage pyro, CO2 and cold sparks, and drones and lasers.",
+ "paths": [
+  {
+   "who": "Just watched a show",
+   "title": "How did that work?",
+   "blurb": "What is inside a shell, why each color looks the way it does, and the shapes they make.",
+   "slugs": [
+    "basics",
+    "color",
+    "shells"
+   ]
+  },
+  {
+   "who": "Here for the story",
+   "title": "From gunpowder to the barge",
+   "blurb": "China, royal displays, the family firms and the shows everyone watches.",
+   "slugs": [
+    "history",
+    "famous",
+    "industry"
+   ]
+  },
+  {
+   "who": "Working shows",
+   "title": "The stage and the rail",
+   "blurb": "How a show is built, stage pyro, cold sparks and the rules for both.",
+   "slugs": [
+    "shows",
+    "stage",
+    "rules"
+   ]
+  },
+  {
+   "who": "Buying for July 4",
+   "title": "Consumer fireworks",
+   "blurb": "What the classes mean, how state laws differ, and what the ER numbers say.",
+   "slugs": [
+    "consumer",
+    "injuries",
+    "rules"
+   ]
+  },
+  {
+   "who": "Asking the hard questions",
+   "title": "When it goes wrong",
+   "blurb": "Explosions, the nightclub fires, the costs and what might replace fireworks.",
+   "slugs": [
+    "disasters",
+    "nightclubs",
+    "costs",
+    "replacements"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "When can you buy fireworks in Germany?",
+   "a": "Germany's explosives regulation lets shops sell category 2 fireworks to consumers only from December 29 to 31, or from December 28 when one of those days is a Sunday."
+  },
+  {
+   "q": "Are sparklers legal in New York?",
+   "a": "New York allows ground and handheld sparkling devices except where a county or city has passed a local ban. All consumer fireworks, sparklers included, remain banned in New York City."
+  },
+  {
+   "q": "Are cold sparks actually cold?",
+   "a": "Mesa, Arizona's fire department says no: the sparks are cooler than a standard sparkler but can still ignite nearby materials. It quotes the APA as calling the devices arguably somewhat safer than conventional pyro but still a life-safety hazard under some conditions."
+  },
+  {
+   "q": "How do fireworks work?",
+   "a": "A display shell is fired from a tube called a mortar by a lift charge. A time-delay fuse inside the shell sets off a burst charge, which breaks the shell and throws out burning pellets called stars."
+  },
+  {
+   "q": "What chemicals make fireworks different colors?",
+   "a": "Metal salts in the stars set the color: strontium for red, calcium for orange, sodium for yellow, barium for green and copper for blue. Lithium gives a red or pink, and burning metals such as magnesium, aluminum and titanium give white and silver."
+  },
+  {
+   "q": "What is the difference between a peony and a chrysanthemum firework?",
+   "a": "Both burst into a sphere of colored stars. A peony's stars leave no trails; a chrysanthemum's stars each leave a visible trail of sparks."
+  },
+  {
+   "q": "What is the difference between 1.4G and 1.3G fireworks?",
+   "a": "1.4G (UN0336) is the US and UN shipping division for consumer fireworks. 1.3G (UN0335) is display fireworks, the professional shells used in public shows, which need an ATF licence or permit to import, make, deal in, receive or transport."
+  },
+  {
+   "q": "How many people are injured by fireworks every year?",
+   "a": "The US Consumer Product Safety Commission estimates 13,000 people were treated in emergency departments for fireworks injuries in 2025, after an estimated 14,700 in 2024 and 9,700 in 2023. The figures are national estimates from a sample of hospitals, not exact counts."
+  },
+  {
+   "q": "What caused The Station nightclub fire?",
+   "a": "On February 20, 2003, a band's pyrotechnics lit polyurethane foam lining the walls and ceiling around the stage at The Station in West Warwick, Rhode Island. 100 people died. In NIST's mockup, conditions passed survivable limits within 90 seconds, and the club had no sprinklers."
+  },
+  {
+   "q": "Are drone shows cheaper than fireworks?",
+   "a": "Usually not for a small town. A 2025 price guide estimated most drone companies at about $200-300 per drone, or $20,000-30,000 for 100 drones, against about $2,000-7,000 for a small-town fireworks display."
+  }
+ ]
+}

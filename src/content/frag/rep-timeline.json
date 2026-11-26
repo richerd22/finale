@@ -1,0 +1,100 @@
+[
+ {
+  "date": "2015",
+  "label": "Intel flies 100 drones at once",
+  "detail": "An early record for a lit drone fleet.",
+  "source_url": "https://www.intc.com/news-events/press-releases/detail/172/intel-drone-light-show-breaks-guinness-world-records-title",
+  "era": "2000-now"
+ },
+ {
+  "date": "2016",
+  "label": "Intel flies 500 drones in Germany",
+  "detail": "The fleet size grows fivefold in a year.",
+  "source_url": "https://www.intc.com/news-events/press-releases/detail/172/intel-drone-light-show-breaks-guinness-world-records-title",
+  "era": "2000-now"
+ },
+ {
+  "date": "2018",
+  "label": "Glenwood Springs uses a laser show instead of fireworks",
+  "detail": "The fire chief cites dry conditions; the laser show is projected onto Red Mountain.",
+  "source_url": "https://www.cbsnews.com/colorado/news/glenwood-springs-laser-lights-fireworks",
+  "era": "2000-now"
+ },
+ {
+  "date": "2018-02-09",
+  "label": "1,218 drones at the PyeongChang opening",
+  "detail": "Guinness record for most UAVs airborne at once; the record flight was prerecorded for broadcast.",
+  "source_url": "https://www.intc.com/news-events/press-releases/detail/172/intel-drone-light-show-breaks-guinness-world-records-title",
+  "era": "2000-now"
+ },
+ {
+  "date": "2022",
+  "label": "Salt Lake City uses lasers instead of fireworks",
+  "detail": "Laser light shows for Independence Day and Pioneer Day.",
+  "source_url": "https://sltrib.com/news/2023/06/28/whats-replacing-fireworks-slc",
+  "era": "2000-now"
+ },
+ {
+  "date": "2022",
+  "label": "Flagstaff replaces its July 4 fireworks with a laser show",
+  "detail": "Three large wildfires had skirted the city that spring.",
+  "source_url": "https://www.npr.org/2022/06/27/1108076811/some-cities-cancel-july-fourth-fireworks-shortages-fire-concerns",
+  "era": "2000-now"
+ },
+ {
+  "date": "2022-07",
+  "label": "Incline Village flies 200 drones instead of fireworks",
+  "detail": "The visitors bureau cites fire danger, pollution and distress to animals.",
+  "source_url": "https://uk.news.yahoo.com/brand-bang-lake-tahoe-resort-050002874.html",
+  "era": "2000-now"
+ },
+ {
+  "date": "2023",
+  "label": "Salt Lake City switches to drone shows",
+  "detail": "Shows start at 10 p.m. and run 10-15 minutes.",
+  "source_url": "https://sltrib.com/news/2023/06/28/whats-replacing-fireworks-slc",
+  "era": "2000-now"
+ },
+ {
+  "date": "2023-07",
+  "label": "More than 400 drones fall into the Yarra in Melbourne",
+  "detail": "The ATSB finds winds more than twice the drones' limit.",
+  "source_url": "https://www.thenewdaily.com.au/life/tech/2026/05/26/when-drone-shows-go-wrong",
+  "era": "2000-now"
+ },
+ {
+  "date": "2024-12",
+  "label": "Lake Eola drone show failure in Orlando",
+  "detail": "A drone crashes into a 7-year-old boy, who needs open-heart surgery.",
+  "source_url": "https://www.fox35orlando.com/news/orlando-drone-show-errors-led-lake-eola-crash-seriously-injured-7-year-old-ntsb",
+  "era": "2000-now"
+ },
+ {
+  "date": "2025-06-16",
+  "label": "11,787 drones over Chongqing",
+  "detail": "Guinness record for largest aerial image formed by drones.",
+  "source_url": "https://www.guinnessworldrecords.com/news/2025/7/spectacular-light-show-featuring-11000-drones-creates-record-breaking-image-in-the-sky",
+  "era": "2000-now"
+ },
+ {
+  "date": "2026-05",
+  "label": "Almost 90 drones fall at Vivid Sydney",
+  "detail": "The operator blames a radio frequency change; sessions are cancelled.",
+  "source_url": "https://www.thenewdaily.com.au/life/tech/2026/05/26/when-drone-shows-go-wrong",
+  "era": "2000-now"
+ },
+ {
+  "date": "2026-09-15",
+  "label": "NTSB final report on Orlando",
+  "detail": "Finds a 59-foot misaligned flight area, an un-updated geofence and a show continued after losing 43 drones.",
+  "source_url": "https://www.fox35orlando.com/news/orlando-drone-show-errors-led-lake-eola-crash-seriously-injured-7-year-old-ntsb",
+  "era": "2000-now"
+ },
+ {
+  "date": "2026-09-27",
+  "label": "Sky Elements' Texas week of shows",
+  "detail": "Guinness records for 71,207 launches in a week and a 10,183-drone dragon.",
+  "source_url": "https://uavcoach.com/sky-elements-guinness-11000-drones/",
+  "era": "2000-now"
+ }
+]

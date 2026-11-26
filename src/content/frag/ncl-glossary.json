@@ -1,0 +1,62 @@
+[
+ {
+  "term": "Proximate pyrotechnics",
+  "definition": "Pyrotechnic effects fired with an audience close by, indoors or outdoors, covered in the US by NFPA 1126.",
+  "section": "nightclubs",
+  "source_url": "https://standards.globalspec.com/std/442679/nfpa-1126"
+ },
+ {
+  "term": "NFPA 1126",
+  "definition": "The NFPA standard for the use of pyrotechnics before a proximate audience; editions include 1996, 2001, 2006, 2011, 2017 and 2021.",
+  "section": "nightclubs",
+  "source_url": "https://standards.globalspec.com/std/442679/nfpa-1126"
+ },
+ {
+  "term": "NFPA 101",
+  "definition": "The Life Safety Code; its 2006 edition took in the post-Station rules on nightclub sprinklers, crowd managers and festival seating.",
+  "section": "nightclubs",
+  "source_url": "https://www.nist.gov/el/summary-actions-needed-andor-taken-recommendations-resulting-station-nightclub-fire-investigation"
+ },
+ {
+  "term": "Tentative Interim Amendment (TIA)",
+  "definition": "An NFPA change to a code between regular editions, used to add nightclub sprinkler rules after The Station fire.",
+  "section": "nightclubs",
+  "source_url": "https://www.nist.gov/el/summary-actions-needed-andor-taken-recommendations-resulting-station-nightclub-fire-investigation"
+ },
+ {
+  "term": "Grandfathering",
+  "definition": "Letting an existing building keep operating under the rules in force when it was built; NIST recommended ending it for nightclubs, with case-by-case exemptions backed by a fire safety analysis.",
+  "section": "nightclubs",
+  "source_url": "https://www.nist.gov/disaster-failure-studies/station-nightclub-fire-2003"
+ },
+ {
+  "term": "Authority having jurisdiction (AHJ)",
+  "definition": "The official body whose approval the pyrotechnician must confirm before an effect is fired, named in the APA's proximate pyrotechnics checklists.",
+  "section": "nightclubs",
+  "source_url": "https://pyro.memberclicks.net/assets/2025/Proximate%20Pyrotechnics%20Training%20Program.pdf"
+ },
+ {
+  "term": "Crowd manager",
+  "definition": "A trained person required at assembly venues under the 2006 NFPA 101 amendments made after The Station fire.",
+  "section": "nightclubs",
+  "source_url": "https://www.nist.gov/el/summary-actions-needed-andor-taken-recommendations-resulting-station-nightclub-fire-investigation"
+ },
+ {
+  "term": "Festival seating",
+  "definition": "Standing-room or unassigned-seat arrangements at concerts, limited under the 2006 NFPA 101 amendments.",
+  "section": "nightclubs",
+  "source_url": "https://www.nist.gov/el/summary-actions-needed-andor-taken-recommendations-resulting-station-nightclub-fire-investigation"
+ },
+ {
+  "term": "Lei Kiss",
+  "definition": "Brazil's Law 13.425/2017, which set national fire-prevention rules and tightened inspection of venues for 100 or more people.",
+  "section": "nightclubs",
+  "source_url": "https://sbtnews.sbt.com.br/noticia/brasil/237648-10-anos-da-boate-kiss-o-que-mudou-na-legislacao-de-prevencao-contra-incendio"
+ },
+ {
+  "term": "Fire-retarded foam",
+  "definition": "Foam treated to resist ignition; in NIST tests a fire-retarded sample did not light from a pyrotechnic device, while untreated foam lit within 10 seconds.",
+  "section": "nightclubs",
+  "source_url": "https://www.nist.gov/disaster-failure-studies/station-nightclub-fire-2003"
+ }
+]

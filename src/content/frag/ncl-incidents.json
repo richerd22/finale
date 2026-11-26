@@ -1,0 +1,62 @@
+[
+ {
+  "name": "The Station nightclub fire",
+  "year": 2003,
+  "place": "West Warwick, Rhode Island, US",
+  "kind": "Nightclub or venue",
+  "toll": "100 dead",
+  "what": "A band's pyrotechnics lit polyurethane foam lining the walls and ceiling around the stage.",
+  "finding": "NIST: conditions passed survivable limits within about 90 seconds in its mockup; no sprinklers; recommended sprinklers in all nightclubs and a pyro ban in buildings under 10,000 sq ft. Criminal pleas in 2006; a $176 million civil settlement approved in 2010 with no admission of liability.",
+  "source_url": "https://www.nist.gov/disaster-failure-studies/station-nightclub-fire-2003"
+ },
+ {
+  "name": "República Cromañón fire",
+  "year": 2004,
+  "place": "Buenos Aires, Argentina",
+  "kind": "Nightclub or venue",
+  "toll": "194 dead, more than 1,400 injured",
+  "what": "A flare started a fire during a rock concert.",
+  "finding": "26 tried in four trials, among them the owner, band members and city officials; 21 found guilty and 18 jailed; the mayor was impeached and removed in 2006.",
+  "source_url": "https://buenosairesherald.com/society/twenty-years-since-cromanon-the-deadliest-tragedy-in-rock-history"
+ },
+ {
+  "name": "Santika Pub fire",
+  "year": 2009,
+  "place": "Bangkok, Thailand",
+  "kind": "Nightclub or venue",
+  "toll": "67 dead, 117 injured",
+  "what": "Fireworks meant for outdoor use were lit inside at midnight on New Year's Eve 2008 and set the ceiling on fire; about 1,000 people were in a pub for up to 500.",
+  "finding": "Supreme Court reversed the owner's acquittal and gave him three years for negligence; a lighting and sound firm's director also got three years and the firm was fined.",
+  "source_url": "https://www.bangkokpost.com/thailand/general/755644/supreme-court-puts-santika-pub-owner-in-jail"
+ },
+ {
+  "name": "Lame Horse club fire",
+  "year": 2009,
+  "place": "Perm, Russia",
+  "kind": "Nightclub or venue",
+  "toll": "156 dead",
+  "what": "A pyrotechnics display set fire to wicker decorations; victims died of smoke or in the crush.",
+  "finding": "2013: co-owner jailed 9 years 10 months, display organizers nearly five years each, inspectors four and five years; a second former co-owner had already been sentenced to 6.5 years.",
+  "source_url": "https://www.themoscowtimes.com/archive/perm-club-owner-jailed-for-fire-that-killed-156"
+ },
+ {
+  "name": "Kiss nightclub fire",
+  "year": 2013,
+  "place": "Santa Maria, Brazil",
+  "kind": "Nightclub or venue",
+  "toll": "242 dead",
+  "what": "Flares lit by band members set fire to ceiling insulating material, which gave off toxic fumes.",
+  "finding": "December 2021: two co-owners (22.5 and 19.5 years) and two band members (18 years each) convicted of murder and attempted murder. The verdict was annulled by state and federal appeals courts, then restored by Brazil's Supreme Federal Court, which rejected the last defense appeals on April 11, 2025.",
+  "source_url": "https://www.aljazeera.com/news/2021/12/11/brazil-court-convicts-four-for-nightclub-blaze-that-killed-242"
+ },
+ {
+  "name": "Colectiv club fire",
+  "year": 2015,
+  "place": "Bucharest, Romania",
+  "kind": "Nightclub or venue",
+  "toll": "At least 64 dead (65 in a later count), 150 injured",
+  "what": "Pyrotechnics set the club alight during a concert.",
+  "finding": "May 2022 final appeal: eight people jailed for 61 years in total, including owners, a pyrotechnician, two fire officials and the former district mayor.",
+  "source_url": "https://www.euronews.com/2022/05/12/colectiv-appeals-court-jails-eight-people-over-deadly-romania-nightclub-fire"
+ }
+]

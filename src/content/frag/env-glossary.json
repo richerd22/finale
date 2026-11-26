@@ -1,0 +1,68 @@
+[
+ {
+  "term": "PM2.5",
+  "definition": "Particles 2.5 micrometers or smaller, fine enough to reach deep into the lungs; the US 24-hour standard is 35 µg/m³.",
+  "section": "costs",
+  "source_url": "https://www.sciencedaily.com/releases/2015/06/150630121705.htm"
+ },
+ {
+  "term": "PM10",
+  "definition": "Particles 10 micrometers or smaller, the measure Germany uses for its fireworks particulate estimate.",
+  "section": "costs",
+  "source_url": "https://www.umweltbundesamt.de/en/press/pressinformation/fireworks-produce-2050-tonnes-of-particulate-matter"
+ },
+ {
+  "term": "Perchlorate",
+  "definition": "An oxidizer salt used in fireworks and rocket fuel that can leach into water.",
+  "section": "costs",
+  "source_url": "https://www.usgs.gov/news/fireworks-likely-caused-water-contamination-mount-rushmore"
+ },
+ {
+  "term": "µg/L",
+  "definition": "Micrograms per liter, a concentration in water.",
+  "section": "costs",
+  "source_url": "https://www.usgs.gov/news/fireworks-likely-caused-water-contamination-mount-rushmore"
+ },
+ {
+  "term": "dBP (decibels peak)",
+  "definition": "The peak pressure of an impulse sound such as a bang, measured differently from steady noise.",
+  "section": "costs",
+  "source_url": "https://www.asha.org/news/2023/july-4th-fireworks-safety-experts-share-simple-tips-for-hearing-protection/"
+ },
+ {
+  "term": "Impulse noise",
+  "definition": "A short, sharp burst of sound; above 140 dBP it can damage hearing at once, according to ASHA.",
+  "section": "costs",
+  "source_url": "https://www.asha.org/news/2023/july-4th-fireworks-safety-experts-share-simple-tips-for-hearing-protection/"
+ },
+ {
+  "term": "Weather radar bird detection",
+  "definition": "Using the echoes that flocks return on meteorological radar to count birds in flight.",
+  "section": "costs",
+  "source_url": "https://www.uva.nl/en/content/news/news/2023/12/millions-of-birds-lose-precious-energy-due-to-fireworks-on-new-years-eve.html"
+ },
+ {
+  "term": "Fireworks-free buffer zone",
+  "definition": "An area kept free of fireworks to protect wildlife, recommended by Dutch researchers in 2023.",
+  "section": "costs",
+  "source_url": "https://www.uva.nl/en/content/news/news/2023/12/millions-of-birds-lose-precious-energy-due-to-fireworks-on-new-years-eve.html"
+ },
+ {
+  "term": "Winter roost",
+  "definition": "A site where large flocks of blackbirds and starlings sleep together in winter.",
+  "section": "costs",
+  "source_url": "https://audubon.org/news/illegal-fireworks-likely-cause-massive-arkansas-blackbird-deaths"
+ },
+ {
+  "term": "Necropsy",
+  "definition": "An autopsy on an animal.",
+  "section": "costs",
+  "source_url": "https://audubon.org/news/illegal-fireworks-likely-cause-massive-arkansas-blackbird-deaths"
+ },
+ {
+  "term": "NFPA",
+  "definition": "The National Fire Protection Association, a US nonprofit that publishes fire statistics, including estimates of fires started by fireworks.",
+  "section": "costs",
+  "source_url": "https://nfpa92.nfpa.org/News-and-Research/Data-research-and-tools/US-Fire-Problem/Fireworks-fires-and-injures"
+ }
+]

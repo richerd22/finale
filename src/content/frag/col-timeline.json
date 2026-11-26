@@ -1,0 +1,30 @@
+[
+ {
+  "date": "1777",
+  "label": "The first July 4 fireworks are one color: orange",
+  "detail": "The first Fourth of July fireworks, marking the first anniversary of independence, had no added colors.",
+  "source_url": "https://torch.si.edu/2019/07/the-evolution-of-fireworks",
+  "era": "Before 1800"
+ },
+ {
+  "date": "1787",
+  "label": "Berthollet discovers potassium chlorate",
+  "detail": "The oxidizer makes fireworks burn brighter and their colors more vivid; before it, displays were mostly dull gold, red or green.",
+  "source_url": "https://www.moas.org/European-Fireworks-in-the-18th-and-19th-Century-1-10538.html",
+  "era": "Before 1800"
+ },
+ {
+  "date": "1810",
+  "label": "Ruggieri's green fireworks",
+  "detail": "Claude Ruggieri first uses green fireworks he developed, at a display for Napoleon's second marriage.",
+  "source_url": "https://www.moas.org/European-Fireworks-in-the-18th-and-19th-Century-1-10538.html",
+  "era": "1800-1945"
+ },
+ {
+  "date": "1830",
+  "label": "Metal salts bring color (1830s)",
+  "detail": "Italian inventors add metals such as strontium and barium; other sources say the early 1800s.",
+  "source_url": "https://torch.si.edu/2019/07/the-evolution-of-fireworks",
+  "era": "1800-1945"
+ }
+]

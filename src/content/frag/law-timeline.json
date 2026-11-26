@@ -1,0 +1,93 @@
+[
+ {
+  "date": "2000-05-13",
+  "label": "Enschede fireworks depot explodes",
+  "detail": "23 dead; the Netherlands then bans fireworks storage in residential areas.",
+  "source_url": "https://minerva.jrc.ec.europa.eu/en/shorturl/minerva/11_nov_10_incident_enschede_13_may_2000pdf",
+  "era": "2000-now"
+ },
+ {
+  "date": "2000-05-25",
+  "label": "Chile publishes Ley 19.680",
+  "detail": "Most consumer fireworks banned under the arms and explosives law.",
+  "source_url": "https://chile.justia.com/nacionales/leyes/ley-n-19-680/gdoc",
+  "era": "2000-now"
+ },
+ {
+  "date": "2003-02-20",
+  "label": "The Station nightclub fire",
+  "detail": "100 dead in Rhode Island; NIST recommends sprinklers and limits on indoor pyro.",
+  "source_url": "https://www.nist.gov/disaster-failure-studies/station-nightclub-fire-2003",
+  "era": "2000-now"
+ },
+ {
+  "date": "2004",
+  "label": "UK Fireworks Regulations 2004",
+  "detail": "Curfew and a 120 dB limit for category 3 fireworks.",
+  "source_url": "https://legislation.gov.uk/uksi/2004/1836/note/made/data.pdf",
+  "era": "2000-now"
+ },
+ {
+  "date": "2006",
+  "label": "NFPA 101 adds nightclub sprinkler rules",
+  "detail": "Sprinklers in new nightclubs and existing ones over 100 occupants.",
+  "source_url": "https://www.nist.gov/el/summary-actions-needed-andor-taken-recommendations-resulting-station-nightclub-fire-investigation",
+  "era": "2000-now"
+ },
+ {
+  "date": "2009",
+  "label": "ACT bans consumer fireworks",
+  "detail": "Australian Capital Territory allows only approved displays.",
+  "source_url": "https://www.sbs.com.au/news/article/setting-off-fireworks-is-illegal-in-most-states-and-territories-here-are-the-rules/c16r167t7",
+  "era": "2000-now"
+ },
+ {
+  "date": "2015-07-01",
+  "label": "EU Directive 2013/29/EU applies",
+  "detail": "F1-F4, T1/T2 and P1/P2 categories with CE marking.",
+  "source_url": "https://eur-lex.europa.eu/EN/legal-content/summary/free-movement-of-pyrotechnic-articles-within-the-single-market.html",
+  "era": "2000-now"
+ },
+ {
+  "date": "2015-08-17",
+  "label": "UK Pyrotechnic Articles (Safety) Regulations 2015 in force",
+  "detail": "The EU directive's categories carried into UK law.",
+  "source_url": "https://www.legislation.gov.uk/uksi/2015/1553/made?view=plain",
+  "era": "2000-now"
+ },
+ {
+  "date": "2017",
+  "label": "Brazil passes the Lei Kiss",
+  "detail": "National fire-prevention law after the Santa Maria nightclub fire.",
+  "source_url": "https://sbtnews.sbt.com.br/noticia/brasil/237648-10-anos-da-boate-kiss-o-que-mudou-na-legislacao-de-prevencao-contra-incendio",
+  "era": "2000-now"
+ },
+ {
+  "date": "2021-11-26",
+  "label": "APA 87-1 enters federal rules",
+  "detail": "2018 edition of parts A, B and C incorporated into the CFR.",
+  "source_url": "https://www.phmsa.dot.gov/hazmat/energetic-materials-approvals/fireworks",
+  "era": "2000-now"
+ },
+ {
+  "date": "2022-07-01",
+  "label": "Ohio HB 172 takes effect",
+  "detail": "Consumer fireworks allowed on set holidays.",
+  "source_url": "https://spectrumnews1.com/oh/cleveland/news/2021/11/08/dewine-signs-bill-permitting-fireworks-on-certain-holidays",
+  "era": "2000-now"
+ },
+ {
+  "date": "2025-10-15",
+  "label": "India's Supreme Court allows green crackers",
+  "detail": "Limited Diwali use in Delhi-NCR, 18-21 October 2025.",
+  "source_url": "https://gulfnews.com/world/asia/india/diwali-in-delhi-what-are-green-crackers-and-why-indias-supreme-court-allowed-them-1.500308527",
+  "era": "2000-now"
+ },
+ {
+  "date": "2026-08-01",
+  "label": "Dutch consumer fireworks ban in force",
+  "detail": "First New Year without legal consumer fireworks is 2026-27.",
+  "source_url": "https://rijksoverheid.nl/actueel/nieuws/2026/07/01/landelijk-vuurwerkverbod-voor-consumenten-dit-jaar-van-kracht",
+  "era": "2000-now"
+ }
+]

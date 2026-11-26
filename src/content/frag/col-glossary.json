@@ -1,0 +1,62 @@
+[
+ {
+  "term": "Star",
+  "definition": "A small, dull-looking pellet inside a shell that burns with colored light or sparks; the visible part of the burst.",
+  "section": "color",
+  "source_url": "https://www.pbs.org/wgbh/nova/fireworks/anat_nf.html"
+ },
+ {
+  "term": "Metal salt",
+  "definition": "A compound of a metal such as strontium, barium or copper; the metal in the star decides the color.",
+  "section": "color",
+  "source_url": "https://www.pbs.org/wgbh/nova/article/fireworks-chemistry-colors"
+ },
+ {
+  "term": "Chlorine donor",
+  "definition": "An ingredient that releases chlorine in the flame so the short-lived red, green and blue molecules can form.",
+  "section": "color",
+  "source_url": "https://www.chm.bris.ac.uk/webprojects1997/RebeccaH/"
+ },
+ {
+  "term": "Oxidizer",
+  "definition": "The ingredient that supplies oxygen to the burn; chlorate and perchlorate oxidizers brightened colors.",
+  "section": "color",
+  "source_url": "https://www.chm.bris.ac.uk/webprojects1997/RebeccaH/"
+ },
+ {
+  "term": "Potassium chlorate",
+  "definition": "An oxidizer discovered by Claude Louis Berthollet in 1787 that made fireworks burn brighter and their colors more vivid.",
+  "section": "color",
+  "source_url": "https://www.moas.org/European-Fireworks-in-the-18th-and-19th-Century-1-10538.html"
+ },
+ {
+  "term": "Strobe",
+  "definition": "Stars that flash on and off, burning in pulses instead of steadily.",
+  "section": "color",
+  "source_url": "https://pyro.memberclicks.net/display-fireworks"
+ },
+ {
+  "term": "Glitter",
+  "definition": "Stars that leave trailing tails of sparks as they fall.",
+  "section": "color",
+  "source_url": "https://www.galacticfireworks.co.uk/blogs/learn-about-fireworks/the-science-behind-fireworks-how-different-chemicals-create-explosive-colours"
+ },
+ {
+  "term": "Crackle (dragon eggs)",
+  "definition": "Small pellets that burn brightly, then pop with a sharp crackle.",
+  "section": "color",
+  "source_url": "https://www.aip.org/inside-science/chemistry-lights-up-fireworks"
+ },
+ {
+  "term": "Crackling rain",
+  "definition": "Large, slow-burning stars that throw glittering sparks with a sizzling sound.",
+  "section": "color",
+  "source_url": "https://pyro.memberclicks.net/display-fireworks"
+ },
+ {
+  "term": "Kamuro",
+  "definition": "A dense, slow-falling gold cascade of sparks, named from the Japanese for a bobbed haircut.",
+  "section": "color",
+  "source_url": "https://epicfireworks.com/blogs/news/the-art-and-science-of-the-kamuro-firework-effect"
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "title": "CPSC Fireworks Information Center",
+  "url": "https://cpsc.gov/Safety-Education/Safety-Education-Centers/Fireworks",
+  "why": "The official US home of the annual fireworks injury reports."
+ },
+ {
+  "title": "CPSC 2023 Fireworks Annual Report",
+  "url": "https://cpsc.gov/s3fs-public/2023-Fireworks-Annual-Report.pdf",
+  "why": "Device, body-part, age and death detail, plus the 15-year trend."
+ },
+ {
+  "title": "CPSC release 25-352 (2024 figures)",
+  "url": "https://www.cpsc.gov/Newsroom/News-Releases/2025/CPSC-Urges-Fireworks-Safety-Ahead-of-July-4th-Holiday",
+  "why": "The headline 2024 injury and death estimates."
+ },
+ {
+  "title": "Incident Enschede 13 May 2000 (EU JRC MINERVA)",
+  "url": "https://minerva.jrc.ec.europa.eu/en/shorturl/minerva/11_nov_10_incident_enschede_13_may_2000pdf",
+  "why": "A Dutch policy advisor's summary of the disaster's toll and findings."
+ },
+ {
+  "title": "NFPA: Fireworks Fires and Injuries",
+  "url": "https://nfpa92.nfpa.org/News-and-Research/Data-research-and-tools/US-Fire-Problem/Fireworks-fires-and-injures",
+  "why": "US estimates of fires started by fireworks, with deaths, injuries and property damage."
+ },
+ {
+  "title": "VeiligheidNL fireworks injury figures 2025-2026",
+  "url": "https://www.veiligheid.nl/sites/default/files/2026-01/infographic_vuurwerkletsel_2025-2026_-_onder_embargo_tot_maandag_5_januari_2026_18.00u-1_1.pdf",
+  "why": "The Netherlands' annual New Year injury count, in Dutch."
+ }
+]

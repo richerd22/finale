@@ -1,0 +1,116 @@
+[
+ {
+  "term": "Inflator",
+  "definition": "The canister in an airbag that burns a solid propellant to make the gas that fills the bag.",
+  "section": "elsewhere",
+  "source_url": "https://teachchemistry.org/pdf/2021/11/23/14/57/21/53524b03-0cd7-468a-91d5-9688ef155ba7/the-story-behind-defective-airbags.pdf"
+ },
+ {
+  "term": "PSAN",
+  "definition": "Phase-stabilized ammonium nitrate, the Takata inflator propellant that degrades with time, heat cycling and humidity.",
+  "section": "elsewhere",
+  "source_url": "https://www.nhtsa.gov/takata-recall-expansion-what-consumers-need-know"
+ },
+ {
+  "term": "Desiccant",
+  "definition": "A drying agent added inside an airbag inflator to keep moisture out of the propellant.",
+  "section": "elsewhere",
+  "source_url": "https://teachchemistry.org/pdf/2021/11/23/14/57/21/53524b03-0cd7-468a-91d5-9688ef155ba7/the-story-behind-defective-airbags.pdf"
+ },
+ {
+  "term": "Sodium azide",
+  "definition": "An early, highly toxic airbag propellant that gives off nitrogen when heated; phased out.",
+  "section": "elsewhere",
+  "source_url": "https://teachchemistry.org/pdf/2021/11/23/14/57/21/53524b03-0cd7-468a-91d5-9688ef155ba7/the-story-behind-defective-airbags.pdf"
+ },
+ {
+  "term": "Guanidine nitrate",
+  "definition": "The more stable propellant most airbag makers now use.",
+  "section": "elsewhere",
+  "source_url": "https://teachchemistry.org/pdf/2021/11/23/14/57/21/53524b03-0cd7-468a-91d5-9688ef155ba7/the-story-behind-defective-airbags.pdf"
+ },
+ {
+  "term": "Pretensioner",
+  "definition": "A device that pulls seatbelt slack out in a crash, often driven by a small gas generator.",
+  "section": "elsewhere",
+  "source_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5468019"
+ },
+ {
+  "term": "Fusee",
+  "definition": "A hand-lit burning flare used on roads and railways; on the rails a red one means slow or stop.",
+  "section": "elsewhere",
+  "source_url": "https://www.law.cornell.edu/cfr/text/49/218.37"
+ },
+ {
+  "term": "Torpedo (railroad)",
+  "definition": "A small charge strapped to the rail that bangs under a locomotive's wheel to warn the crew to stop; now almost obsolete.",
+  "section": "elsewhere",
+  "source_url": "https://trains.com/?p=39356"
+ },
+ {
+  "term": "Visual distress signal",
+  "definition": "US Coast Guard term for the flares, smoke and lights a boat carries to show it is in distress.",
+  "section": "elsewhere",
+  "source_url": "https://demo2.parks.ca.gov/pages/28702/files/expiredflares_factsheet-for-boatersmarch2022FF-ADA.pdf"
+ },
+ {
+  "term": "Electronic visual distress signal",
+  "definition": "A Coast Guard-approved light that can replace night distress flares.",
+  "section": "elsewhere",
+  "source_url": "https://demo2.parks.ca.gov/pages/28702/files/expiredflares_factsheet-for-boatersmarch2022FF-ADA.pdf"
+ },
+ {
+  "term": "Parachute rocket flare",
+  "definition": "A marine distress flare that climbs about 300 m and hangs a red light under a parachute.",
+  "section": "elsewhere",
+  "source_url": "https://www.rya.org.uk/water-safety/safety-equipment/distress-flares/"
+ },
+ {
+  "term": "CAD / PAD",
+  "definition": "Cartridge actuated device / propellant actuated device: military terms for the pyrotechnic parts of ejection and escape systems.",
+  "section": "elsewhere",
+  "source_url": "https://www.navair.navy.mil/product/CADPAD"
+ },
+ {
+  "term": "Impulse cartridge",
+  "definition": "A CAD that responds in under 50 milliseconds.",
+  "section": "elsewhere",
+  "source_url": "https://www.navair.navy.mil/product/CADPAD"
+ },
+ {
+  "term": "Delay cartridge",
+  "definition": "A CAD that fires after a set delay, from about 0.25 to over 2 seconds, to sequence an ejection.",
+  "section": "elsewhere",
+  "source_url": "https://www.navair.navy.mil/product/CADPAD"
+ },
+ {
+  "term": "Pyroshock",
+  "definition": "The sharp mechanical shock a pyrotechnic device sends through a structure when it fires.",
+  "section": "elsewhere",
+  "source_url": "https://ntrs.nasa.gov/api/citations/19950024937/downloads/19950024937.pdf"
+ },
+ {
+  "term": "Fracture plane",
+  "definition": "The built-in weak notch where an explosive bolt is designed to break.",
+  "section": "elsewhere",
+  "source_url": "https://www.popsci.com/exploding-bolts-travel-through-space/"
+ },
+ {
+  "term": "Avalauncher",
+  "definition": "A launcher that uses bottled pressurized nitrogen to throw explosive charges into avalanche starting zones.",
+  "section": "elsewhere",
+  "source_url": "https://Dot.alaska.gov/stwdmno/documents/History_Military_Weapons_Avalanche.pdf"
+ },
+ {
+  "term": "Cold pyro",
+  "definition": "Low-temperature flares developed by Brondby and its fans in Denmark for fan displays.",
+  "section": "elsewhere",
+  "source_url": "https://stadiumdb.com/news/2019/12/denmark_first_tifo_using_cold_pyrotechnics"
+ },
+ {
+  "term": "Phossy jaw",
+  "definition": "Death of the jawbone in match workers exposed to white phosphorus.",
+  "section": "elsewhere",
+  "source_url": "https://www.smithsonianmag.com/smart-news/friction-matches-were-boon-those-lighting-firesnot-so-much-matchmakers-180967318/"
+ }
+]

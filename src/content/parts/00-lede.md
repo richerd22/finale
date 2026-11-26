@@ -1,0 +1,16 @@
+# The Finale
+
+In 1777, when Philadelphia held one of the first organized Fourth of July celebrations, the fireworks were all orange.[^bas-npr][^bas-smithsonian] Before Claude Louis Berthollet found potassium chlorate in 1787, fireworks tended toward a dull gold, red or green.[^bas-moas] Vivid color waited on chemists, and on metals such as strontium and barium that Italian makers added in the 1830s.[^bas-smithsonian] Even the date drifted. John Adams wrote to Abigail from Philadelphia on July 3, 1776, predicting "Bells, Bonfires and Illuminations from one End of this Continent to the other" - for the second of July. An 1805 newspaper printing moved his day to the Fourth, and the altered text circulated for decades before an 1876 edition put the original back.[^bas-founders]
+
+A firework is a small, patient machine: a container, a fuse that waits, a charge that throws, a charge that breaks, and a handful of pellets that turn metal into colored light. What follows starts there, with the parts of a shell, why blue is the hardest color of all,[^bas-nautilus] and how a willow differs from a peony. Then it climbs to the big shows: how they are designed and fired, the famous ones, and a trade whose manufacturing shifted from the US toward China in the 1970s.[^bas-whyy]
+
+Back on the ground come the fireworks people buy for the backyard and the laws that change at every border, the emergency-room counts that arrive every July, and the factory, warehouse and street disasters as investigators and courts recorded them. Indoors, the stage: gerbs, flame, CO2 jets and cold sparks at concerts and festivals, and the nightclub fires that rewrote the rules for all of it.
+
+Pyrotechnics also turn up where nobody calls them fireworks: road and marine flares, the charge that fills a car's airbag, film sets and spacecraft. The last stretch counts the costs to pets, wildlife, air, dry hillsides and sleep, then looks at what drones and lasers can and cannot replace in the sky over a crowd.
+
+[^bas-npr]: NPR: The explosive history of fireworks, from ancient China to Revolutionary America (2024-07-04) - https://www.npr.org/2024/07/04/nx-s1-5027826/fireworks-history-ancient-china-revolutionary-america
+[^bas-smithsonian]: Smithsonian Science Education Center (Alexis Stempien): The evolution of fireworks (2019-07-03) - https://torch.si.edu/2019/07/the-evolution-of-fireworks
+[^bas-moas]: Museum of Arts & Sciences (Megan Finely): European Fireworks in the 18th and 19th Century (2021-07-01) - https://www.moas.org/European-Fireworks-in-the-18th-and-19th-Century-1-10538.html
+[^bas-founders]: Founders Online, National Archives: John Adams to Abigail Adams, 3 July 1776 - https://founders.archives.gov/documents/Adams/04-02-02-0016
+[^bas-nautilus]: Nautilus (Shannon Hall): Why Fireworks Displays Can't Include a Perfect Red, White, and Blue (2015-07-02) - https://nautil.us/why-fireworks-displays-cant-include-a-perfect-red-white-and-blue-235531
+[^bas-whyy]: WHYY (Susan Phillips): From bamboo sticks to modern chemistry: A history of fireworks on display at the Science History Institute in Old City (2026-07-03) - https://whyy.org/articles/science-history-institute-fireworks-bamboo-sticks/

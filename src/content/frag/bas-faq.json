@@ -1,0 +1,37 @@
+[
+ {
+  "q": "How do fireworks work?",
+  "a": "A display shell is fired from a tube called a mortar by a lift charge. A time-delay fuse inside the shell sets off a burst charge, which breaks the shell and throws out burning pellets called stars.",
+  "section": "basics"
+ },
+ {
+  "q": "How high do fireworks go?",
+  "a": "One display company's rule of thumb is roughly 100 feet of altitude per inch of shell diameter, though it holds better for common shells than giant ones. NOVA says large shells can reach about 1,000 feet.",
+  "section": "basics"
+ },
+ {
+  "q": "Why do fireworks not need air to burn?",
+  "a": "Their composition holds both a fuel and an oxidizer, and the fuel burns with the oxygen the oxidizer gives up.",
+  "section": "basics"
+ },
+ {
+  "q": "What is the difference between a cake and a shell?",
+  "a": "A shell is a single shot from one mortar. A cake is a cluster of small tubes linked by fuse that fire small aerial effects in rapid succession.",
+  "section": "basics"
+ },
+ {
+  "q": "Why are Japanese fireworks round?",
+  "a": "Japanese makers build spherical shells, and the traditional warimono opens as a sphere. American and European shells tend to be cylindrical.",
+  "section": "basics"
+ },
+ {
+  "q": "Why do you hear fireworks after you see them?",
+  "a": "Light reaches you almost at once, while sound in dry air at 20°C travels at about 343 m/s. The US National Weather Service puts thunder at about 5 seconds per mile, and the farther you are from the burst, the longer the delay.",
+  "section": "basics"
+ },
+ {
+  "q": "What is black powder made of?",
+  "a": "Black powder, the original gunpowder, is made from potassium nitrate, sulfur and charcoal. In a display shell it is both the lift and the burst charge.",
+  "section": "basics"
+ }
+]

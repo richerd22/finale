@@ -1,0 +1,80 @@
+[
+ {
+  "term": "Cue",
+  "definition": "One scripted firing moment in a show, tied to a point in the soundtrack; Macy's sets timing to the hundredth of a second.",
+  "section": "shows",
+  "source_url": "https://www.popsci.com/technology/fireworks-fourth-of-july-new-york-macys/"
+ },
+ {
+  "term": "Electronic firing system",
+  "definition": "Computers and field modules that fire each cue by an electrical signal on a timed script, instead of by hand.",
+  "section": "shows",
+  "source_url": "https://www.popsci.com/technology/fireworks-fourth-of-july-new-york-macys/"
+ },
+ {
+  "term": "Firing location",
+  "definition": "A spot such as a bridge section, barge or rooftop where launch tubes are set and wired.",
+  "section": "shows",
+  "source_url": "https://www.popsci.com/technology/fireworks-fourth-of-july-new-york-macys/"
+ },
+ {
+  "term": "3D show simulation",
+  "definition": "Design software that previews a show and sets launch angles so shells from different positions do not collide.",
+  "section": "shows",
+  "source_url": "https://www.popsci.com/technology/fireworks-fourth-of-july-new-york-macys/"
+ },
+ {
+  "term": "Pyro-musical",
+  "definition": "A fireworks show choreographed to music, judged in competitions in Montreal and Malta.",
+  "section": "shows",
+  "source_url": "https://thecanadianencyclopedia.ca/en/article/l-international-des-feux-loto-quebec"
+ },
+ {
+  "term": "Barge",
+  "definition": "A floating launch platform on a river or harbor.",
+  "section": "shows",
+  "source_url": "https://abc7ny.com/post/nyc-july-4th-fireworks-2025-post-show/16960908/"
+ },
+ {
+  "term": "Waterfall",
+  "definition": "A hanging curtain of falling sparks fired along a line, for example from under a bridge.",
+  "section": "shows",
+  "source_url": "https://www.popsci.com/technology/fireworks-fourth-of-july-new-york-macys/"
+ },
+ {
+  "term": "Air launch",
+  "definition": "Disneyland's method of launching shells with compressed air instead of black powder.",
+  "section": "shows",
+  "source_url": "https://www.nbcnews.com/id/wbna5431104"
+ },
+ {
+  "term": "Jupiter award",
+  "definition": "The gold, silver and bronze prizes at Montreal's L'International des Feux Loto-Québec.",
+  "section": "shows",
+  "source_url": "https://thecanadianencyclopedia.ca/en/article/l-international-des-feux-loto-quebec"
+ },
+ {
+  "term": "No. 10 shell",
+  "definition": "A Japanese shell 30 cm (12 inches) across that bursts into a circle about 300 m wide.",
+  "section": "shows",
+  "source_url": "https://www.omagari-hanabi.com/en/about"
+ },
+ {
+  "term": "Creative Hanabi",
+  "definition": "Omagari's competition category for fireworks set to music, 2.5 minutes per entry.",
+  "section": "shows",
+  "source_url": "https://www.nippon.com/en/articles/-/12440"
+ },
+ {
+  "term": "Ground effect",
+  "definition": "A firework that performs at or near ground level rather than bursting high in the sky.",
+  "section": "shows",
+  "source_url": "https://www.miragenews.com/sydneys-bright-start-to-2025-1385704/"
+ },
+ {
+  "term": "SMPTE timecode",
+  "definition": "A timing signal carried as an audio track that a firing controller reads to keep its script in step with the music.",
+  "section": "shows",
+  "source_url": "https://www.cobrafiringsystems.com/smpte"
+ }
+]

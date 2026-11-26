@@ -1,0 +1,110 @@
+[
+ {
+  "term": "1.4G",
+  "definition": "The US and UN hazard division for consumer fireworks, shipped as UN0336.",
+  "section": "consumer",
+  "source_url": "https://www.cpsc.gov/business--manufacturing/business-education/business-guidance/fireworks"
+ },
+ {
+  "term": "1.3G",
+  "definition": "The hazard division for display (professional) fireworks, shipped as UN0335.",
+  "section": "consumer",
+  "source_url": "https://www.phmsa.dot.gov/hazmat/energetic-materials-approvals/fireworks"
+ },
+ {
+  "term": "Display fireworks",
+  "definition": "Large show fireworks used under a trained pyrotechnician; importing, making, dealing, receiving or transporting them needs an ATF licence or permit.",
+  "section": "consumer",
+  "source_url": "https://www.atf.gov/explosives/fireworks"
+ },
+ {
+  "term": "Consumer fireworks",
+  "definition": "Small devices sold to the public, held to 50 mg for ground devices and 130 mg for aerial devices meant to make a report.",
+  "section": "consumer",
+  "source_url": "https://www.atf.gov/explosives/fireworks"
+ },
+ {
+  "term": "Articles pyrotechnic",
+  "definition": "Professional pyrotechnics that are not consumer fireworks, generally exempt from ATF import, distribution and storage rules if they meet set criteria.",
+  "section": "consumer",
+  "source_url": "https://atf.gov/node/35056"
+ },
+ {
+  "term": "EX number",
+  "definition": "The approval number on a PHMSA Classification of Explosives letter, required before a new explosive can be shipped.",
+  "section": "consumer",
+  "source_url": "https://www.phmsa.dot.gov/hazmat/energetic-materials-approvals/fireworks"
+ },
+ {
+  "term": "FC number",
+  "definition": "The number a Firework Certification Agency assigns to a certified 1.4G consumer firework.",
+  "section": "consumer",
+  "source_url": "https://www.phmsa.dot.gov/hazmat/energetic-materials-approvals/fireworks"
+ },
+ {
+  "term": "Firework Certification Agency (FCA)",
+  "definition": "A DOT-approved body that can certify 1.4G consumer fireworks for shipping in place of PHMSA.",
+  "section": "consumer",
+  "source_url": "https://www.phmsa.dot.gov/hazmat/energetic-materials-approvals/fireworks"
+ },
+ {
+  "term": "APA 87-1",
+  "definition": "The American Pyrotechnics Association standard, parts A, B and C, whose 2018 edition is incorporated into US federal rules.",
+  "section": "consumer",
+  "source_url": "https://www.phmsa.dot.gov/hazmat/energetic-materials-approvals/fireworks"
+ },
+ {
+  "term": "16 CFR 1507",
+  "definition": "The CPSC's performance rules for consumer fireworks devices.",
+  "section": "consumer",
+  "source_url": "https://www.cpsc.gov/business--manufacturing/business-education/business-guidance/fireworks"
+ },
+ {
+  "term": "Federal Hazardous Substances Act (FHSA)",
+  "definition": "The US law under which the CPSC requires cautionary labels on fireworks.",
+  "section": "consumer",
+  "source_url": "https://www.cpsc.gov/business--manufacturing/business-education/business-guidance/fireworks"
+ },
+ {
+  "term": "Reloadable tube aerial shell",
+  "definition": "A tube that fires separate shells one at a time; US consumer shells are capped at 1.75 inches outer diameter.",
+  "section": "consumer",
+  "source_url": "https://www.cpsc.gov/business--manufacturing/business-education/business-guidance/fireworks"
+ },
+ {
+  "term": "NFPA 1123",
+  "definition": "The NFPA Code for Fireworks Display, the model code for outdoor fireworks displays.",
+  "section": "consumer",
+  "source_url": "https://www.nfpa.org/product/nfpa-1123-code/p1123code"
+ },
+ {
+  "term": "NFPA 1124",
+  "definition": "The NFPA code covering the manufacture, transport and storage of fireworks and pyrotechnic articles.",
+  "section": "consumer",
+  "source_url": "https://www.nfpa.org/product/nfpa-1124-code/p1124code"
+ },
+ {
+  "term": "F1-F4",
+  "definition": "The EU fireworks categories under Directive 2013/29/EU: F1 (age 12+), F2 (16+), F3 (18+) and F4, professional only.",
+  "section": "consumer",
+  "source_url": "https://eur-lex.europa.eu/EN/legal-content/summary/free-movement-of-pyrotechnic-articles-within-the-single-market.html"
+ },
+ {
+  "term": "Category 4 (UK)",
+  "definition": "UK fireworks for professionals only; categories 2 and 3 are adult fireworks.",
+  "section": "consumer",
+  "source_url": "https://www.gov.uk/fireworks-the-law"
+ },
+ {
+  "term": "Green crackers",
+  "definition": "Indian fireworks developed by CSIR-NEERI and designed to emit 20-30% less particulate matter.",
+  "section": "consumer",
+  "source_url": "https://gulfnews.com/world/asia/india/diwali-in-delhi-what-are-green-crackers-and-why-indias-supreme-court-allowed-them-1.500308527"
+ },
+ {
+  "term": "Wet veilige jaarwisseling",
+  "definition": "The Dutch Safe New Year's Eve Act, which banned consumer fireworks from August 1, 2026.",
+  "section": "consumer",
+  "source_url": "https://rijksoverheid.nl/actueel/nieuws/2026/07/01/landelijk-vuurwerkverbod-voor-consumenten-dit-jaar-van-kracht"
+ }
+]

@@ -1,0 +1,68 @@
+[
+ {
+  "term": "Drone light show",
+  "definition": "A fleet of LED-lit drones flying pre-programmed formations as one show under a single pilot.",
+  "section": "replacements",
+  "source_url": "https://www.intc.com/news-events/press-releases/detail/172/intel-drone-light-show-breaks-guinness-world-records-title"
+ },
+ {
+  "term": "Prerecorded flight",
+  "definition": "A drone show filmed in advance and shown in a broadcast rather than flown live, as with the PyeongChang 2018 record.",
+  "section": "replacements",
+  "source_url": "https://www.intc.com/news-events/press-releases/detail/172/intel-drone-light-show-breaks-guinness-world-records-title"
+ },
+ {
+  "term": "Geofence",
+  "definition": "A programmed virtual boundary that drones in a show are not allowed to cross.",
+  "section": "replacements",
+  "source_url": "https://www.fox35orlando.com/news/orlando-drone-show-errors-led-lake-eola-crash-seriously-injured-7-year-old-ntsb"
+ },
+ {
+  "term": "Remote pilot",
+  "definition": "The operator responsible for a drone fleet during a show, including checking conditions such as wind.",
+  "section": "replacements",
+  "source_url": "https://www.thenewdaily.com.au/life/tech/2026/05/26/when-drone-shows-go-wrong"
+ },
+ {
+  "term": "NTSB",
+  "definition": "The US National Transportation Safety Board, which investigated the 2024 Lake Eola drone show failure.",
+  "section": "replacements",
+  "source_url": "https://www.fox35orlando.com/news/orlando-drone-show-errors-led-lake-eola-crash-seriously-injured-7-year-old-ntsb"
+ },
+ {
+  "term": "ATSB",
+  "definition": "The Australian Transport Safety Bureau, which investigated the 2023 Melbourne drone show failure.",
+  "section": "replacements",
+  "source_url": "https://www.thenewdaily.com.au/life/tech/2026/05/26/when-drone-shows-go-wrong"
+ },
+ {
+  "term": "dBP (decibel peak)",
+  "definition": "The peak pressure of an impulse sound such as a firework bang, measured differently from steady noise.",
+  "section": "replacements",
+  "source_url": "https://www.asha.org/news/2023/july-4th-fireworks-safety-experts-share-simple-tips-for-hearing-protection/"
+ },
+ {
+  "term": "Impulse noise",
+  "definition": "A short, sharp burst of sound; above 140 dBP it can harm hearing immediately.",
+  "section": "replacements",
+  "source_url": "https://www.asha.org/news/2023/july-4th-fireworks-safety-experts-share-simple-tips-for-hearing-protection/"
+ },
+ {
+  "term": "Fireworks-free buffer zone",
+  "definition": "An area kept clear of fireworks to protect wildlife, recommended by Dutch bird researchers in 2023.",
+  "section": "replacements",
+  "source_url": "https://www.uva.nl/en/content/news/news/2023/12/millions-of-birds-lose-precious-energy-due-to-fireworks-on-new-years-eve.html"
+ },
+ {
+  "term": "PM2.5",
+  "definition": "Airborne particles 2.5 micrometers or smaller; in a 1999-2013 study of US monitors, average levels in the 24 hours from 8 p.m. on July 4 ran 42% above the days around it.",
+  "section": "replacements",
+  "source_url": "https://www.sciencedaily.com/releases/2015/06/150630121705.htm"
+ },
+ {
+  "term": "Silent (low-noise) fireworks",
+  "definition": "Displays built from existing, relatively quiet effects such as fountains and roman candles, leaving out loud exploding shells; none is fully silent.",
+  "section": "replacements",
+  "source_url": "https://www.snopes.com/fact-check/silent-fireworks/"
+ }
+]

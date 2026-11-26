@@ -1,0 +1,62 @@
+[
+ {
+  "term": "NEISS",
+  "definition": "National Electronic Injury Surveillance System: the CPSC's network of hospital emergency departments whose records are scaled up to national injury estimates.",
+  "section": "injuries",
+  "source_url": "https://cpsc.gov/s3fs-public/2023-Fireworks-Annual-Report.pdf"
+ },
+ {
+  "term": "Special study period",
+  "definition": "The month around July 4 when the CPSC collects extra detail on fireworks injuries; in 2023 it ran June 16 to July 16 and held 66% of the year's estimated injuries.",
+  "section": "injuries",
+  "source_url": "https://cpsc.gov/s3fs-public/2023-Fireworks-Annual-Report.pdf"
+ },
+ {
+  "term": "Confidence interval",
+  "definition": "The range within which the CPSC's true injury figure is expected to fall; the 2023 estimate of 9,700 had a 95% interval of 7,400 to 12,000 in the report's summary and 7,400 to 12,100 in its detailed section.",
+  "section": "injuries",
+  "source_url": "https://cpsc.gov/s3fs-public/2023-Fireworks-Annual-Report.pdf"
+ },
+ {
+  "term": "Non-occupational death",
+  "definition": "A death outside the workplace; the CPSC's annual fireworks death count covers these, and its 2023 report treats the count as a minimum.",
+  "section": "injuries",
+  "source_url": "https://cpsc.gov/s3fs-public/2023-Fireworks-Annual-Report.pdf"
+ },
+ {
+  "term": "Misuse",
+  "definition": "One of the CPSC's categories for the cause of a fireworks death or injury, alongside misfire or malfunction; 5 of the 8 deaths counted in 2023.",
+  "section": "injuries",
+  "source_url": "https://cpsc.gov/s3fs-public/2023-Fireworks-Annual-Report.pdf"
+ },
+ {
+  "term": "Misfire or malfunction",
+  "definition": "CPSC category for incidents where a device did not perform as designed; 2 of 8 counted deaths in 2023.",
+  "section": "injuries",
+  "source_url": "https://cpsc.gov/s3fs-public/2023-Fireworks-Annual-Report.pdf"
+ },
+ {
+  "term": "Noncompliant firework",
+  "definition": "A device that fails federal rules when tested, for example through fuse faults, banned chemicals, burnout or blowout, or overloads; about 18% of CPSC-tested fireworks in fiscal 2023.",
+  "section": "injuries",
+  "source_url": "https://cpsc.gov/s3fs-public/2023-Fireworks-Annual-Report.pdf"
+ },
+ {
+  "term": "Reloadable",
+  "definition": "A tube from which separate shells are fired one at a time; US federal rules ban consumer reloadable shells larger than 1.75 inches in outer diameter.",
+  "section": "injuries",
+  "source_url": "https://www.cpsc.gov/business--manufacturing/business-education/business-guidance/fireworks"
+ },
+ {
+  "term": "Cake",
+  "definition": "A multi-tube fireworks device fired from one fuse; the 2025 Aliamanu explosion began when one tipped over.",
+  "section": "injuries",
+  "source_url": "https://www.hawaiipublicradio.org/local-news/2025-01-01/an-illegal-fireworks-explosion-at-a-salt-lake-home-leaves-3-dead-and-dozens-injured"
+ },
+ {
+  "term": "Homemade or altered device",
+  "definition": "CPSC device category for fireworks made at home or changed from their sold form; about 3% of injuries in the 2023 study month.",
+  "section": "injuries",
+  "source_url": "https://cpsc.gov/s3fs-public/2023-Fireworks-Annual-Report.pdf"
+ }
+]

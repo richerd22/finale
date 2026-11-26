@@ -1,0 +1,27 @@
+[
+ {
+  "q": "How are fireworks shows synchronized to music?",
+  "a": "The designer maps each sequence to the soundtrack and enters it into design software as a list of cues; for the Macy's show, timing is set to the hundredth of a second. On the night, a firing system can hold the script to the music with SMPTE timecode, a timing signal carried as an audio track beside the music.",
+  "section": "shows"
+ },
+ {
+  "q": "How much does a fireworks show cost per minute?",
+  "a": "The owner of one display company told Axios in 2026 that most shows run about $1,000 to $1,500 a minute. Many smaller US cities ask for shows of around $10,000 or less.",
+  "section": "shows"
+ },
+ {
+  "q": "How long does it take to plan a big fireworks show?",
+  "a": "Sydney's producer spent 4,500 hours designing, staging and launching the two New Year's Eve 2024 displays, which lasted 20 minutes in total. Macy's adds test launches in the Mojave and about 2 weeks of preparation in New York.",
+  "section": "shows"
+ },
+ {
+  "q": "Why are fireworks launched from barges?",
+  "a": "A barge is a floating launch platform that puts firing positions out on the water, in the middle of the view. Macy's used 4 barges in 2025, and the 2026 Washington, D.C. show was planned with 8 on the Potomac.",
+  "section": "shows"
+ },
+ {
+  "q": "How far must spectators be from a fireworks display?",
+  "a": "In the US, the NFPA 1123 standard sets the minimum radius of a display site at 70 feet per inch of the internal mortar diameter of the largest aerial shell, as Minnesota's State Fire Marshal lists it. Local permit rules vary.",
+  "section": "shows"
+ }
+]

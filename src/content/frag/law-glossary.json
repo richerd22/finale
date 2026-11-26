@@ -1,0 +1,110 @@
+[
+ {
+  "term": "1.4G",
+  "definition": "The UN hazard division for consumer fireworks, shipped as UN0336.",
+  "section": "rules",
+  "source_url": "https://www.phmsa.dot.gov/hazmat/energetic-materials-approvals/fireworks"
+ },
+ {
+  "term": "1.3G",
+  "definition": "The UN hazard division for display fireworks, shipped as UN0335.",
+  "section": "rules",
+  "source_url": "https://www.phmsa.dot.gov/hazmat/energetic-materials-approvals/fireworks"
+ },
+ {
+  "term": "EX number",
+  "definition": "The approval number on a PHMSA Classification of Explosives letter, needed before an explosive ships.",
+  "section": "rules",
+  "source_url": "https://www.phmsa.dot.gov/hazmat/energetic-materials-approvals/fireworks"
+ },
+ {
+  "term": "FC number",
+  "definition": "The number a DOT-approved Firework Certification Agency gives a certified 1.4G consumer firework.",
+  "section": "rules",
+  "source_url": "https://www.phmsa.dot.gov/hazmat/energetic-materials-approvals/fireworks"
+ },
+ {
+  "term": "APA 87-1",
+  "definition": "The American Pyrotechnics Association's standard for fireworks, parts A, B and C, in US federal rules since 2021.",
+  "section": "rules",
+  "source_url": "https://www.phmsa.dot.gov/hazmat/energetic-materials-approvals/fireworks"
+ },
+ {
+  "term": "Display fireworks",
+  "definition": "Large show fireworks used under a trained pyrotechnician; ATF licenses the people who handle them.",
+  "section": "rules",
+  "source_url": "https://www.atf.gov/explosives/fireworks"
+ },
+ {
+  "term": "Articles pyrotechnic",
+  "definition": "ATF's category for professional devices built like consumer fireworks but not sold to consumers.",
+  "section": "rules",
+  "source_url": "https://www.atf.gov/explosives/fireworks"
+ },
+ {
+  "term": "Authority having jurisdiction (AHJ)",
+  "definition": "The official, usually the fire marshal, who approves a pyrotechnic or flame effect use.",
+  "section": "rules",
+  "source_url": "https://pyro.memberclicks.net/assets/2025/Proximate%20Pyrotechnics%20Training%20Program.pdf"
+ },
+ {
+  "term": "Proximate pyrotechnics",
+  "definition": "Pyrotechnic effects used with an audience close by, indoors or out, covered by NFPA 1126.",
+  "section": "rules",
+  "source_url": "https://standards.globalspec.com/std/442679/nfpa-1126"
+ },
+ {
+  "term": "NFPA 160",
+  "definition": "The NFPA standard for flame effects before an audience; 2026 is the current edition.",
+  "section": "rules",
+  "source_url": "https://webstore.ansi.org/standards/nfpa/nfpa1602026"
+ },
+ {
+  "term": "Pyrotechnic effect simulation equipment",
+  "definition": "The NFPA 1126 term some fire departments apply to cold spark machines.",
+  "section": "rules",
+  "source_url": "https://mesaaz.gov/home/showpublisheddocument/48452/638566485869200000"
+ },
+ {
+  "term": "F1-F4",
+  "definition": "The EU fireworks categories under Directive 2013/29/EU, from lowest hazard (F1, age 12+) to professional-only (F4).",
+  "section": "rules",
+  "source_url": "https://eur-lex.europa.eu/EN/legal-content/summary/free-movement-of-pyrotechnic-articles-within-the-single-market.html"
+ },
+ {
+  "term": "T1 / T2",
+  "definition": "EU stage pyrotechnics categories: T1 low hazard, T2 for specialists only.",
+  "section": "rules",
+  "source_url": "https://www.legislation.gov.uk/eudr/2013/29/article/6"
+ },
+ {
+  "term": "P1 / P2",
+  "definition": "EU categories for other pyrotechnic articles that are neither fireworks nor theatrical, split by hazard.",
+  "section": "rules",
+  "source_url": "https://www.legislation.gov.uk/eudr/2013/29/article/6"
+ },
+ {
+  "term": "CE marking",
+  "definition": "The conformity mark every pyrotechnic article sold in the EU must carry.",
+  "section": "rules",
+  "source_url": "https://eur-lex.europa.eu/EN/legal-content/summary/free-movement-of-pyrotechnic-articles-within-the-single-market.html"
+ },
+ {
+  "term": "Category 4 (UK)",
+  "definition": "UK fireworks for professionals only.",
+  "section": "rules",
+  "source_url": "https://www.gov.uk/fireworks-the-law"
+ },
+ {
+  "term": "Wet veilige jaarwisseling",
+  "definition": "The Dutch Safe New Year's Eve Act, which banned consumer fireworks from 2026-08-01.",
+  "section": "rules",
+  "source_url": "https://rijksoverheid.nl/actueel/nieuws/2026/07/01/landelijk-vuurwerkverbod-voor-consumenten-dit-jaar-van-kracht"
+ },
+ {
+  "term": "Green crackers",
+  "definition": "Indian fireworks from CSIR-NEERI-approved makers, designed to emit less particulate matter.",
+  "section": "rules",
+  "source_url": "https://gulfnews.com/world/asia/india/diwali-in-delhi-what-are-green-crackers-and-why-indias-supreme-court-allowed-them-1.500308527"
+ }
+]

@@ -1,0 +1,116 @@
+[
+ {
+  "term": "Proximate pyrotechnics",
+  "definition": "Pyrotechnic effects used indoors or outdoors with an audience close by, covered in the US by NFPA 1126.",
+  "section": "stage",
+  "source_url": "https://standards.globalspec.com/std/442679/nfpa-1126"
+ },
+ {
+  "term": "Display fireworks",
+  "definition": "The large fireworks used in shows, such as aerial shells, cakes and candles, generally under the supervision of a trained pyrotechnician; ATF licenses the businesses that handle them.",
+  "section": "stage",
+  "source_url": "https://www.atf.gov/explosives/fireworks"
+ },
+ {
+  "term": "Articles pyrotechnic",
+  "definition": "An ATF category of devices built like consumer fireworks but not meant for consumers.",
+  "section": "stage",
+  "source_url": "https://www.atf.gov/explosives/fireworks"
+ },
+ {
+  "term": "Authority having jurisdiction (AHJ)",
+  "definition": "The official, usually the fire marshal, who approves a pyro or flame effect use.",
+  "section": "stage",
+  "source_url": "https://pyro.memberclicks.net/assets/2025/Proximate%20Pyrotechnics%20Training%20Program.pdf"
+ },
+ {
+  "term": "Spotter",
+  "definition": "A crew member who watches the effects area during a show.",
+  "section": "stage",
+  "source_url": "https://pyro.memberclicks.net/assets/2025/Proximate%20Pyrotechnics%20Training%20Program.pdf"
+ },
+ {
+  "term": "Gerb",
+  "definition": "A pyrotechnic fountain that throws a controlled plume of sparks.",
+  "section": "stage",
+  "source_url": "https://pyro.memberclicks.net/assets/docs/Checklists/apacloseproxdescriptionsfinal.pdf"
+ },
+ {
+  "term": "Comet",
+  "definition": "A single pellet launched into the air that burns itself up.",
+  "section": "stage",
+  "source_url": "https://pyro.memberclicks.net/assets/docs/Checklists/apacloseproxdescriptionsfinal.pdf"
+ },
+ {
+  "term": "Mine",
+  "definition": "Many star pellets launched at once in an inverted cone.",
+  "section": "stage",
+  "source_url": "https://pyro.memberclicks.net/assets/docs/Checklists/apacloseproxdescriptionsfinal.pdf"
+ },
+ {
+  "term": "Airburst",
+  "definition": "An overhead indoor spark burst meant to burn out before it reaches the floor.",
+  "section": "stage",
+  "source_url": "https://pyro.memberclicks.net/assets/docs/Checklists/apacloseproxdescriptionsfinal.pdf"
+ },
+ {
+  "term": "Waterfall",
+  "definition": "A line of gerb-type devices hung upside down to make a curtain of sparks.",
+  "section": "stage",
+  "source_url": "https://pyro.memberclicks.net/assets/docs/Checklists/apacloseproxdescriptionsfinal.pdf"
+ },
+ {
+  "term": "Flash pot",
+  "definition": "A device giving a bright flash and a puff of smoke, sometimes with a bang.",
+  "section": "stage",
+  "source_url": "https://pyro.memberclicks.net/assets/docs/Checklists/apacloseproxdescriptionsfinal.pdf"
+ },
+ {
+  "term": "Flame effect",
+  "definition": "A fuel-fed flame used before an audience, covered in the US by NFPA 160.",
+  "section": "stage",
+  "source_url": "https://webstore.ansi.org/standards/nfpa/nfpa1602026"
+ },
+ {
+  "term": "Cold spark machine",
+  "definition": "A machine that heats or grinds metal powders such as titanium or zirconium to throw sparks.",
+  "section": "stage",
+  "source_url": "https://dps.mn.gov/divisions/sfm/fire-code/fire-code-information-topic/cold-spark-fountains"
+ },
+ {
+  "term": "Pyrotechnic effect simulation equipment",
+  "definition": "The NFPA 1126 term that Mesa, Arizona, applies to cold spark devices.",
+  "section": "stage",
+  "source_url": "https://mesaaz.gov/home/showpublisheddocument/48452/638566485869200000"
+ },
+ {
+  "term": "T1 / T2",
+  "definition": "EU categories for theatrical pyrotechnic articles: T1 is low hazard, T2 is for persons with specialist knowledge only.",
+  "section": "stage",
+  "source_url": "https://www.legislation.gov.uk/eudr/2013/29/article/6"
+ },
+ {
+  "term": "P1 / P2",
+  "definition": "The same low-hazard and specialist split for pyrotechnic articles that are neither fireworks nor theatrical.",
+  "section": "stage",
+  "source_url": "https://www.legislation.gov.uk/eudr/2013/29/article/6"
+ },
+ {
+  "term": "DMX 512",
+  "definition": "The lighting control protocol some flame machines use for cueing.",
+  "section": "stage",
+  "source_url": "https://lemaitreltd.com/news/le-maitre-flame-machines-are-heating-up-venues-this-summer"
+ },
+ {
+  "term": "CO2 jet",
+  "definition": "A stage effect that fires a white plume of carbon dioxide that looks like smoke and settles low.",
+  "section": "stage",
+  "source_url": "https://info.cryofx.com/safety-tips-and-proper-usage-co2-special-effects-safety"
+ },
+ {
+  "term": "Haze",
+  "definition": "A fine, widely spread suspension of solid or liquid particles in the air, made by a haze machine for stage effects.",
+  "section": "stage",
+  "source_url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects"
+ }
+]

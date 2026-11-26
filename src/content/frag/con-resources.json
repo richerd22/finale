@@ -1,0 +1,32 @@
+[
+ {
+  "title": "CPSC: Fireworks business guidance",
+  "url": "https://www.cpsc.gov/business--manufacturing/business-education/business-guidance/fireworks",
+  "why": "The federal limits on consumer fireworks, labels and banned devices on one page."
+ },
+ {
+  "title": "ATF: Fireworks",
+  "url": "https://www.atf.gov/explosives/fireworks",
+  "why": "Who needs a federal explosives licence, and how ATF defines display and consumer fireworks."
+ },
+ {
+  "title": "PHMSA: Fireworks approvals",
+  "url": "https://www.phmsa.dot.gov/hazmat/energetic-materials-approvals/fireworks",
+  "why": "How EX numbers, FC numbers and APA 87-1 fit together before anything ships."
+ },
+ {
+  "title": "American Pyrotechnics Association: State by State Consumer Fireworks Laws",
+  "url": "https://pyro.memberclicks.net/assets/2025/State%20by%20State%20Consumer%20fireworks%20laws.pdf",
+  "why": "The trade body's summary of state tiers; an industry source, not a statute."
+ },
+ {
+  "title": "GOV.UK: Fireworks: the law",
+  "url": "https://www.gov.uk/fireworks-the-law",
+  "why": "UK ages, sales windows, curfew and penalties, updated November 2026."
+ },
+ {
+  "title": "EUR-Lex: Directive 2013/29/EU summary",
+  "url": "https://eur-lex.europa.eu/EN/legal-content/summary/free-movement-of-pyrotechnic-articles-within-the-single-market.html",
+  "why": "The EU F1-F4 category system and minimum ages in one page."
+ }
+]

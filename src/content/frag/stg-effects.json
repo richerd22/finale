@@ -1,0 +1,142 @@
+[
+ {
+  "name": "Gerb",
+  "kind": "Pyrotechnic",
+  "what": "A pyrotechnic fountain that throws a controlled plume of sparks; some add colored flame, color changes, crackle or glitter.",
+  "rules": "Proximate pyrotechnics: NFPA 1126 in the US, adopted and enforced locally; in the EU a theatrical article is category T1 or T2.",
+  "source_url": "https://pyro.memberclicks.net/assets/docs/Checklists/apacloseproxdescriptionsfinal.pdf"
+ },
+ {
+  "name": "Waterfall (falls, cascades)",
+  "kind": "Pyrotechnic",
+  "what": "A line of gerb-type devices hung upside down from rigging, making a falling curtain of sparks.",
+  "rules": "Proximate pyrotechnics: NFPA 1126 in the US, adopted and enforced locally; in the EU a theatrical article is category T1 or T2.",
+  "source_url": "https://pyro.memberclicks.net/assets/docs/Checklists/apacloseproxdescriptionsfinal.pdf"
+ },
+ {
+  "name": "Comet",
+  "kind": "Pyrotechnic",
+  "what": "Launches a single pellet that burns itself up in the air, giving color, glitter or crackle.",
+  "rules": "APA checklist: comets should not travel over the audience. Covered by NFPA 1126.",
+  "source_url": "https://pyro.memberclicks.net/assets/2025/Proximate%20Pyrotechnics%20Training%20Program.pdf"
+ },
+ {
+  "name": "Crossette (split comet)",
+  "kind": "Pyrotechnic",
+  "what": "A comet that breaks apart at the top of its flight into a cross pattern.",
+  "rules": "Proximate pyrotechnics: NFPA 1126 in the US, adopted and enforced locally; in the EU a theatrical article is category T1 or T2.",
+  "source_url": "https://pyro.memberclicks.net/assets/docs/Checklists/apacloseproxdescriptionsfinal.pdf"
+ },
+ {
+  "name": "Mine",
+  "kind": "Pyrotechnic",
+  "what": "Launches many star pellets at once in an inverted cone.",
+  "rules": "APA checklist: mines should not travel over the audience. Covered by NFPA 1126.",
+  "source_url": "https://pyro.memberclicks.net/assets/2025/Proximate%20Pyrotechnics%20Training%20Program.pdf"
+ },
+ {
+  "name": "Airburst",
+  "kind": "Pyrotechnic",
+  "what": "Indoor stand-in for an aerial shell: hangs overhead, fires in place, and gives a fast all-round burst of sparks meant to burn out before the floor, with a pop.",
+  "rules": "Proximate pyrotechnics: NFPA 1126 in the US, adopted and enforced locally; in the EU a theatrical article is category T1 or T2.",
+  "source_url": "https://pyro.memberclicks.net/assets/docs/Checklists/apacloseproxdescriptionsfinal.pdf"
+ },
+ {
+  "name": "Flash tray / flash curtain",
+  "kind": "Pyrotechnic",
+  "what": "A narrow fan of flash or sparks, very short.",
+  "rules": "Proximate pyrotechnics: NFPA 1126 in the US, adopted and enforced locally; in the EU a theatrical article is category T1 or T2.",
+  "source_url": "https://pyro.memberclicks.net/assets/docs/Checklists/apacloseproxdescriptionsfinal.pdf"
+ },
+ {
+  "name": "Flash pot / flash tube",
+  "kind": "Pyrotechnic",
+  "what": "A bright flash and a puff of smoke, sometimes with a bang or sparks.",
+  "rules": "Proximate pyrotechnics: NFPA 1126 in the US, adopted and enforced locally; in the EU a theatrical article is category T1 or T2.",
+  "source_url": "https://pyro.memberclicks.net/assets/docs/Checklists/apacloseproxdescriptionsfinal.pdf"
+ },
+ {
+  "name": "Concussion mortar",
+  "kind": "Pyrotechnic",
+  "what": "A device for a loud report that needs a substantial fixture to discharge.",
+  "rules": "APA checklist: must be secured and kept a set distance from people. Covered by NFPA 1126.",
+  "source_url": "https://pyro.memberclicks.net/assets/2025/Proximate%20Pyrotechnics%20Training%20Program.pdf"
+ },
+ {
+  "name": "Saxon",
+  "kind": "Pyrotechnic",
+  "what": "A pinwheel, listed by the APA among close-proximity device categories.",
+  "rules": "Proximate pyrotechnics: NFPA 1126 in the US, adopted and enforced locally; in the EU a theatrical article is category T1 or T2.",
+  "source_url": "https://pyro.memberclicks.net/assets/docs/Checklists/apacloseproxdescriptionsfinal.pdf"
+ },
+ {
+  "name": "Smoke cartridge",
+  "kind": "Haze and smoke",
+  "what": "Listed by the APA among close-proximity device categories; no further description given.",
+  "rules": "",
+  "source_url": "https://pyro.memberclicks.net/assets/docs/Checklists/apacloseproxdescriptionsfinal.pdf"
+ },
+ {
+  "name": "Flame projector (canister flame machine)",
+  "kind": "Flame",
+  "what": "A machine that gives a fuel-fed flame column on cue; Le Maitre says its canister models give a \"propane-style flame\" without external tanks, with onboard DMX 512, at about 3 m to 8.5 m (maker claim, 2019).",
+  "rules": "NFPA 160 (2026 edition) in the US. Tennessee approves flame effect machines model by model.",
+  "source_url": "https://lemaitreltd.com/news/le-maitre-flame-machines-are-heating-up-venues-this-summer"
+ },
+ {
+  "name": "Approved flame effect machine (state list)",
+  "kind": "Flame",
+  "what": "Tennessee lists machines approved for specific displays, each with its basis: third-party testing, an engineer's letter or manufacturer testing.",
+  "rules": "Tennessee State Fire Marshal approval list (updated March 27, 2026).",
+  "source_url": "https://www.tn.gov/commerce/fire/permit/licensing/fireworks/flame-machines.html"
+ },
+ {
+  "name": "Fake Flame",
+  "kind": "Flame",
+  "what": "A flame look made by shining colored light on a moving screen of haze; the maker says it uses nothing flammable.",
+  "rules": "",
+  "source_url": "https://lemaitreltd.com/news/le-maitre-flame-machines-are-heating-up-venues-this-summer"
+ },
+ {
+  "name": "Cold spark fountain",
+  "kind": "Cold spark",
+  "what": "A machine that heats or grinds proprietary powders containing materials like zirconium or titanium and throws out sparks, switched on and off by an operator.",
+  "rules": "Not classified as fireworks by NFPA, ICC or CPSC (per Minnesota); Minnesota law treats it as fireworks, with a permit and certified operator for display use.",
+  "source_url": "https://dps.mn.gov/divisions/sfm/fire-code/fire-code-information-topic/cold-spark-fountains"
+ },
+ {
+  "name": "Cold spark (pyrotechnic effect simulation equipment)",
+  "kind": "Cold spark",
+  "what": "Mesa, Arizona, says the sparks are not cold: cooler than a standard sparkler but still able to ignite nearby materials; gold sparks use iron or lead powder and leave very hot slag.",
+  "rules": "Mesa, Arizona: covered by NFPA 1126 as pyrotechnic effect simulation equipment; pre-event test and fire inspector at assembly events. Lynchburg, Virginia (2026): not permitted inside occupied buildings, permit required outdoors.",
+  "source_url": "https://mesaaz.gov/home/showpublisheddocument/48452/638566485869200000"
+ },
+ {
+  "name": "CO2 jet",
+  "kind": "Gas and cryo",
+  "what": "Fires a white plume of carbon dioxide that looks like smoke; the gas is heavier than air and settles low, and the visible cloud clears fast (maker description).",
+  "rules": "Industry guidance, not law: Live Performance Australia lists ventilation against oxygen depletion and CO2 and oxygen monitoring among its controls.",
+  "source_url": "https://liveperformance.com.au/wp-content/uploads/2019/03/HG07-Special-Effects-Sept-2024.pdf"
+ },
+ {
+  "name": "Dry ice fog",
+  "kind": "Gas and cryo",
+  "what": "Low-lying fog from dry ice, frozen carbon dioxide; Ontario's guideline says cryogens displace oxygen and direct skin contact can cause severe frostbite.",
+  "rules": "Ontario guideline (not law): never use dry ice in an enclosed space.",
+  "source_url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects"
+ },
+ {
+  "name": "Confetti and streamer cannon",
+  "kind": "Confetti and streamers",
+  "what": "An air-launched projectile effect that throws confetti, streamers or petals over a stage or crowd.",
+  "rules": "Live Performance Australia guidance: do not aim discharge at performers, crew or audience; soft contents; check pressure settings at each venue; keep foreign particles out.",
+  "source_url": "https://liveperformance.com.au/wp-content/uploads/2019/03/HG07-Special-Effects-Sept-2024.pdf"
+ },
+ {
+  "name": "Fog and haze machines",
+  "kind": "Haze and smoke",
+  "what": "Fog is liquid droplets in air that cut visibility and reflect light; haze is a fine, widely spread suspension of particles. Fluids are glycol-based or mineral oil.",
+  "rules": "Ontario guideline (not law): watch for respiratory irritation, slippery residue and fire alarm interference; never disable fire detection. Australia: approved substances only.",
+  "source_url": "https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects"
+ }
+]

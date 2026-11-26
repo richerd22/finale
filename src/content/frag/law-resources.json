@@ -1,0 +1,32 @@
+[
+ {
+  "title": "ATF: Fireworks",
+  "url": "https://www.atf.gov/explosives/fireworks",
+  "why": "Who needs a federal explosives license for display fireworks, and what ATF leaves alone."
+ },
+ {
+  "title": "PHMSA: Fireworks approvals",
+  "url": "https://www.phmsa.dot.gov/hazmat/energetic-materials-approvals/fireworks",
+  "why": "How EX numbers, FC numbers and APA 87-1 fit together."
+ },
+ {
+  "title": "CPSC: Fireworks business guidance",
+  "url": "https://www.cpsc.gov/business--manufacturing/business-education/business-guidance/fireworks",
+  "why": "The US consumer fireworks limits in one place."
+ },
+ {
+  "title": "EUR-Lex summary of Directive 2013/29/EU",
+  "url": "https://eur-lex.europa.eu/EN/legal-content/summary/free-movement-of-pyrotechnic-articles-within-the-single-market.html",
+  "why": "The EU category system and member-state powers on one page."
+ },
+ {
+  "title": "GOV.UK: Fireworks, the law",
+  "url": "https://www.gov.uk/fireworks-the-law",
+  "why": "Plain UK rules on ages, curfews, sale periods and penalties."
+ },
+ {
+  "title": "NIST: Station Nightclub Fire recommendations tracker",
+  "url": "https://www.nist.gov/el/summary-actions-needed-andor-taken-recommendations-resulting-station-nightclub-fire-investigation",
+  "why": "Which post-2003 recommendations became code and which did not."
+ }
+]
