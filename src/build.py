@@ -276,6 +276,7 @@ for s in sections:
 lede_refs = set()
 lede_md = footnotes(re.sub(r"^#\s+.*\n", "", lede_md, count=1), lede_refs)
 lede_html = modules(mdhtml(lede_md))
+home_lede = lede_html.replace('href="#src-', 'href="/sources/#src-')  # the front page has no source list of its own
 if missing:
     msg = "unknown footnote keys: " + ", ".join(sorted(missing))
     if STRICT:
@@ -427,7 +428,7 @@ def hub():
 <p class="dek">How fireworks and pyro work: the chemistry behind every color, the shells and the shows, the stage effects at concerts, the law, the disasters that rewrote it, and what is replacing the whole thing.</p>{stats}
 <div class="cta"><a class="primary" href="/{sections[0]['slug']}/">Start the show</a><a href="/colors/">Every color</a><a href="/laws/">Laws by state</a></div></div>
 <div class="hero-v">{launcher()}</div></div></section>
-<section class="lede col">{lede_html}</section>
+<section class="lede col">{home_lede}</section>
 <section class="back">{tracklist()}</section>
 {ph}
 </main>"""
