@@ -1,0 +1,121 @@
+{
+ "name": "The Finale",
+ "titles": {
+  "costs": "The costs of fireworks: pets, birds, air, wildfire and noise",
+  "rules": "Who regulates fireworks and stage pyro",
+  "replacements": "Drones, lasers and silent fireworks: what comes after",
+  "famous": "The biggest fireworks shows: Sydney, Macy's, London, Japan",
+  "elsewhere": "Pyrotechnics outside fireworks: airbags, flares, ejection seats",
+  "history": "A short history of fireworks, from China to the Fourth",
+  "nightclubs": "Nightclub fires that changed pyro rules: The Station, Kiss"
+ },
+ "noticed": [
+  [
+   "The boom comes late",
+   "/basics/#why-do-you-see-the-burst-before-you-hear-it"
+  ],
+  [
+   "There's never a good blue",
+   "/color/#why-is-blue-the-hardest-firework-color"
+  ],
+  [
+   "The dog is under the bed",
+   "/costs/#why-do-so-many-dogs-end-up-in-shelters-on-july-5"
+  ],
+  [
+   "That one looked like a willow",
+   "/shells/#what-is-a-willow-firework-and-what-is-a-kamuro"
+  ],
+  [
+   "It made a heart, sideways",
+   "/shells/#how-do-fireworks-make-hearts-and-smiley-faces"
+  ],
+  [
+   "Was that a silent one?",
+   "/replacements/#do-silent-fireworks-exist"
+  ],
+  [
+   "The town switched to drones",
+   "/replacements/#why-are-towns-swapping-fireworks-for-drones"
+  ],
+  [
+   "The sparks on stage didn't burn anyone",
+   "/rules/#are-cold-spark-machines-fireworks"
+  ],
+  [
+   "They all went off at once",
+   "/disasters/#can-a-whole-fireworks-show-go-off-at-once"
+  ],
+  [
+   "Why the Fourth of July?",
+   "/history/#why-do-americans-set-off-fireworks-on-the-fourth-of-july"
+  ],
+  [
+   "There's a bomb in my steering wheel",
+   "/elsewhere/#why-do-airbags-use-explosives-instead-of-compressed-air"
+  ],
+  [
+   "The air was awful the next day",
+   "/costs/#how-bad-is-the-air-after-july-4-diwali-or-new-year"
+  ]
+ ],
+ "headings": {
+  "injuries": {
+   "who-gets-hurt": "Who gets hurt by fireworks?"
+  },
+  "nightclubs": {
+   "who-was-held-responsible": "Who was held responsible for the nightclub fires?",
+   "why-do-these-fires-look-so-alike": "Why do nightclub pyro fires look so alike?"
+  },
+  "replacements": {
+   "are-the-switches-permanent": "Are towns sticking with drones?"
+  },
+  "history": {
+   "what-changed-after-1945": "What changed in fireworks after 1945?"
+  },
+  "disasters": {
+   "what-changes-after-a-disaster": "What changes after a fireworks disaster?",
+   "what-does-the-official-record-actually-say": "What does the official record on fireworks accidents say?"
+  }
+ },
+ "also": {
+  "costs": {
+   "why-do-so-many-dogs-end-up-in-shelters-on-july-5": "pet scared cat"
+  },
+  "basics": {
+   "why-do-some-stars-sparkle-flash-or-crackle": "crackling popping glitter"
+  }
+ },
+ "nextdoor": {
+  "rules": [
+   {
+    "at": "are-cold-spark-machines-fireworks",
+    "name": "The Fog",
+    "url": "https://fog.cold.fyi/low/#what-is-a-co2-jet-or-cryo-cannon",
+    "text": "What is a CO2 jet or cryo cannon?"
+   }
+  ],
+  "nightclubs": [
+   {
+    "at": "what-happened-at-the-station-nightclub-fire",
+    "name": "The Ghost Light",
+    "url": "https://ghostlight.cold.fyi/fires/#do-theaters-still-burn-like-that",
+    "text": "Do theaters still burn down?"
+   },
+   {
+    "at": "what-happened-at-the-station-nightclub-fire",
+    "name": "Last Call",
+    "url": "https://lastcall.cold.fyi/fire/#what-caused-the-station-nightclub-fire",
+    "text": "What caused The Station nightclub fire?"
+   }
+  ],
+  "replacements": [
+   {
+    "at": "can-lasers-replace-fireworks",
+    "name": "The Beam",
+    "url": "https://beam.cold.fyi/now/#are-laser-shows-replacing-fireworks",
+    "text": "Are laser shows replacing fireworks?"
+   }
+  ]
+ }
+}
